@@ -6,13 +6,16 @@ Questa discussione la vede solo lo staff. È la guida del sito, in breve.
 3. Prima di aprire, cancella gli esempi: gli utenti Mirai, Akio e Remo sono inventati, e i loro messaggi anche.
 
 [b]Approvare una scheda[/b]
-Apri la scheda in «Schede in revisione», premi Staff, poi Approva. La scheda passa tra le approvate e compare nello schedario.
+Apri la scheda in «Schede in revisione», premi Staff, poi «Approva la scheda». Passa da sola in «Schede approvate» e il personaggio entra in gioco.
 
 [b]Chiudere o spostare una discussione[/b]
-Apri la discussione, premi Staff e scegli.
+Apri la discussione e premi Staff: puoi chiuderla, riaprirla o spostarla. «Tutto il resto» apre i comandi di ForumFree.
 
-[b]Cambiare il giornale, la lavagna, i personaggi liberi[/b]
-Sono discussioni normali qui in Sala macchine e nelle sezioni: si modifica il messaggio, e il sito si aggiorna da solo.
+[b]Le discussioni che fanno vivere la homepage[/b]
+Non cancellarle, il sito le legge.
+Il giornale: «Edizione della sera», in Bacheca. Per un numero nuovo si risponde lì con la stessa forma.
+I personaggi liberi e gli annunci: «Cercasi eroe», in Richieste e legami.
+Il muro e le teorie: «Scritto sul muro» e «Chi ha rubato il secondo?», in Chiacchiere.
 
 [b]Se il sito non si carica[/b]
 Aggiungi ?nudissima=1 all'indirizzo: vedi il forum senza grafica. Funziona solo per lo staff.
