@@ -548,5 +548,73 @@
   "r": "tetto",
   "x": "[come Matt Murdock]\nVi sento fino a qui. Tutti.",
   "m": 4
+ },
+ {
+  "k": "gio:gruppo",
+  "f": 65124841,
+  "t": "Pizza per sei",
+  "d": "Da Gino, una sera qualunque",
+  "x": "[come Peter Parker]\n[con Peter Parker, Johnny Storm, Ororo Munroe, Matt Murdock, Felicia Hardy, Loki]\n\nIl locale si chiamava Da Gino e aveva sei sedie. Loro erano in sette, se si contava anche Loki, e nessuno lo aveva contato.\n\n«Allora» disse Peter, con la maschera tirata su fino al naso. «Una margherita grande. Chi paga?»\n\nNon rispose nessuno. Fuori, un taxi passò con le luci spente.\n\n[pensa]Ho undici dollari. Undici. E quattro sono di zia May.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Johnny Storm]\n\n«Paga Reed» disse Johnny, e si sedette al contrario, con le braccia sullo schienale. «Paga sempre Reed. Lui non lo sa, ma funziona così da anni.»\n\nSchioccò le dita. La candela sul tavolo si accese, e anche il tovagliolo.",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Ororo Munroe]\n\nUna nuvola piccola, grande come un cuscino, spense il tovagliolo e metà della candela.\n\n«Grazie» disse Ororo al cameriere, che non aveva fatto niente e adesso era bagnato. «Per me acqua. Ne ho già in abbondanza, ma per educazione.»\n\n[pensa]Tre giorni senza dormire. Se ride ancora, piove davvero.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Matt Murdock]\n\n«Siamo osservati» disse Matt, senza alzare la testa dal menù che non poteva leggere. «Due uomini, dall’altra parte della strada. Uno ha il cuore che corre. L’altro non ha nessun cuore.»\n\nPosò il menù. Era girato al contrario.",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Felicia Hardy]\n\nFelicia si alzò, prese la borsa del signore al tavolo accanto, ci guardò dentro e la rimise a posto.\n\n«Non sono con lui» annunciò. «Vado io dal retro. Se trovo qualcosa di bello, l’ho visto prima io.»\n\n[pensa]Nessun cuore. Bella scusa, la uso anch’io.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Loki]\n\n«Che noia» sospirò Loki, che un attimo prima era il cameriere.\n\nSi asciugò la fronte con un tovagliolo non suo. «Ve lo dico io che cosa vogliono. Vogliono sapere chi di voi si muoveva, quella sera alle diciotto e quarantadue. E a dire il vero, vorrei saperlo anch’io.»\n\n[pensa]Io lo so già. Ma guardate le loro facce.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come La città]\n\nLa vetrina non si rompe. Si ferma. Ogni scheggia resta in aria, lucida, a un palmo dai vostri piatti.\n\nAvete un secondo. Uno solo. Chi si muove?",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Peter Parker]\n[tocca a Johnny Storm | 7]\n\nPeter guardò la margherita, poi le schegge, poi di nuovo la margherita.\n\n«La prendo da portare via» decise, e saltò.\n\n[tiro Agilità contro 13 | passare tra le schegge]",
+  "m": 6
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Mirai]\nIo sto al numero uno di Daredevil, per la terza volta. Poi passo alle istruzioni del forno, promesso.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Akio]\nLoki che fa il candidato presidente. Lo consiglio a chi ha perso fiducia in tutto il resto.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Remo]\nHo appena finito quello in cui Ororo vive sui tetti del Cairo. Ho pianto in metropolitana. Nessuno si è girato.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "Remo, in metropolitana si piange benissimo. È quasi un servizio.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Mirai]\nApriamo un club del libro sul tetto? Porto io la pizza.",
+  "m": 51
  }
 ]
