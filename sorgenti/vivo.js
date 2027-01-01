@@ -31,6 +31,10 @@ window.EXCVIVO = (function () {
   function conta() { var g = function (a) { if (!a) return 0; var m = (a.getAttribute("data-count") || txt($("em,i,b", a) || a)).match(/\d+/); return m ? +m[0] : 0; }; ME.posta = g($('.menuwrap a[id^="i"][href*="act=Msg"]')); ME.avvisi = g($('.menuwrap a[id^="n"][href="#notifications"]')); return ME; } conta();
   var STAFF = {}; (CFG.S || []).forEach(function (m) { STAFF[m] = 1; }); if (ME.staff) STAFF[ME.mid] = 1;
 
+  /* ---------- gli attrezzi dello staff: si passa dal modulo di moderazione del forum ---------- */
+  function sposta(t, f) { return pagina("/?t=" + t).then(function (g) { var m = $("form[name=modform]", g.doc); if (!m) throw new Error("Il forum non ti lascia spostare questa discussione."); return modulo(m, { CODE: "02" }); }).then(function (g) { var m = $("select[name=move_id]", g.doc); if (!m) throw new Error("Il forum non ha aperto il modulo per spostare."); return modulo(m.form, { move_id: f, leave: "n" }); }).then(function () { S.b = {}; salva(); }); }
+  function chiudi(t) { return pagina("/?t=" + t).then(function (g) { var m = $("form[name=modform]", g.doc); if (!m) throw new Error("Il forum non ti lascia chiudere questa discussione."); return modulo(m, { CODE: "00" }); }).then(function () { S.b = {}; salva(); }); }
+
   /* ---------- leggere ---------- */
   function api(q) { return fetch("/api.php?" + q + "&cookie=1", { credentials: "same-origin" }).then(function (r) { return r.json(); }); }
   function pool(l, n, fn) { var i = 0, out = []; function via() { if (i >= l.length) return Promise.resolve(); var k = i++; return Promise.resolve().then(function () { return fn(l[k], k); }).then(function (r) { out[k] = r; }, function () { out[k] = null; }).then(via); } var w = []; for (var j = 0; j < Math.min(n, l.length); j++) w.push(via()); return Promise.all(w).then(function () { return out; }); }
@@ -114,7 +118,7 @@ window.EXCVIVO = (function () {
   function serv0(k) { var h = S.top[T[k]]; return h && h.l ? h.l : []; }
   function autore(t) { var h = S.top[t.id]; return h && h.fir || t.au; }
   function componi() {
-    var U = {}, sec = S.sec; D.CH = (sec.approvate || []).slice().sort(function (a, b) { return a.id - b.id; }).map(function (t) { var h = S.top[t.id]; return h && h.l && h.l[0] ? scheda(t, h.l[0], U) : null; }).filter(Boolean); D.CH.forEach(function (c) { c.lg = c.lg0.map(function (l) { return [chi(l[0]) === "staff" ? l[0] : chi(l[0]), l[1] || "", l[2] || ""]; }); });
+    var U = {}, sec = S.sec; D.CH = (sec.approvate || []).slice().sort(function (a, b) { return a.id - b.id; }).map(function (t) { var h = S.top[t.id]; return h && h.l && h.l[0] ? scheda(t, h.l[0], U) : null; }).filter(Boolean); D.REV = (sec.revisione || []).map(function (t) { var h = S.top[t.id], c = h && h.l && h.l[0] ? scheda(t, h.l[0], U) : null; if (c) { c.rev = 1; c.mine = 0; } return c; }).filter(Boolean); D.CH.concat(D.REV).forEach(function (c) { c.lg = c.lg0.map(function (l) { return [chi(l[0]) === "staff" ? l[0] : chi(l[0]), l[1] || "", l[2] || ""]; }); });
     var VIA = {}; serv("via").forEach(function (m) { VIA[m.mid] = /^\s*\[?torn/i.test(m.x) ? 0 : 1; }); V.via = VIA;
     D.TH = {}; D.PX = D.PX && D.PX.$ ? D.PX : { $: 1 }; var FIN = [];
     Object.keys(GIOCO).forEach(function (k) {
@@ -164,6 +168,6 @@ window.EXCVIVO = (function () {
   }
   function vuoto() { D.CH = []; D.TH = {}; D.PX = { $: 1 }; Object.keys(GIOCO).forEach(function (k) { D.TH[k] = []; }); Object.keys(D.FG).forEach(function (k) { D.FG[k].th = []; }); D.CHAT = []; D.BIG = []; D.TEO = []; D.MOV = []; D.ON = []; D.END.st[0][0] = 0; D.END.st[1][0] = 0; }
 
-  var V = { ME: ME, F: F, BYF: BYF, T: T, CID: CID, SITO: SITO, MSG: MSG, BC: BC, AVA: AVA, UT: UT, SERV: SERV, disc: {}, ev: null, pren: {}, via: {}, mosso: {}, STAFF: STAFF, carica: carica, componi: componi, aggiorna: aggiorna, tavola: tavola, pagina: pagina, discussione: discussione, rispondi: rispondi, nuova: nuova, modifica: modifica, messaggi: messaggi, comandi: comandi, lancio: lancio, trova: trova, chi: chi, conta: conta, novita: novita, tutte: tutte, fondo: fondo, qs: qs, txt: txt, fold: fold, esc: esc, min: min, data: data, num: num, ls: ls, riga: riga, serv: serv, MIO: MIO, S: S, GIOCO: GIOCO, DOVE: DOVE };
+  var V = { ME: ME, F: F, BYF: BYF, T: T, CID: CID, SITO: SITO, MSG: MSG, BC: BC, AVA: AVA, UT: UT, SERV: SERV, disc: {}, ev: null, pren: {}, via: {}, mosso: {}, STAFF: STAFF, carica: carica, componi: componi, aggiorna: aggiorna, tavola: tavola, pagina: pagina, discussione: discussione, rispondi: rispondi, nuova: nuova, modifica: modifica, messaggi: messaggi, comandi: comandi, lancio: lancio, trova: trova, chi: chi, conta: conta, novita: novita, sposta: sposta, chiudi: chiudi, tutte: tutte, fondo: fondo, qs: qs, txt: txt, fold: fold, esc: esc, min: min, data: data, num: num, ls: ls, riga: riga, serv: serv, MIO: MIO, S: S, GIOCO: GIOCO, DOVE: DOVE };
   return V;
 });

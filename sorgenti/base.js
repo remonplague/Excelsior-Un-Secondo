@@ -19,7 +19,7 @@
   function img(id, w, h, alt) { return '<img class="ph" loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + PH(id, w, h) + '" alt="' + esc(alt || "") + '">'; }
   var CH = {}, MINE = [];
   function personaggi() {
-    Object.keys(CH).forEach(function (k) { delete CH[k]; }); D.CH.forEach(function (c) { CH[c.k] = c; }); MINE.length = 0; D.CH.forEach(function (c) { if (c.mine) MINE.push(c); });
+    Object.keys(CH).forEach(function (k) { delete CH[k]; }); D.CH.forEach(function (c) { CH[c.k] = c; }); (D.REV || []).forEach(function (c) { if (!CH[c.k]) CH[c.k] = c; }); MINE.length = 0; D.CH.forEach(function (c) { if (c.mine) MINE.push(c); });
     /* chi non ha ancora una scheda gioca comunque con il sito: un personaggio vuoto con il suo nome */
     if (!MINE.length) { CH.io = { k: "io", ombra: 1, n: L && L.ME.name || "Ospite", al: "ancora senza maschera", role: "ancora senza scheda", img: L && L.ME.ava || D.VOLTI[0], c: "#E8202F", sq: "solo", grp: "Indipendente", o: "scienza", by: L && L.ME.name || "", st: [2, 2, 2, 2, 2, 2], rk: 1, hp: 30, fo: 30, lg: [], pw: [], q: "", civ: ["Nessuno", ""] }; MINE.push(CH.io); }
   } personaggi();
