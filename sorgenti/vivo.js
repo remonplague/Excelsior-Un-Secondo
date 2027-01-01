@@ -159,12 +159,21 @@ window.EXCVIVO = (function () {
   function fondo(G, f) { var via = 0; return pool(G, 5, function (g) { if (via) return; return messaggi(g[1].id).then(function (R) { if (f(g, R.l.map(function (m) { var c = comandi(m); return { id: m.id, testo: c.testo, w: c.come ? chi(c.come) : c.firma || m.nick }; })) === false) via = 1; }); }); }
 
   /* ---------- le novità mentre guardi ---------- */
-  function novita(f) { var fermo = 0; setInterval(function () { if (d.hidden || fermo) return; fermo = 1; pagina("/").then(function (g) { var B = tavola(g.doc); if (!B) return; S.on = B.$on; var prima = {}; Object.keys(S.top).forEach(function (t) { prima[t] = S.top[t].s; }); return aggiorna(B).then(function (K) { if (!K.length) return; componi(); var N = []; K.forEach(function (k) { if (GIOCO[k] || D.FG[k]) (S.sec[k] || []).forEach(function (t) { if (t.lm !== ME.mid && !SERV[t.id] && S.top[t.id] && prima[t.id] !== S.top[t.id].s) N.push([k, t, S.top[t.id]]); }); }); f(N, K); }); }).catch(function () { }).then(function () { fermo = 0; }); }, 75e3); }
+  /* niente letture di nascosto della pagina principale: ForumFree le conterebbe come visite (termini, 2.5). Le novità arrivano dalla sua API, una sezione alla volta: quella che stai guardando e, a giro, un altro paio.
+     La pagina principale si rilegge solo quando la persona si sposta davvero, e al massimo ogni cinque minuti. */
+  function copia(l) { var B = {}; Object.keys(S.b).forEach(function (k) { B[k] = S.b[k]; }); B.$on = S.on || []; l.forEach(function (k) { if (S.b[k]) S.b[k] = "-"; }); return B; }
+  function novita(f) {
+    var fermo = 0, giro = 0, K0 = Object.keys(F); function dove() { var h = location.hash.split("/"); return /^#(luogo|giocata|fg|disc)$/.test(h[0]) ? h[1] : ""; }
+    function leggi(Bp) { if (d.hidden || fermo) return; fermo = 1; var prima = {}; Object.keys(S.top).forEach(function (t) { prima[t] = S.top[t].s; }); return Bp().then(function (B) { if (!B) return; return aggiorna(B).then(function (K) { if (!K.length) return; componi(); var N = []; K.forEach(function (k) { if (GIOCO[k] || D.FG[k]) (S.sec[k] || []).forEach(function (t) { if (t.lm !== ME.mid && !SERV[t.id] && S.top[t.id] && prima[t.id] !== S.top[t.id].s) N.push([k, t, S.top[t.id]]); }); }); f(N, K); }); }).catch(function () { }).then(function () { fermo = 0; }); }
+    setInterval(function () { leggi(function () { var q = dove(), l = q ? [q] : []; for (var z = 0; z < K0.length && l.length < 3; z++) { var k = K0[giro++ % K0.length]; if (S.b[k] && l.indexOf(k) < 0) l.push(k); } return Promise.resolve(copia(l)); }); }, 75e3);
+    W.addEventListener("hashchange", function () { if (Date.now() - (S.tb || 0) > 3e5) { S.tb = Date.now(); leggi(function () { return pagina("/").then(function (g) { var B = tavola(g.doc); if (B) S.on = B.$on; return B; }); }); } });
+  }
 
   function carica() {
     if (MSG || ME.guest && CFG.LOCK) { vuoto(); return Promise.resolve(); }
     var qui = d.body.id === "board" && !/[?&]act=/.test(location.search) ? tavola(d) : null;
-    return (qui ? Promise.resolve(qui) : pagina("/").then(function (g) { return tavola(g.doc); })).then(function (B) { if (!B) { vuoto(); return; } S.on = B.$on; return aggiorna(B, !S.tt || Date.now() - S.tt > 36e5 * 6).then(componi); }).catch(function (e) { if (W.console) console.warn("Excelsior", e); if (Object.keys(S.sec).length) componi(); else vuoto(); });
+    var sz = BYF[+((BC.match(/(?:^| )f(\d{5,})/) || [])[1] || qs("f"))], rec = !qui && Object.keys(S.b).length && Date.now() - (S.tb || 0) < 6e5;
+    return (qui ? Promise.resolve(qui) : rec ? Promise.resolve(copia(sz ? [sz] : [])) : pagina("/").then(function (g) { return tavola(g.doc); })).then(function (B) { if (!B) { vuoto(); return; } if (!rec) { S.tb = Date.now(); salva(); } S.on = B.$on; return aggiorna(B, !S.tt || Date.now() - S.tt > 36e5 * 6).then(componi); }).catch(function (e) { if (W.console) console.warn("Excelsior", e); if (Object.keys(S.sec).length) componi(); else vuoto(); });
   }
   function vuoto() { D.CH = []; D.TH = {}; D.PX = { $: 1 }; Object.keys(GIOCO).forEach(function (k) { D.TH[k] = []; }); Object.keys(D.FG).forEach(function (k) { D.FG[k].th = []; }); D.CHAT = []; D.BIG = []; D.TEO = []; D.MOV = []; D.ON = []; D.END.st[0][0] = 0; D.END.st[1][0] = 0; }
 
