@@ -4,469 +4,549 @@
   "f": 65124828,
   "t": "Edizione della sera",
   "d": "Il giornale della homepage",
-  "x": "[i]Questo messaggio è il giornale della homepage. Per un numero nuovo, rispondi qui con la stessa forma: il sito usa l'ultimo.[/i]\n\nTitolo: Un secondo che non c’è\nOcchiello: New York si ferma alle 18:42 e sette. Poi riparte, e nessuno se ne accorge. Quasi nessuno.\n\n[b]Articolo[/b]\nLa pioggia è rimasta in aria, e anche i taxi. Un cuoco di Hell’s Kitchen giura di aver visto la sua frittata ferma a mezzo metro dalla padella. L’ha mangiata lo stesso.\n\nIl sindaco parla di un guasto agli orologi. Gli orologi, sentiti dal nostro giornale, negano tutto.\n\nChi si muoveva in quel secondo è pregato di scriverci. Garantiamo il silenzio, o almeno un nome inventato.\n\n[b]Brevi[/b]\nAperta la porta su Yancy Street | Larga come un autobus. I residenti chiedono del parcheggio. | #luogo/manhattan\nLo schedario è aperto | Dieci eroi famosi cercano ancora qualcuno che li giochi. | #s-schedario\nPiove al contrario | Solo al 12 della 125esima. Un signore è rimasto asciutto. | #luogo/harlem\n\n[b]Ultim'ora[/b]\n19:04 | Il traffico riparte. Nessuno sa perché si era fermato.\nMeteo | pioggia fino a mezzanotte, e cade normale.\nHarlem | il concerto continua, anche senza luce.\nYancy Street | trovata una vetrina rotta. Johnny Storm: «Era già così».\nMetro | la linea 7 porta ritardo. Per una volta, di un secondo esatto.\nQueens | restituito un gatto. L’albero ringrazia.\n\n[b]Calendario[/b]\n2027-01-09 | Pizza sul tetto | Si chiacchiera tutti insieme, dalle nove di sera. Maschere facoltative. | #s-tetto\n2027-01-17 | Atto primo | Il primo evento dello staff: chi ha rubato il secondo? Si gioca in gruppo. | #lavagna\n2027-01-24 | Basket | X-Men contro tutti gli altri, al campetto. Niente poteri. Nessuno ci crede.\n2027-01-31 | Contest | Ultimo giorno per la prima pagina più bella. | #fg/giochi\n2027-02-14 | Il ballo | Il Club Infernale invita. Si entra in nero."
+  "x": "[i]Questo messaggio è il giornale della homepage. Per un numero nuovo, rispondi qui con la stessa forma: il sito usa l'ultimo.[/i]\n\nTitolo: Un secondo che non c’è\nOcchiello: New York si ferma alle 18:42 e sette. Poi riparte, e nessuno se ne accorge. Quasi nessuno.\n\n[b]Articolo[/b]\nLa pioggia è rimasta in aria, e anche i taxi. Un cuoco di Hell’s Kitchen giura di aver visto la sua frittata ferma a mezzo metro dalla padella. L’ha mangiata lo stesso.\n\nIl sindaco parla di un guasto agli orologi. Gli orologi, sentiti dal nostro giornale, negano tutto.\n\nChi si muoveva in quel secondo è pregato di scriverci. Garantiamo il silenzio, o almeno un nome inventato.\n\n[b]Brevi[/b]\nAperta la porta su Yancy Street | Larga come un autobus. I residenti chiedono del parcheggio. | #luogo/manhattan\nLo schedario è aperto | Dieci eroi famosi cercano ancora qualcuno che li giochi. | #s-schedario\nPiove al contrario | Solo al 12 della 125esima. Un signore è rimasto asciutto. | #luogo/harlem\n\n[b]Ultim'ora[/b]\n19:04 | Il traffico riparte. Nessuno sa perché si era fermato.\nMeteo | pioggia fino a mezzanotte, e cade normale.\nHarlem | il concerto continua, anche senza luce.\nYancy Street | trovata una vetrina rotta. Johnny Storm: «Era già così».\nMetro | la linea 7 porta ritardo. Per una volta, di un secondo esatto.\nQueens | restituito un gatto. L’albero ringrazia.\n\n[b]Calendario[/b]\n2027-01-09 | Pizza sul tetto | Si chiacchiera tutti insieme, dalle nove di sera. Maschere facoltative. | #s-tetto\n2027-01-17 | Atto primo | Il primo evento dello staff: chi ha rubato il secondo? Si gioca in gruppo. | #lavagna\n2027-01-24 | Basket | X-Men contro tutti gli altri, al campetto. Niente poteri. Nessuno ci crede.\n2027-01-31 | Contest | Ultimo giorno per la prima pagina più bella. | #fg/giochi\n2027-02-14 | Il ballo | Il Club Infernale invita. Si entra in nero.",
+  "m": 9000
  },
  {
   "k": "liberi",
   "f": 65124835,
   "t": "Cercasi eroe",
   "d": "I famosi ancora liberi, e gli annunci",
-  "x": "[i]Il primo messaggio è l'elenco dei famosi ancora liberi. Chi ha una scheda approvata sparisce da solo.[/i]\n\n[b]Steve Rogers[/b]\nCapitan America | Avengers | #E0343F\nSi è svegliato in un secolo che non conosce. Tiene la porta aperta a tutti e non sa usare il citofono.\n\n[b]Tony Stark[/b]\nIron Man | Avengers | #E0343F\nCostruisce soluzioni a problemi che ha creato lui, e ci mette la firma.\n\n[b]Thor[/b]\nDio del tuono | Asgard | #93B0A0\nAma i mortali, il cibo dei mortali e rompere i bicchieri quando è contento.\n\n[b]Natasha Romanoff[/b]\nVedova Nera | Avengers | #E0343F\nHa avuto nove nomi. Con te ne userebbe uno vero, forse.\n\n[b]Carol Danvers[/b]\nCapitan Marvel | Avengers | #E0343F\nLe hanno detto «calmati» una volta sola.\n\n[b]Stephen Strange[/b]\nDoctor Strange | Difensori | #C28A58\nUn chirurgo arrogante che ha perso le mani e ha trovato una porta.\n\n[b]Reed Richards[/b]\nMister Fantastic | Fantastici Quattro | #A9B4C2\nRisolve l'universo a colazione e dimentica la colazione.\n\n[b]Logan[/b]\nWolverine | X-Men | #D3AC50\nNon ricorda chi era. Se glielo chiedi, ricorda di doversene andare.\n\n[b]Kamala Khan[/b]\nMs. Marvel | Young Avengers | #D9AF8A\nScrive racconti sugli eroi. Adesso deve correggerli.\n\n[b]Victor von Doom[/b]\nDottor Destino | Indipendente | #B4B4BA\nHa ragione. Il problema è che lo sa."
+  "x": "[i]Il primo messaggio è l'elenco dei famosi ancora liberi. Chi ha una scheda approvata sparisce da solo.[/i]\n\n[b]Steve Rogers[/b]\nCapitan America | Avengers | #E0343F\nSi è svegliato in un secolo che non conosce. Tiene la porta aperta a tutti e non sa usare il citofono.\n\n[b]Tony Stark[/b]\nIron Man | Avengers | #E0343F\nCostruisce soluzioni a problemi che ha creato lui, e ci mette la firma.\n\n[b]Thor[/b]\nDio del tuono | Asgard | #93B0A0\nAma i mortali, il cibo dei mortali e rompere i bicchieri quando è contento.\n\n[b]Natasha Romanoff[/b]\nVedova Nera | Avengers | #E0343F\nHa avuto nove nomi. Con te ne userebbe uno vero, forse.\n\n[b]Carol Danvers[/b]\nCapitan Marvel | Avengers | #E0343F\nLe hanno detto «calmati» una volta sola.\n\n[b]Stephen Strange[/b]\nDoctor Strange | Difensori | #C28A58\nUn chirurgo arrogante che ha perso le mani e ha trovato una porta.\n\n[b]Reed Richards[/b]\nMister Fantastic | Fantastici Quattro | #A9B4C2\nRisolve l'universo a colazione e dimentica la colazione.\n\n[b]Logan[/b]\nWolverine | X-Men | #D3AC50\nNon ricorda chi era. Se glielo chiedi, ricorda di doversene andare.\n\n[b]Kamala Khan[/b]\nMs. Marvel | Young Avengers | #D9AF8A\nScrive racconti sugli eroi. Adesso deve correggerli.\n\n[b]Victor von Doom[/b]\nDottor Destino | Indipendente | #B4B4BA\nHa ragione. Il problema è che lo sa.",
+  "m": 9000
  },
  {
   "k": "tetto",
   "f": 65124836,
   "t": "Il tetto",
   "d": "La chiacchierata della homepage",
-  "x": "[i]Qui nessuno deve salvare nessuno. Ogni risposta compare sul tetto, in homepage.[/i]"
+  "x": "[i]Qui nessuno deve salvare nessuno. Ogni risposta compare sul tetto, in homepage.[/i]",
+  "m": 9000
  },
  {
   "k": "muro",
   "f": 65124836,
   "t": "Scritto sul muro",
   "d": "Una cosa bella di oggi",
-  "x": "[i]Una cosa bella di oggi, in una riga. Le ultime due si leggono sul tetto.[/i]"
+  "x": "[i]Una cosa bella di oggi, in una riga. Le ultime due si leggono sul tetto.[/i]",
+  "m": 9000
  },
  {
   "k": "teorie",
   "f": 65124836,
   "t": "Chi ha rubato il secondo?",
   "d": "Le teorie attaccate alla lavagna",
-  "x": "[i]Una teoria per messaggio. Lo staff legge tutto e, ogni tanto, copia.[/i]"
+  "x": "[i]Una teoria per messaggio. Lo staff legge tutto e, ogni tanto, copia.[/i]",
+  "m": 9000
  },
  {
   "k": "mosso",
   "f": 65124836,
   "t": "Chi si muoveva",
   "d": "In quel secondo, tu dov'eri?",
-  "x": "[i]Chi si muoveva in quel secondo, e che cosa stava facendo.[/i]"
+  "x": "[i]Chi si muoveva in quel secondo, e che cosa stava facendo.[/i]",
+  "m": 9000
  },
  {
   "k": "via",
   "f": 65124828,
   "t": "Chi è via",
   "d": "I sette giorni si fermano",
-  "x": "[i]Si scrive da solo quando premi «Sono via». Finché sei via, nessuna scadenza.[/i]"
+  "x": "[i]Si scrive da solo quando premi «Sono via». Finché sei via, nessuna scadenza.[/i]",
+  "m": 9000
  },
  {
   "r": "liberi",
-  "x": "[b]Steve Rogers[/b]\nCapitan America, Avengers\nSi è svegliato in un secolo che non conosce. Tiene la porta aperta a tutti e non sa usare il citofono.\n\n[b]Tony Stark[/b]\nIron Man, Avengers\nCostruisce soluzioni a problemi che ha creato lui, e ci mette la firma.\n\n[b]Thor[/b]\nDio del tuono, Asgard\nAma i mortali, il cibo dei mortali e rompere i bicchieri quando è contento.\n\n[b]Natasha Romanoff[/b]\nVedova Nera, Avengers\nHa avuto nove nomi. Con te ne userebbe uno vero, forse.\n\n[b]Carol Danvers[/b]\nCapitan Marvel, Avengers\nLe hanno detto «calmati» una volta sola.\n\n[b]Stephen Strange[/b]\nDoctor Strange, Difensori\nUn chirurgo arrogante che ha perso le mani e ha trovato una porta.\n\n[b]Un Pietro per Wanda[/b]\nFamiglia\nUn fratello velocissimo, anche in ritardo. Wanda gli tiene il posto a tavola.\n\n[b]Una nemesi all’altezza[/b]\nPer Susan\nQualcuno che la veda anche quando sparisce."
+  "x": "[b]Steve Rogers[/b]\nCapitan America, Avengers\nSi è svegliato in un secolo che non conosce. Tiene la porta aperta a tutti e non sa usare il citofono.\n\n[b]Tony Stark[/b]\nIron Man, Avengers\nCostruisce soluzioni a problemi che ha creato lui, e ci mette la firma.\n\n[b]Thor[/b]\nDio del tuono, Asgard\nAma i mortali, il cibo dei mortali e rompere i bicchieri quando è contento.\n\n[b]Natasha Romanoff[/b]\nVedova Nera, Avengers\nHa avuto nove nomi. Con te ne userebbe uno vero, forse.\n\n[b]Carol Danvers[/b]\nCapitan Marvel, Avengers\nLe hanno detto «calmati» una volta sola.\n\n[b]Stephen Strange[/b]\nDoctor Strange, Difensori\nUn chirurgo arrogante che ha perso le mani e ha trovato una porta.\n\n[b]Un Pietro per Wanda[/b]\nFamiglia\nUn fratello velocissimo, anche in ritardo. Wanda gli tiene il posto a tavola.\n\n[b]Una nemesi all’altezza[/b]\nPer Susan\nQualcuno che la veda anche quando sparisce.",
+  "m": 9000
  },
  {
   "k": "pg:susan",
   "f": 65124832,
   "t": "Susan Storm",
   "d": "Donna Invisibile",
-  "x": "Nome: Susan Storm\nMaschera: Donna Invisibile\nSquadra: Fantastici Quattro\nPotere: Scienza strana\nDa dove viene: Scienza strana (raggi cosmici)\nLivello: 4\nSalute: 60\nEnergia: 150\nMischia: 2\nAgilità: 2\nResistenza: 2\nVigilanza: 5\nEgo: 6\nLogica: 3\nEtà: 25 anni\nAbita: Manhattan, Baxter Building\nLavoro: Avventuriera\nChi sa chi è: Pubblica: tutta New York sa chi è\nRitratto: 1779399722752-34299f590b7b\nColore: #A9B4C2\nGiocato da: Skylark\nFrase: Non serve essere visti per farsi sentire.\n\n[b]Che aspetto ha[/b]\nCapelli chiari, postura da chi è cresciuta facendo da madre a un fratello più piccolo. Quando si arrabbia i bicchieri vicino a lei tremano, e poi si vede solo il tremito.\n\n[b]Com'è dentro[/b]\nPaziente fino a quando non lo è più. Tiene insieme una famiglia di geni, fuochi e sassi, e lo fa sembrare facile.\n\n[b]Che cosa è successo[/b]\nHa seguito Reed Richards nel volo che doveva portarli tra le stelle per primi. I raggi cosmici hanno cambiato i piani: sono tornati in quattro, e nessuno era più lo stesso. Per i giornali è «la ragazza invisibile», un titolo che le sta più stretto ogni giorno.\n\n[b]Chi sa il suo nome[/b]\nLa donna più fotografata di Manhattan. Per una che sa sparire, è una bella ironia.\n\n[b]Che cosa sa fare[/b]\nInvisibilità: Sparisce, e fa sparire quello che tocca.\nCampo di forza: Uno scudo trasparente che ferma un camion.\nSpinta: Lo stesso scudo, ma lanciato.\n\n[b]Il punto debole[/b]\nMette la famiglia davanti a tutto, anche a se stessa.\n\n[b]Le persone[/b]\nJohnny Storm | il fratello | famiglia\nPeter Parker | il ragazzo in calzamaglia | curiosità\nEmma Frost | una rivale da salotto | attrito"
+  "x": "Nome: Susan Storm\nMaschera: Donna Invisibile\nSquadra: Fantastici Quattro\nPotere: Scienza strana\nDa dove viene: Scienza strana (raggi cosmici)\nLivello: 4\nSalute: 60\nEnergia: 150\nMischia: 2\nAgilità: 2\nResistenza: 2\nVigilanza: 5\nEgo: 6\nLogica: 3\nEtà: 25 anni\nAbita: Manhattan, Baxter Building\nLavoro: Avventuriera\nChi sa chi è: Pubblica: tutta New York sa chi è\nRitratto: 1779399722752-34299f590b7b\nColore: #A9B4C2\nGiocato da: Skylark\nFrase: Non serve essere visti per farsi sentire.\n\n[b]Che aspetto ha[/b]\nCapelli chiari, postura da chi è cresciuta facendo da madre a un fratello più piccolo. Quando si arrabbia i bicchieri vicino a lei tremano, e poi si vede solo il tremito.\n\n[b]Com'è dentro[/b]\nPaziente fino a quando non lo è più. Tiene insieme una famiglia di geni, fuochi e sassi, e lo fa sembrare facile.\n\n[b]Che cosa è successo[/b]\nHa seguito Reed Richards nel volo che doveva portarli tra le stelle per primi. I raggi cosmici hanno cambiato i piani: sono tornati in quattro, e nessuno era più lo stesso. Per i giornali è «la ragazza invisibile», un titolo che le sta più stretto ogni giorno.\n\n[b]Chi sa il suo nome[/b]\nLa donna più fotografata di Manhattan. Per una che sa sparire, è una bella ironia.\n\n[b]Che cosa sa fare[/b]\nInvisibilità: Sparisce, e fa sparire quello che tocca.\nCampo di forza: Uno scudo trasparente che ferma un camion.\nSpinta: Lo stesso scudo, ma lanciato.\n\n[b]Il punto debole[/b]\nMette la famiglia davanti a tutto, anche a se stessa.\n\n[b]Le persone[/b]\nJohnny Storm | il fratello | famiglia\nPeter Parker | il ragazzo in calzamaglia | curiosità\nEmma Frost | una rivale da salotto | attrito",
+  "m": 9000
  },
  {
   "k": "pg:peter",
   "f": 65124832,
   "t": "Peter Parker",
   "d": "Spider-Man",
-  "x": "Nome: Peter Parker\nMaschera: Spider-Man\nSquadra: Indipendente\nPotere: Scienza strana\nDa dove viene: Scienza strana (un ragno radioattivo)\nLivello: 4\nSalute: 90\nEnergia: 90\nMischia: 5\nAgilità: 7\nResistenza: 3\nVigilanza: 3\nEgo: 0\nLogica: 4\nEtà: 19 anni\nAbita: Queens, Forest Hills\nLavoro: Studente e fotografo\nChi sa chi è: Segreta\nRitratto: 1666040508833-b4fceb7445ef\nColore: #B4B4BA\nGiocato da: Mirai\nFrase: Mi scusi, signora, le sto incollando il ladro al lampione.\n\n[b]Che aspetto ha[/b]\nMagro, spettinato, occhiaie da chi dorme quattro ore. In costume si muove come se il vuoto fosse un pavimento.\n\n[b]Com'è dentro[/b]\nParla quando ha paura, quindi parla sempre. Si prende la colpa anche della pioggia.\n\n[b]Che cosa è successo[/b]\nUn morso, una forza che non aveva chiesto e un ladro lasciato scappare. Da quella sera ha capito che potere e responsabilità arrivano insieme, e che il conto lo paga sempre qualcun altro.\n\n[b]Chi sa il suo nome[/b]\nUno studente che arriva tardi, vende foto al Bugle e ha sempre un livido che non sa spiegare.\n\n[b]Che cosa sa fare[/b]\nSenso di ragno: Un brivido un attimo prima del guaio.\nRagnatela: Si aggrappa, trattiene, tappa buchi.\nAderenza: Muri, soffitti, treni in corsa.\n\n[b]Il punto debole[/b]\nNon lascia mai nessuno indietro, nemmeno chi se lo merita.\n\n[b]Le persone[/b]\nFelicia Hardy | la gatta sui tetti | scintille\nSusan Storm | la signora del 35° piano | ammirazione\nMatt Murdock | il diavolo del quartiere accanto | alleanza"
+  "x": "Nome: Peter Parker\nMaschera: Spider-Man\nSquadra: Indipendente\nPotere: Scienza strana\nDa dove viene: Scienza strana (un ragno radioattivo)\nLivello: 4\nSalute: 90\nEnergia: 90\nMischia: 5\nAgilità: 7\nResistenza: 3\nVigilanza: 3\nEgo: 0\nLogica: 4\nEtà: 19 anni\nAbita: Queens, Forest Hills\nLavoro: Studente e fotografo\nChi sa chi è: Segreta\nRitratto: 1666040508833-b4fceb7445ef\nColore: #B4B4BA\nGiocato da: Mirai\nFrase: Mi scusi, signora, le sto incollando il ladro al lampione.\n\n[b]Che aspetto ha[/b]\nMagro, spettinato, occhiaie da chi dorme quattro ore. In costume si muove come se il vuoto fosse un pavimento.\n\n[b]Com'è dentro[/b]\nParla quando ha paura, quindi parla sempre. Si prende la colpa anche della pioggia.\n\n[b]Che cosa è successo[/b]\nUn morso, una forza che non aveva chiesto e un ladro lasciato scappare. Da quella sera ha capito che potere e responsabilità arrivano insieme, e che il conto lo paga sempre qualcun altro.\n\n[b]Chi sa il suo nome[/b]\nUno studente che arriva tardi, vende foto al Bugle e ha sempre un livido che non sa spiegare.\n\n[b]Che cosa sa fare[/b]\nSenso di ragno: Un brivido un attimo prima del guaio.\nRagnatela: Si aggrappa, trattiene, tappa buchi.\nAderenza: Muri, soffitti, treni in corsa.\n\n[b]Il punto debole[/b]\nNon lascia mai nessuno indietro, nemmeno chi se lo merita.\n\n[b]Le persone[/b]\nFelicia Hardy | la gatta sui tetti | scintille\nSusan Storm | la signora del 35° piano | ammirazione\nMatt Murdock | il diavolo del quartiere accanto | alleanza",
+  "m": 9000
  },
  {
   "k": "pg:wanda",
   "f": 65124832,
   "t": "Wanda Maximoff",
   "d": "Scarlet",
-  "x": "Nome: Wanda Maximoff\nMaschera: Scarlet\nSquadra: Avengers\nPotere: Magia\nDa dove viene: Scienza strana, magia del caos\nLivello: 5\nSalute: 90\nEnergia: 150\nMischia: 2\nAgilità: 2\nResistenza: 3\nVigilanza: 5\nEgo: 8\nLogica: 5\nEtà: 24 anni\nAbita: Manhattan, Avengers Tower\nLavoro: Avventuriera\nChi sa chi è: Pubblica, ma nessuno la capisce\nRitratto: 1568633782872-67d29d4615d2\nColore: #E0343F\nGiocato da: Skylark\nFrase: Le probabilità non sono fortuna. Sono carte, e le mescolo io.\n\n[b]Che aspetto ha[/b]\nOcchi scuri, mani che non stanno mai ferme. Quando usa il potere l'aria intorno alle dita diventa rossa, come carta che brucia piano.\n\n[b]Com'è dentro[/b]\nGentile con gli estranei, spietata con se stessa. Non dice mai «per caso».\n\n[b]Che cosa è successo[/b]\nScappata da un villaggio che gridava «strega», ha avuto prima la protezione sbagliata, poi quella giusta: gli Avengers. Da qualche tempo sogna un ragazzo con i suoi occhi che la chiama mamma. Non l'ha detto a nessuno.\n\n[b]Chi sa il suo nome[/b]\nFa la spesa al Village e paga sempre in contanti. Le monete cadono tutte di testa.\n\n[b]Che cosa sa fare[/b]\nMalocchio: Qualcosa va storto a chi ha davanti.\nProtezione: Il colpo che doveva arrivare non arriva.\nPortale: Una porta, se sa dove vuole andare.\n\n[b]Il punto debole[/b]\nSe smette di controllarsi, smette di controllarsi anche il mondo.\n\n[b]Le persone[/b]\nMagnus Django Maximoff | un ragazzo che le somiglia troppo | mistero\nLoki | chi finge di insegnarle | sospetto\nEmma Frost | la donna che le legge dentro | attrito"
+  "x": "Nome: Wanda Maximoff\nMaschera: Scarlet\nSquadra: Avengers\nPotere: Magia\nDa dove viene: Scienza strana, magia del caos\nLivello: 5\nSalute: 90\nEnergia: 150\nMischia: 2\nAgilità: 2\nResistenza: 3\nVigilanza: 5\nEgo: 8\nLogica: 5\nEtà: 24 anni\nAbita: Manhattan, Avengers Tower\nLavoro: Avventuriera\nChi sa chi è: Pubblica, ma nessuno la capisce\nRitratto: 1568633782872-67d29d4615d2\nColore: #E0343F\nGiocato da: Skylark\nFrase: Le probabilità non sono fortuna. Sono carte, e le mescolo io.\n\n[b]Che aspetto ha[/b]\nOcchi scuri, mani che non stanno mai ferme. Quando usa il potere l'aria intorno alle dita diventa rossa, come carta che brucia piano.\n\n[b]Com'è dentro[/b]\nGentile con gli estranei, spietata con se stessa. Non dice mai «per caso».\n\n[b]Che cosa è successo[/b]\nScappata da un villaggio che gridava «strega», ha avuto prima la protezione sbagliata, poi quella giusta: gli Avengers. Da qualche tempo sogna un ragazzo con i suoi occhi che la chiama mamma. Non l'ha detto a nessuno.\n\n[b]Chi sa il suo nome[/b]\nFa la spesa al Village e paga sempre in contanti. Le monete cadono tutte di testa.\n\n[b]Che cosa sa fare[/b]\nMalocchio: Qualcosa va storto a chi ha davanti.\nProtezione: Il colpo che doveva arrivare non arriva.\nPortale: Una porta, se sa dove vuole andare.\n\n[b]Il punto debole[/b]\nSe smette di controllarsi, smette di controllarsi anche il mondo.\n\n[b]Le persone[/b]\nMagnus Django Maximoff | un ragazzo che le somiglia troppo | mistero\nLoki | chi finge di insegnarle | sospetto\nEmma Frost | la donna che le legge dentro | attrito",
+  "m": 9000
  },
  {
   "k": "pg:felicia",
   "f": 65124832,
   "t": "Felicia Hardy",
   "d": "Black Cat",
-  "x": "Nome: Felicia Hardy\nMaschera: Black Cat\nSquadra: Indipendente\nPotere: Allenamento\nDa dove viene: Addestramento speciale\nLivello: 3\nSalute: 60\nEnergia: 90\nMischia: 3\nAgilità: 4\nResistenza: 2\nVigilanza: 3\nEgo: 3\nLogica: 2\nEtà: 23 anni\nAbita: Dove capita, purché all'ultimo piano\nLavoro: Ladra\nChi sa chi è: Segreta, ma ci gioca\nRitratto: 1642182804750-48d6b46371f8\nColore: #B4B4BA\nGiocato da: Akio\nFrase: Non l'ho rubato. L'ho spostato in mani più belle.\n\n[b]Che aspetto ha[/b]\nCapelli quasi bianchi, sorriso da chi conosce già la combinazione. Cammina sui cornicioni come altri in corridoio.\n\n[b]Com'è dentro[/b]\nMente su tutto tranne che sulle cose importanti, e non ti dice mai quali sono.\n\n[b]Che cosa è successo[/b]\nFiglia di un ladro famoso finito in prigione, ha deciso che l'Era degli Eroi sarà anche l'età d'oro dei ladri. O almeno di una ladra.\n\n[b]Chi sa il suo nome[/b]\nAlle feste la presentano come «consulente per la sicurezza». Ride sempre lei per prima.\n\n[b]Che cosa sa fare[/b]\nSfortuna: Chi la insegue inciampa.\nAcrobazie: Tetti, grondaie, lampadari.\nMani leggere: Orologi, portafogli, prove.\n\n[b]Il punto debole[/b]\nLe piacciono le cose che non può tenere.\n\n[b]Le persone[/b]\nPeter Parker | il ragno che la insegue | scintille\nMatt Murdock | l'avvocato che sente tutto | gioco"
+  "x": "Nome: Felicia Hardy\nMaschera: Black Cat\nSquadra: Indipendente\nPotere: Allenamento\nDa dove viene: Addestramento speciale\nLivello: 3\nSalute: 60\nEnergia: 90\nMischia: 3\nAgilità: 4\nResistenza: 2\nVigilanza: 3\nEgo: 3\nLogica: 2\nEtà: 23 anni\nAbita: Dove capita, purché all'ultimo piano\nLavoro: Ladra\nChi sa chi è: Segreta, ma ci gioca\nRitratto: 1642182804750-48d6b46371f8\nColore: #B4B4BA\nGiocato da: Akio\nFrase: Non l'ho rubato. L'ho spostato in mani più belle.\n\n[b]Che aspetto ha[/b]\nCapelli quasi bianchi, sorriso da chi conosce già la combinazione. Cammina sui cornicioni come altri in corridoio.\n\n[b]Com'è dentro[/b]\nMente su tutto tranne che sulle cose importanti, e non ti dice mai quali sono.\n\n[b]Che cosa è successo[/b]\nFiglia di un ladro famoso finito in prigione, ha deciso che l'Era degli Eroi sarà anche l'età d'oro dei ladri. O almeno di una ladra.\n\n[b]Chi sa il suo nome[/b]\nAlle feste la presentano come «consulente per la sicurezza». Ride sempre lei per prima.\n\n[b]Che cosa sa fare[/b]\nSfortuna: Chi la insegue inciampa.\nAcrobazie: Tetti, grondaie, lampadari.\nMani leggere: Orologi, portafogli, prove.\n\n[b]Il punto debole[/b]\nLe piacciono le cose che non può tenere.\n\n[b]Le persone[/b]\nPeter Parker | il ragno che la insegue | scintille\nMatt Murdock | l'avvocato che sente tutto | gioco",
+  "m": 9000
  },
  {
   "k": "pg:jean",
   "f": 65124832,
   "t": "Jean Grey",
   "d": "Marvel Girl",
-  "x": "Nome: Jean Grey\nMaschera: Marvel Girl\nSquadra: X-Men\nPotere: Mutante\nDa dove viene: Mutante\nLivello: 4\nSalute: 60\nEnergia: 150\nMischia: 1\nAgilità: 3\nResistenza: 2\nVigilanza: 5\nEgo: 5\nLogica: 4\nEtà: 19 anni\nAbita: Westchester, la scuola\nLavoro: Studentessa\nChi sa chi è: Segreta\nRitratto: 1758783504873-8e5015efeaca\nColore: #D3AC50\nGiocato da: Skylark\nFrase: Ti ho sentito. No, non hai parlato.\n\n[b]Che aspetto ha[/b]\nCapelli rossi che si muovono anche senza vento, sguardo di chi ascolta due conversazioni insieme.\n\n[b]Com'è dentro[/b]\nDolce, precisa, ostinata. Bussa sempre, anche alle menti.\n\n[b]Che cosa è successo[/b]\nA dieci anni ha sentito morire la sua migliore amica dall'interno, e ha chiuso la porta. Charles Xavier le ha insegnato a riaprirla solo quando vuole lei.\n\n[b]Chi sa il suo nome[/b]\nUna studentessa modello, almeno finché le matite sul banco non cominciano a girare da sole.\n\n[b]Che cosa sa fare[/b]\nTelecinesi: Sposta quello che pensa di spostare.\nTelepatia: Ascolta, parla, protegge.\nBarriera: Ferma le cose a mezz'aria.\n\n[b]Il punto debole[/b]\nSente anche quello che non vorrebbe.\n\n[b]Le persone[/b]\nEmma Frost | la Regina che le legge dentro | nemica\nOroro Munroe | la compagna di stanza | amicizia"
+  "x": "Nome: Jean Grey\nMaschera: Marvel Girl\nSquadra: X-Men\nPotere: Mutante\nDa dove viene: Mutante\nLivello: 4\nSalute: 60\nEnergia: 150\nMischia: 1\nAgilità: 3\nResistenza: 2\nVigilanza: 5\nEgo: 5\nLogica: 4\nEtà: 19 anni\nAbita: Westchester, la scuola\nLavoro: Studentessa\nChi sa chi è: Segreta\nRitratto: 1758783504873-8e5015efeaca\nColore: #D3AC50\nGiocato da: Skylark\nFrase: Ti ho sentito. No, non hai parlato.\n\n[b]Che aspetto ha[/b]\nCapelli rossi che si muovono anche senza vento, sguardo di chi ascolta due conversazioni insieme.\n\n[b]Com'è dentro[/b]\nDolce, precisa, ostinata. Bussa sempre, anche alle menti.\n\n[b]Che cosa è successo[/b]\nA dieci anni ha sentito morire la sua migliore amica dall'interno, e ha chiuso la porta. Charles Xavier le ha insegnato a riaprirla solo quando vuole lei.\n\n[b]Chi sa il suo nome[/b]\nUna studentessa modello, almeno finché le matite sul banco non cominciano a girare da sole.\n\n[b]Che cosa sa fare[/b]\nTelecinesi: Sposta quello che pensa di spostare.\nTelepatia: Ascolta, parla, protegge.\nBarriera: Ferma le cose a mezz'aria.\n\n[b]Il punto debole[/b]\nSente anche quello che non vorrebbe.\n\n[b]Le persone[/b]\nEmma Frost | la Regina che le legge dentro | nemica\nOroro Munroe | la compagna di stanza | amicizia",
+  "m": 9000
  },
  {
   "k": "pg:emma",
   "f": 65124832,
   "t": "Emma Frost",
   "d": "La Regina Bianca",
-  "x": "Nome: Emma Frost\nMaschera: La Regina Bianca\nSquadra: Club Infernale\nPotere: Mutante\nDa dove viene: Mutante\nLivello: 5\nSalute: 120\nEnergia: 180\nMischia: 2\nAgilità: 2\nResistenza: 4\nVigilanza: 6\nEgo: 4\nLogica: 8\nEtà: 27 anni\nAbita: Manhattan, Club Infernale\nLavoro: Magnate\nChi sa chi è: Pubblica, tranne la parte che conta\nRitratto: 1501441858156-e505fb04bfbc\nColore: #C04A5C\nGiocato da: Remo\nFrase: Tesoro, se l'avessi voluto lo avresti già fatto.\n\n[b]Che aspetto ha[/b]\nBianco, sempre. Occhiali scuri anche di notte, per cortesia verso chi teme di essere letto.\n\n[b]Com'è dentro[/b]\nElegante come una lama. Protegge i ragazzi mutanti con la stessa freddezza con cui rovina gli adulti.\n\n[b]Che cosa è successo[/b]\nHa costruito un impero da sola, a colpi di intuizioni di cui nessuno capiva l'origine. Il Club Infernale l'ha accolta come Regina. Lei ha già contato le caselle fino al Re.\n\n[b]Chi sa il suo nome[/b]\nLa stampa la adora. Scrive da sola le domande delle interviste, nella testa di chi le fa.\n\n[b]Che cosa sa fare[/b]\nComando: Una frase, e l'altro crede sia una sua idea.\nRicordi: Li legge, li sposta, li cancella.\nPelle di diamante: Dura, fredda, e per un po' senza telepatia.\n\n[b]Il punto debole[/b]\nNon chiede aiuto. Mai. Nemmeno quando dovrebbe.\n\n[b]Le persone[/b]\nJean Grey | un talento sprecato in buone maniere | nemica\nSusan Storm | una che non riesce a leggere quando sparisce | attrito"
+  "x": "Nome: Emma Frost\nMaschera: La Regina Bianca\nSquadra: Club Infernale\nPotere: Mutante\nDa dove viene: Mutante\nLivello: 5\nSalute: 120\nEnergia: 180\nMischia: 2\nAgilità: 2\nResistenza: 4\nVigilanza: 6\nEgo: 4\nLogica: 8\nEtà: 27 anni\nAbita: Manhattan, Club Infernale\nLavoro: Magnate\nChi sa chi è: Pubblica, tranne la parte che conta\nRitratto: 1501441858156-e505fb04bfbc\nColore: #C04A5C\nGiocato da: Remo\nFrase: Tesoro, se l'avessi voluto lo avresti già fatto.\n\n[b]Che aspetto ha[/b]\nBianco, sempre. Occhiali scuri anche di notte, per cortesia verso chi teme di essere letto.\n\n[b]Com'è dentro[/b]\nElegante come una lama. Protegge i ragazzi mutanti con la stessa freddezza con cui rovina gli adulti.\n\n[b]Che cosa è successo[/b]\nHa costruito un impero da sola, a colpi di intuizioni di cui nessuno capiva l'origine. Il Club Infernale l'ha accolta come Regina. Lei ha già contato le caselle fino al Re.\n\n[b]Chi sa il suo nome[/b]\nLa stampa la adora. Scrive da sola le domande delle interviste, nella testa di chi le fa.\n\n[b]Che cosa sa fare[/b]\nComando: Una frase, e l'altro crede sia una sua idea.\nRicordi: Li legge, li sposta, li cancella.\nPelle di diamante: Dura, fredda, e per un po' senza telepatia.\n\n[b]Il punto debole[/b]\nNon chiede aiuto. Mai. Nemmeno quando dovrebbe.\n\n[b]Le persone[/b]\nJean Grey | un talento sprecato in buone maniere | nemica\nSusan Storm | una che non riesce a leggere quando sparisce | attrito",
+  "m": 9000
  },
  {
   "k": "pg:magnus",
   "f": 65124832,
   "t": "Magnus Django Maximoff",
   "d": "Wiccan",
-  "x": "Nome: Magnus Django Maximoff\nMaschera: Wiccan\nSquadra: Young Avengers\nPotere: Magia\nDa dove viene: Mutante, magia del caos\nLivello: 3\nSalute: 60\nEnergia: 90\nMischia: 1\nAgilità: 2\nResistenza: 2\nVigilanza: 3\nEgo: 6\nLogica: 3\nEtà: 20 anni\nAbita: Greenwich Village, un divano\nLavoro: Studente\nChi sa chi è: Segreta, e doppia\nRitratto: 1629613378258-fa6b82a22dcf\nColore: #D9AF8A\nGiocato da: Skylark\nFrase: Lo voglio. Lo voglio. Lo voglio. Ecco, è successo.\n\n[b]Che aspetto ha[/b]\nRicci scuri, felpa di qualcun altro, le stesse mani inquiete di sua madre.\n\n[b]Com'è dentro[/b]\nCoraggioso a scatti. Prova le frasi importanti allo specchio e poi dice tutt'altro.\n\n[b]Che cosa è successo[/b]\nViene da un futuro che nessuno conosce ancora. Ha nascosto il suo nome e cerca un modo per avvicinarsi a sua madre senza spezzare il tempo. Il nome di suo nonno lo tiene ancora più nascosto.\n\n[b]Chi sa il suo nome[/b]\nDice di essere uno studente in scambio. Non dice da quale anno.\n\n[b]Che cosa sa fare[/b]\nFulmine: Azzurro, storto, bellissimo.\nIncantesimo a voce: Ripete quello che vuole finché succede.\nVolo: Decolla meglio di come atterra.\n\n[b]Il punto debole[/b]\nSe dice la verità, potrebbe non essere mai nato.\n\n[b]Le persone[/b]\nWanda Maximoff | la madre che ancora non lo sa | segreto\nLoki | chi ha capito tutto e sorride | pericolo"
+  "x": "Nome: Magnus Django Maximoff\nMaschera: Wiccan\nSquadra: Young Avengers\nPotere: Magia\nDa dove viene: Mutante, magia del caos\nLivello: 3\nSalute: 60\nEnergia: 90\nMischia: 1\nAgilità: 2\nResistenza: 2\nVigilanza: 3\nEgo: 6\nLogica: 3\nEtà: 20 anni\nAbita: Greenwich Village, un divano\nLavoro: Studente\nChi sa chi è: Segreta, e doppia\nRitratto: 1629613378258-fa6b82a22dcf\nColore: #D9AF8A\nGiocato da: Skylark\nFrase: Lo voglio. Lo voglio. Lo voglio. Ecco, è successo.\n\n[b]Che aspetto ha[/b]\nRicci scuri, felpa di qualcun altro, le stesse mani inquiete di sua madre.\n\n[b]Com'è dentro[/b]\nCoraggioso a scatti. Prova le frasi importanti allo specchio e poi dice tutt'altro.\n\n[b]Che cosa è successo[/b]\nViene da un futuro che nessuno conosce ancora. Ha nascosto il suo nome e cerca un modo per avvicinarsi a sua madre senza spezzare il tempo. Il nome di suo nonno lo tiene ancora più nascosto.\n\n[b]Chi sa il suo nome[/b]\nDice di essere uno studente in scambio. Non dice da quale anno.\n\n[b]Che cosa sa fare[/b]\nFulmine: Azzurro, storto, bellissimo.\nIncantesimo a voce: Ripete quello che vuole finché succede.\nVolo: Decolla meglio di come atterra.\n\n[b]Il punto debole[/b]\nSe dice la verità, potrebbe non essere mai nato.\n\n[b]Le persone[/b]\nWanda Maximoff | la madre che ancora non lo sa | segreto\nLoki | chi ha capito tutto e sorride | pericolo",
+  "m": 9000
  },
  {
   "k": "pg:matt",
   "f": 65124832,
   "t": "Matt Murdock",
   "d": "Daredevil",
-  "x": "Nome: Matt Murdock\nMaschera: Daredevil\nSquadra: Difensori\nPotere: Scienza strana\nDa dove viene: Scienza strana (un incidente da bambino)\nLivello: 3\nSalute: 60\nEnergia: 120\nMischia: 5\nAgilità: 3\nResistenza: 2\nVigilanza: 4\nEgo: 1\nLogica: 1\nEtà: 28 anni\nAbita: Hell's Kitchen\nLavoro: Avvocato\nChi sa chi è: Segreta\nRitratto: 1791161013314-6f42d9459f36\nColore: #C28A58\nGiocato da: Mirai\nFrase: Vostro onore, il battito del testimone dice altro.\n\n[b]Che aspetto ha[/b]\nOcchiali rossi, nocche rovinate, completo stirato bene da qualcun altro.\n\n[b]Com'è dentro[/b]\nCrede nella legge dalle nove alle sei. Dopo, ha un piano B.\n\n[b]Che cosa è successo[/b]\nHa perso la vista spingendo un vecchio via da un camion. In cambio la città gli parla: battiti, passi, pioggia. Lui risponde di notte.\n\n[b]Chi sa il suo nome[/b]\nAvvocato di giorno, con bastone bianco e tariffe che nessuno paga.\n\n[b]Che cosa sa fare[/b]\nSenso radar: Vede con le orecchie.\nBattito: Sa quando menti.\nPugni: Tanti, precisi, in corridoi stretti.\n\n[b]Il punto debole[/b]\nNon sa smettere, nemmeno quando ha vinto.\n\n[b]Le persone[/b]\nFelicia Hardy | una cliente discutibile | gioco\nPeter Parker | il ragazzo che parla troppo | alleanza"
+  "x": "Nome: Matt Murdock\nMaschera: Daredevil\nSquadra: Difensori\nPotere: Scienza strana\nDa dove viene: Scienza strana (un incidente da bambino)\nLivello: 3\nSalute: 60\nEnergia: 120\nMischia: 5\nAgilità: 3\nResistenza: 2\nVigilanza: 4\nEgo: 1\nLogica: 1\nEtà: 28 anni\nAbita: Hell's Kitchen\nLavoro: Avvocato\nChi sa chi è: Segreta\nRitratto: 1791161013314-6f42d9459f36\nColore: #C28A58\nGiocato da: Mirai\nFrase: Vostro onore, il battito del testimone dice altro.\n\n[b]Che aspetto ha[/b]\nOcchiali rossi, nocche rovinate, completo stirato bene da qualcun altro.\n\n[b]Com'è dentro[/b]\nCrede nella legge dalle nove alle sei. Dopo, ha un piano B.\n\n[b]Che cosa è successo[/b]\nHa perso la vista spingendo un vecchio via da un camion. In cambio la città gli parla: battiti, passi, pioggia. Lui risponde di notte.\n\n[b]Chi sa il suo nome[/b]\nAvvocato di giorno, con bastone bianco e tariffe che nessuno paga.\n\n[b]Che cosa sa fare[/b]\nSenso radar: Vede con le orecchie.\nBattito: Sa quando menti.\nPugni: Tanti, precisi, in corridoi stretti.\n\n[b]Il punto debole[/b]\nNon sa smettere, nemmeno quando ha vinto.\n\n[b]Le persone[/b]\nFelicia Hardy | una cliente discutibile | gioco\nPeter Parker | il ragazzo che parla troppo | alleanza",
+  "m": 9000
  },
  {
   "k": "pg:johnny",
   "f": 65124832,
   "t": "Johnny Storm",
   "d": "Torcia Umana",
-  "x": "Nome: Johnny Storm\nMaschera: Torcia Umana\nSquadra: Fantastici Quattro\nPotere: Scienza strana\nDa dove viene: Scienza strana (raggi cosmici)\nLivello: 4\nSalute: 90\nEnergia: 90\nMischia: 2\nAgilità: 6\nResistenza: 3\nVigilanza: 3\nEgo: 4\nLogica: 2\nEtà: 20 anni\nAbita: Manhattan, Baxter Building\nLavoro: Pilota e celebrità\nChi sa chi è: Pubblica, e gli piace\nRitratto: 1730499161690-aa49d7ca3dec\nColore: #A9B4C2\nGiocato da: Akio\nFrase: Tranquilli, è l'antincendio che esagera.\n\n[b]Che aspetto ha[/b]\nBiondo, abbronzato a dicembre, giacca costosa con un buco bruciato sul gomito.\n\n[b]Com'è dentro[/b]\nFa lo sbruffone per non far vedere che ha ancora paura del buio dello spazio.\n\n[b]Che cosa è successo[/b]\nÈ salito sul razzo per non lasciare sola la sorella. È sceso in fiamme e ha scoperto che gli donava.\n\n[b]Chi sa il suo nome[/b]\nFirma autografi con l'indice, sul marmo.\n\n[b]Che cosa sa fare[/b]\nFiamma: Tutto il corpo, quando vuole.\nVolo: Una scia che si vede dal New Jersey.\nForme di fuoco: Numeri, frecce, inviti a cena.\n\n[b]Il punto debole[/b]\nSi spegne con un secchio d'acqua e con una frase di sua sorella.\n\n[b]Le persone[/b]\nSusan Storm | la sorella | famiglia\nOroro Munroe | quella che gli piove addosso | gioco"
+  "x": "Nome: Johnny Storm\nMaschera: Torcia Umana\nSquadra: Fantastici Quattro\nPotere: Scienza strana\nDa dove viene: Scienza strana (raggi cosmici)\nLivello: 4\nSalute: 90\nEnergia: 90\nMischia: 2\nAgilità: 6\nResistenza: 3\nVigilanza: 3\nEgo: 4\nLogica: 2\nEtà: 20 anni\nAbita: Manhattan, Baxter Building\nLavoro: Pilota e celebrità\nChi sa chi è: Pubblica, e gli piace\nRitratto: 1730499161690-aa49d7ca3dec\nColore: #A9B4C2\nGiocato da: Akio\nFrase: Tranquilli, è l'antincendio che esagera.\n\n[b]Che aspetto ha[/b]\nBiondo, abbronzato a dicembre, giacca costosa con un buco bruciato sul gomito.\n\n[b]Com'è dentro[/b]\nFa lo sbruffone per non far vedere che ha ancora paura del buio dello spazio.\n\n[b]Che cosa è successo[/b]\nÈ salito sul razzo per non lasciare sola la sorella. È sceso in fiamme e ha scoperto che gli donava.\n\n[b]Chi sa il suo nome[/b]\nFirma autografi con l'indice, sul marmo.\n\n[b]Che cosa sa fare[/b]\nFiamma: Tutto il corpo, quando vuole.\nVolo: Una scia che si vede dal New Jersey.\nForme di fuoco: Numeri, frecce, inviti a cena.\n\n[b]Il punto debole[/b]\nSi spegne con un secchio d'acqua e con una frase di sua sorella.\n\n[b]Le persone[/b]\nSusan Storm | la sorella | famiglia\nOroro Munroe | quella che gli piove addosso | gioco",
+  "m": 9000
  },
  {
   "k": "pg:ororo",
   "f": 65124832,
   "t": "Ororo Munroe",
   "d": "Tempesta",
-  "x": "Nome: Ororo Munroe\nMaschera: Tempesta\nSquadra: X-Men\nPotere: Mutante\nDa dove viene: Mutante\nLivello: 5\nSalute: 120\nEnergia: 150\nMischia: 3\nAgilità: 6\nResistenza: 4\nVigilanza: 5\nEgo: 6\nLogica: 1\nEtà: 26 anni\nAbita: Westchester, la mansarda\nLavoro: Insegnante\nChi sa chi è: Segreta a metà\nRitratto: 1586233828056-5d4c18bcf9d0\nColore: #D3AC50\nGiocato da: Remo\nFrase: Non minaccio pioggia. La prometto.\n\n[b]Che aspetto ha[/b]\nPortamento da regina, piante in ogni stanza, occhi che diventano bianchi quando cambia il vento.\n\n[b]Com'è dentro[/b]\nCalma come il centro di un uragano. Odia gli spazi chiusi e le porte senza finestra.\n\n[b]Che cosa è successo[/b]\nOrfana al Cairo, ladra bambina, poi dea della pioggia per un villaggio in Kenya. A Westchester ha imparato la cosa più difficile: chiedere il permesso alle nuvole di altri.\n\n[b]Chi sa il suo nome[/b]\nAd Harlem la chiamano signora. Ad Harlem sanno, e stanno zitti.\n\n[b]Che cosa sa fare[/b]\nFulmine: Uno, al posto giusto.\nVento: Vola, spinge, sostiene.\nNebbia: In tre minuti non si vede più Harlem.\n\n[b]Il punto debole[/b]\nClaustrofobia.\n\n[b]Le persone[/b]\nJean Grey | la compagna di stanza | amicizia\nT'Challa | un re che ricorda una strada del Cairo | passato"
+  "x": "Nome: Ororo Munroe\nMaschera: Tempesta\nSquadra: X-Men\nPotere: Mutante\nDa dove viene: Mutante\nLivello: 5\nSalute: 120\nEnergia: 150\nMischia: 3\nAgilità: 6\nResistenza: 4\nVigilanza: 5\nEgo: 6\nLogica: 1\nEtà: 26 anni\nAbita: Westchester, la mansarda\nLavoro: Insegnante\nChi sa chi è: Segreta a metà\nRitratto: 1586233828056-5d4c18bcf9d0\nColore: #D3AC50\nGiocato da: Remo\nFrase: Non minaccio pioggia. La prometto.\n\n[b]Che aspetto ha[/b]\nPortamento da regina, piante in ogni stanza, occhi che diventano bianchi quando cambia il vento.\n\n[b]Com'è dentro[/b]\nCalma come il centro di un uragano. Odia gli spazi chiusi e le porte senza finestra.\n\n[b]Che cosa è successo[/b]\nOrfana al Cairo, ladra bambina, poi dea della pioggia per un villaggio in Kenya. A Westchester ha imparato la cosa più difficile: chiedere il permesso alle nuvole di altri.\n\n[b]Chi sa il suo nome[/b]\nAd Harlem la chiamano signora. Ad Harlem sanno, e stanno zitti.\n\n[b]Che cosa sa fare[/b]\nFulmine: Uno, al posto giusto.\nVento: Vola, spinge, sostiene.\nNebbia: In tre minuti non si vede più Harlem.\n\n[b]Il punto debole[/b]\nClaustrofobia.\n\n[b]Le persone[/b]\nJean Grey | la compagna di stanza | amicizia\nT'Challa | un re che ricorda una strada del Cairo | passato",
+  "m": 9000
  },
  {
   "k": "pg:tchalla",
   "f": 65124832,
   "t": "T'Challa",
   "d": "Pantera Nera",
-  "x": "Nome: T'Challa\nMaschera: Pantera Nera\nSquadra: Wakanda\nPotere: Magia\nDa dove viene: Magia (l'erba a forma di cuore)\nLivello: 4\nSalute: 90\nEnergia: 90\nMischia: 5\nAgilità: 3\nResistenza: 3\nVigilanza: 3\nEgo: 3\nLogica: 3\nEtà: 30 anni\nAbita: Wakanda, Birnin Zana\nLavoro: Re\nChi sa chi è: Il re è pubblico. La Pantera no\nRitratto: 1560709171-252127e77452\nColore: #9F96BE\nGiocato da: Mirai\nFrase: Il mio paese non ha bisogno di niente. Io, a volte, sì.\n\n[b]Che aspetto ha[/b]\nCompleto scuro, nessun gioiello tranne uno, silenzio che riempie la stanza.\n\n[b]Com'è dentro[/b]\nPensa tre mosse avanti e si scusa solo in privato.\n\n[b]Che cosa è successo[/b]\nRe da poco, figlio da sempre. Deve decidere se aprire le porte di Wakanda a un mondo che ha appena scoperto gli eroi, e che presto scoprirà il vibranio.\n\n[b]Chi sa il suo nome[/b]\nAll'ONU lo ascoltano per cortesia. Lui prende nota di chi sbadiglia.\n\n[b]Che cosa sa fare[/b]\nTuta di vibranio: Beve i colpi e li restituisce.\nIstinto: Vista, olfatto, passo da felino.\nMille piani: Uno di questi funzionerà.\n\n[b]Il punto debole[/b]\nUn re non può sparire senza conseguenze.\n\n[b]Le persone[/b]\nOroro Munroe | una ragazza conosciuta al Cairo | passato"
+  "x": "Nome: T'Challa\nMaschera: Pantera Nera\nSquadra: Wakanda\nPotere: Magia\nDa dove viene: Magia (l'erba a forma di cuore)\nLivello: 4\nSalute: 90\nEnergia: 90\nMischia: 5\nAgilità: 3\nResistenza: 3\nVigilanza: 3\nEgo: 3\nLogica: 3\nEtà: 30 anni\nAbita: Wakanda, Birnin Zana\nLavoro: Re\nChi sa chi è: Il re è pubblico. La Pantera no\nRitratto: 1560709171-252127e77452\nColore: #9F96BE\nGiocato da: Mirai\nFrase: Il mio paese non ha bisogno di niente. Io, a volte, sì.\n\n[b]Che aspetto ha[/b]\nCompleto scuro, nessun gioiello tranne uno, silenzio che riempie la stanza.\n\n[b]Com'è dentro[/b]\nPensa tre mosse avanti e si scusa solo in privato.\n\n[b]Che cosa è successo[/b]\nRe da poco, figlio da sempre. Deve decidere se aprire le porte di Wakanda a un mondo che ha appena scoperto gli eroi, e che presto scoprirà il vibranio.\n\n[b]Chi sa il suo nome[/b]\nAll'ONU lo ascoltano per cortesia. Lui prende nota di chi sbadiglia.\n\n[b]Che cosa sa fare[/b]\nTuta di vibranio: Beve i colpi e li restituisce.\nIstinto: Vista, olfatto, passo da felino.\nMille piani: Uno di questi funzionerà.\n\n[b]Il punto debole[/b]\nUn re non può sparire senza conseguenze.\n\n[b]Le persone[/b]\nOroro Munroe | una ragazza conosciuta al Cairo | passato",
+  "m": 9000
  },
  {
   "k": "pg:loki",
   "f": 65124832,
   "t": "Loki",
   "d": "Il dio dell'inganno",
-  "x": "Nome: Loki\nMaschera: Il dio dell'inganno\nSquadra: Asgard\nPotere: Mito\nDa dove viene: Creatura mistica\nLivello: 5\nSalute: 150\nEnergia: 120\nMischia: 3\nAgilità: 3\nResistenza: 5\nVigilanza: 4\nEgo: 7\nLogica: 4\nEtà: qualche millennio\nAbita: Asgard, o dove non lo cercate\nLavoro: Principe\nChi sa chi è: Dipende da chi è oggi\nRitratto: 1707919021498-bf1cebc43aa1\nColore: #93B0A0\nGiocato da: Akio\nFrase: Ti ho mentito. Anche adesso. Anche dicendolo.\n\n[b]Che aspetto ha[/b]\nSorriso sottile, abiti troppo belli per la metropolitana. Li porta in metropolitana.\n\n[b]Com'è dentro[/b]\nVuole essere amato e si organizza perché non succeda.\n\n[b]Che cosa è successo[/b]\nPer far arrabbiare suo fratello ha spinto un gigante verde contro un treno. Ne sono nati gli Avengers. Tecnicamente li ha fondati lui, e lo ricorda a chiunque.\n\n[b]Chi sa il suo nome[/b]\nHa tre appartamenti a Manhattan, intestati a tre persone che è lui.\n\n[b]Che cosa sa fare[/b]\nIllusione: Quello che vedi non c'è.\nMutaforma: Chiunque, compreso te.\nTrono: Non è un potere. Lui insiste che sì.\n\n[b]Il punto debole[/b]\nNon resiste a un pubblico.\n\n[b]Le persone[/b]\nWanda Maximoff | un'allieva che non sa di esserlo | gioco\nMagnus Django Maximoff | un segreto delizioso | ricatto"
+  "x": "Nome: Loki\nMaschera: Il dio dell'inganno\nSquadra: Asgard\nPotere: Mito\nDa dove viene: Creatura mistica\nLivello: 5\nSalute: 150\nEnergia: 120\nMischia: 3\nAgilità: 3\nResistenza: 5\nVigilanza: 4\nEgo: 7\nLogica: 4\nEtà: qualche millennio\nAbita: Asgard, o dove non lo cercate\nLavoro: Principe\nChi sa chi è: Dipende da chi è oggi\nRitratto: 1707919021498-bf1cebc43aa1\nColore: #93B0A0\nGiocato da: Akio\nFrase: Ti ho mentito. Anche adesso. Anche dicendolo.\n\n[b]Che aspetto ha[/b]\nSorriso sottile, abiti troppo belli per la metropolitana. Li porta in metropolitana.\n\n[b]Com'è dentro[/b]\nVuole essere amato e si organizza perché non succeda.\n\n[b]Che cosa è successo[/b]\nPer far arrabbiare suo fratello ha spinto un gigante verde contro un treno. Ne sono nati gli Avengers. Tecnicamente li ha fondati lui, e lo ricorda a chiunque.\n\n[b]Chi sa il suo nome[/b]\nHa tre appartamenti a Manhattan, intestati a tre persone che è lui.\n\n[b]Che cosa sa fare[/b]\nIllusione: Quello che vedi non c'è.\nMutaforma: Chiunque, compreso te.\nTrono: Non è un potere. Lui insiste che sì.\n\n[b]Il punto debole[/b]\nNon resiste a un pubblico.\n\n[b]Le persone[/b]\nWanda Maximoff | un'allieva che non sa di esserlo | gioco\nMagnus Django Maximoff | un segreto delizioso | ricatto",
+  "m": 9000
  },
  {
   "k": "manuale",
   "f": 65124830,
   "t": "Leggimi per primo",
   "d": "Ogni messaggio è un capitolo",
-  "x": "[capitolo minuto | In un minuto]\n\nSiamo a New York, all’inizio. Gli eroi sono appena arrivati e nessuno sa ancora se applaudire o scappare.\n\n[b]Che cosa si fa[/b]\nScegli un personaggio Marvel che ami e lo giochi a modo tuo. Scrivi un messaggio tu, poi uno l’altro. La storia cambia rispetto ai fumetti: quello che succede lo decidete voi.\n\n[b]Come si comincia[/b]\n\n- [b]Scegli un canon libero.[/b] Trovi l’elenco nello schedario.\n- [b]Scrivi la scheda.[/b] Chi è, che cosa sa fare, di che cosa ha paura.\n- [b]Entra in città.[/b] Ogni sezione è un posto vero in cui succede qualcosa.\n\nNon serve aver letto i fumetti. I film bastano. A volte basta il trailer."
+  "x": "[capitolo minuto | In un minuto]\n\nSiamo a New York, all’inizio. Gli eroi sono appena arrivati e nessuno sa ancora se applaudire o scappare.\n\n[b]Che cosa si fa[/b]\nScegli un personaggio Marvel che ami e lo giochi a modo tuo. Scrivi un messaggio tu, poi uno l’altro. La storia cambia rispetto ai fumetti: quello che succede lo decidete voi.\n\n[b]Come si comincia[/b]\n\n- [b]Scegli un canon libero.[/b] Trovi l’elenco nello schedario.\n- [b]Scrivi la scheda.[/b] Chi è, che cosa sa fare, di che cosa ha paura.\n- [b]Entra in città.[/b] Ogni sezione è un posto vero in cui succede qualcosa.\n\nNon serve aver letto i fumetti. I film bastano. A volte basta il trailer.",
+  "m": 9000
  },
  {
   "r": "manuale",
-  "x": "[capitolo secondo | Il Secondo]\n\nUna sera, alle 18:42 e sette secondi, New York si è fermata. La pioggia è rimasta in aria. I taxi anche. Un secondo dopo è ripartito tutto, e quasi nessuno se n’è accorto.\n\n[b]Quasi nessuno[/b]\nQualcuno, in quel secondo, si muoveva ancora. C’è chi ha visto una porta aprirsi sopra Yancy Street. C’è chi ha spostato una cosa che non doveva. C’è chi non lo dice.\n\n[b]Per il tuo personaggio[/b]\nNella scheda c’è una domanda sola: in quel secondo, tu ti muovevi? Se sì, che cosa hai visto? Da lì partono le trame dello staff."
+  "x": "[capitolo secondo | Il Secondo]\n\nUna sera, alle 18:42 e sette secondi, New York si è fermata. La pioggia è rimasta in aria. I taxi anche. Un secondo dopo è ripartito tutto, e quasi nessuno se n’è accorto.\n\n[b]Quasi nessuno[/b]\nQualcuno, in quel secondo, si muoveva ancora. C’è chi ha visto una porta aprirsi sopra Yancy Street. C’è chi ha spostato una cosa che non doveva. C’è chi non lo dice.\n\n[b]Per il tuo personaggio[/b]\nNella scheda c’è una domanda sola: in quel secondo, tu ti muovevi? Se sì, che cosa hai visto? Da lì partono le trame dello staff.",
+  "m": 5000
  },
  {
   "r": "manuale",
-  "x": "[capitolo chi | Chi fa cosa]\n\nTroppi eroi, una città sola. Ecco come non confondersi.\n\n[b]Prima[/b]\nQuattro amici salgono su un razzo senza permesso. Tornano con i poteri: sono i Fantastici Quattro. Non si nascondono, e la città impazzisce per loro.\n\n[b]Poi[/b]\nA Queens un ragno morde uno studente. Lui invece si nasconde, eccome.\n\n[b]Intanto[/b]\nIn una scuola di Westchester un professore raccoglie ragazzi nati con i poteri, i mutanti. Il mondo comincia ad averne paura.\n\n[b]Il guaio[/b]\nLoki fa uno scherzo a suo fratello Thor e mette in mezzo Hulk. Arrivano eroi che non si conoscono e che da soli non ce la farebbero. Insieme sì: nascono gli Avengers.\n\n[b]Il ghiaccio[/b]\nGli Avengers trovano un soldato del 1945 congelato. È vivo. È Capitan America.\n\n[b]Adesso[/b]\nSi apre una porta su Yancy Street. Qui comincia il gioco. Da questo punto in poi la storia la scrivete voi, e può andare diversamente dai fumetti."
+  "x": "[capitolo chi | Chi fa cosa]\n\nTroppi eroi, una città sola. Ecco come non confondersi.\n\n[b]Prima[/b]\nQuattro amici salgono su un razzo senza permesso. Tornano con i poteri: sono i Fantastici Quattro. Non si nascondono, e la città impazzisce per loro.\n\n[b]Poi[/b]\nA Queens un ragno morde uno studente. Lui invece si nasconde, eccome.\n\n[b]Intanto[/b]\nIn una scuola di Westchester un professore raccoglie ragazzi nati con i poteri, i mutanti. Il mondo comincia ad averne paura.\n\n[b]Il guaio[/b]\nLoki fa uno scherzo a suo fratello Thor e mette in mezzo Hulk. Arrivano eroi che non si conoscono e che da soli non ce la farebbero. Insieme sì: nascono gli Avengers.\n\n[b]Il ghiaccio[/b]\nGli Avengers trovano un soldato del 1945 congelato. È vivo. È Capitan America.\n\n[b]Adesso[/b]\nSi apre una porta su Yancy Street. Qui comincia il gioco. Da questo punto in poi la storia la scrivete voi, e può andare diversamente dai fumetti.",
+  "m": 5000
  },
  {
   "r": "manuale",
-  "x": "[capitolo dadi | I dadi]\n\nI dadi si tirano solo quando può andare male. Per aprire una porta no. Per aprirla mentre crolla il palazzo, sì.\n\n[b]Come funziona[/b]\nTiri tre dadi a sei facce, sommi tutto e aggiungi il tuo punteggio. Se superi il numero che ti dice lo staff, ce la fai.\n\nUno dei tre è rosso. Se sul rosso esce 1, vale 6 e succede qualcosa di fantastico.\n\n[b]Prova[/b]\n\n[prova]\n\n[i]Il sistema è il Marvel Multiverse Role-Playing Game.[/i]"
+  "x": "[capitolo dadi | I dadi]\n\nI dadi si tirano solo quando può andare male. Per aprire una porta no. Per aprirla mentre crolla il palazzo, sì.\n\n[b]Come funziona[/b]\nTiri tre dadi a sei facce, sommi tutto e aggiungi il tuo punteggio. Se superi il numero che ti dice lo staff, ce la fai.\n\nUno dei tre è rosso. Se sul rosso esce 1, vale 6 e succede qualcosa di fantastico.\n\n[b]Prova[/b]\n\n[prova]\n\n[i]Il sistema è il Marvel Multiverse Role-Playing Game.[/i]",
+  "m": 5000
  },
  {
   "r": "manuale",
-  "x": "[capitolo scheda | La scheda]\n\n- [b]Chi è.[/b] Nome, alias e squadra.\n- [b]Volto.[/b] Una persona reale che gli somiglia, secondo te.\n- [b]Sei numeri:[/b] Mischia, Agilità, Resistenza, Vigilanza, Ego, Logica.\n- [b]Tre poteri[/b] e un punto debole. Il punto debole è la parte più importante.\n- [b]Chi sa chi sei.[/b] Tutti, qualcuno o nessuno.\n- [b]Il Secondo.[/b] Ti muovevi? Che cosa hai visto?\n\nOgni account può avere fino a dodici personaggi."
+  "x": "[capitolo scheda | La scheda]\n\n- [b]Chi è.[/b] Nome, alias e squadra.\n- [b]Volto.[/b] Una persona reale che gli somiglia, secondo te.\n- [b]Sei numeri:[/b] Mischia, Agilità, Resistenza, Vigilanza, Ego, Logica.\n- [b]Tre poteri[/b] e un punto debole. Il punto debole è la parte più importante.\n- [b]Chi sa chi sei.[/b] Tutti, qualcuno o nessuno.\n- [b]Il Secondo.[/b] Ti muovevi? Che cosa hai visto?\n\nOgni account può avere fino a dodici personaggi.",
+  "m": 5000
  },
  {
   "r": "manuale",
-  "x": "[capitolo regole | Regolamento]\n\n- [b]Rispetto.[/b] I nemici sono nel gioco, non dietro lo schermo.\n- [b]Sette giorni[/b] per rispondere. Se non riesci, scrivilo in Bacheca e il tempo si ferma davvero.\n- [b]Non decidere per gli altri.[/b] Scrivi il tuo pugno, non il loro dolore.\n- [b]Il fermo immagine[/b] è un pensiero: gli altri lo leggono, i loro personaggi no.\n- [b]Chiedi prima[/b] di ferire, smascherare o baciare qualcuno.\n- [b]Si gioca dai 16 anni.[/b]"
+  "x": "[capitolo regole | Regolamento]\n\n- [b]Rispetto.[/b] I nemici sono nel gioco, non dietro lo schermo.\n- [b]Sette giorni[/b] per rispondere. Se non riesci, scrivilo in Bacheca e il tempo si ferma davvero.\n- [b]Non decidere per gli altri.[/b] Scrivi il tuo pugno, non il loro dolore.\n- [b]Il fermo immagine[/b] è un pensiero: gli altri lo leggono, i loro personaggi no.\n- [b]Chiedi prima[/b] di ferire, smascherare o baciare qualcuno.\n- [b]Si gioca dai 16 anni.[/b]",
+  "m": 5000
  },
  {
   "k": "fg:alleanze:Richieste di affiliazione",
   "f": 65124831,
   "t": "Richieste di affiliazione",
   "d": "Banner, scambi, buon vicinato",
-  "x": "Hai un forum e vuoi fare lo scambio? Rispondi qui con il nome, il link e un banner 88x31.\n\nControlliamo una volta a settimana. Non serve mettersi il costume."
+  "x": "Hai un forum e vuoi fare lo scambio? Rispondi qui con il nome, il link e un banner 88x31.\n\nControlliamo una volta a settimana. Non serve mettersi il costume.",
+  "m": 4000
  },
  {
   "k": "fg:presentazioni:Torno a giocare dopo nove anni",
   "f": 65124829,
   "t": "Torno a giocare dopo nove anni",
   "d": "Con calma",
-  "x": "[firma Akio]\nCiao a tutti, sono Akio. L'ultima volta che ho scritto una giocata c'erano ancora le faccine gialle.\n\nGioco Felicia, Johnny e Loki, cioè un furto, un incendio e una bugia. Scrivo due volte a settimana, di solito la sera."
+  "x": "[firma Akio]\nCiao a tutti, sono Akio. L'ultima volta che ho scritto una giocata c'erano ancora le faccine gialle.\n\nGioco Felicia, Johnny e Loki, cioè un furto, un incendio e una bugia. Scrivo due volte a settimana, di solito la sera.",
+  "m": 2100
  },
  {
   "k": "fg:prestavolti:Elenco dei volti occupati",
   "f": 65124834,
   "t": "Elenco dei volti occupati",
   "d": "Un volto per ogni maschera",
-  "x": "Qui c'è l'elenco dei volti già presi. Quando la tua scheda è approvata, il volto è tuo.\n\nPer adesso i ritratti sono segnaposto: scegli con calma."
+  "x": "Qui c'è l'elenco dei volti già presi. Quando la tua scheda è approvata, il volto è tuo.\n\nPer adesso i ritratti sono segnaposto: scegli con calma.",
+  "m": 1500
  },
  {
   "k": "fg:bacheca:Assenze di fine anno",
   "f": 65124828,
   "t": "Assenze di fine anno",
   "d": "Chi parte, chi resta",
-  "x": "[firma Mirai]\nSono via dal 23 al 2. Peter e Matt restano fermi dove sono: uno appeso a un cornicione, l'altro in tribunale.\n\nSe qualcuno ha bisogno di loro, li sposti pure di un isolato."
+  "x": "[firma Mirai]\nSono via dal 23 al 2. Peter e Matt restano fermi dove sono: uno appeso a un cornicione, l'altro in tribunale.\n\nSe qualcuno ha bisogno di loro, li sposti pure di un isolato.",
+  "m": 1300
  },
  {
   "k": "fg:bacheca:Gennaio in città: gli eventi del mese",
   "f": 65124828,
   "t": "Gennaio in città: gli eventi del mese",
   "d": "Segnali sul calendario",
-  "x": "Sabato 9: pizza sul tetto.\nDomenica 17: atto primo, si gioca in gruppo.\nDomenica 24: basket, senza poteri.\nDomenica 31: ultimo giorno per il contest.\n\nTrovi tutto anche nel calendario della prima pagina."
+  "x": "Sabato 9: pizza sul tetto.\nDomenica 17: atto primo, si gioca in gruppo.\nDomenica 24: basket, senza poteri.\nDomenica 31: ultimo giorno per il contest.\n\nTrovi tutto anche nel calendario della prima pagina.",
+  "m": 700
  },
  {
   "k": "fg:giochi:Contest: la prima pagina più bella",
   "f": 65124837,
   "t": "Contest: la prima pagina più bella",
   "d": "Fino al 31 gennaio",
-  "x": "Inventa una prima pagina dell'Edizione della sera: un titolo, una foto, tre righe.\n\nVince quella che ci fa ridere, oppure quella che ci fa paura. Il premio è una spilla e la tua notizia in homepage per una settimana."
+  "x": "Inventa una prima pagina dell'Edizione della sera: un titolo, una foto, tre righe.\n\nVince quella che ci fa ridere, oppure quella che ci fa paura. Il premio è una spilla e la tua notizia in homepage per una settimana.",
+  "m": 610
  },
  {
   "k": "fg:legami:Cerco Foggy Nelson, avvocato e santo",
   "f": 65124835,
   "t": "Cerco Foggy Nelson, avvocato e santo",
   "d": "Per Matt Murdock",
-  "x": "[firma Mirai]\nCerco il socio di Matt. È l'unico che riesce a farlo mangiare.\n\nNon ha poteri, ha un mutuo. Cerco qualcuno che abbia voglia di dialoghi, tribunali e pessimo caffè."
+  "x": "[firma Mirai]\nCerco il socio di Matt. È l'unico che riesce a farlo mangiare.\n\nNon ha poteri, ha un mutuo. Cerco qualcuno che abbia voglia di dialoghi, tribunali e pessimo caffè.",
+  "m": 520
  },
  {
   "k": "fg:chiacchiere:Il costume più brutto di sempre, votiamo",
   "f": 65124836,
   "t": "Il costume più brutto di sempre, votiamo",
   "d": "Siate crudeli",
-  "x": "[firma Akio]\nRegole semplici: un nome, una foto, un motivo.\n\nComincio io: qualsiasi cosa con le tasche sulle cosce."
+  "x": "[firma Akio]\nRegole semplici: un nome, una foto, un motivo.\n\nComincio io: qualsiasi cosa con le tasche sulle cosce.",
+  "m": 330
  },
  {
   "k": "fg:presentazioni:Ciao, sono Remo e parlo troppo di Tempesta",
   "f": 65124829,
   "t": "Ciao, sono Remo e parlo troppo di Tempesta",
   "d": "Vi avevo avvisati",
-  "x": "[firma Remo]\nCiao! Gioco Emma e Ororo, e di Ororo posso parlare per ore.\n\nHo cominciato con i cartoni del sabato mattina. Scrivo quasi ogni giorno, messaggi medi. Se ti va una scena, di solito dico di sì."
+  "x": "[firma Remo]\nCiao! Gioco Emma e Ororo, e di Ororo posso parlare per ore.\n\nHo cominciato con i cartoni del sabato mattina. Scrivo quasi ogni giorno, messaggi medi. Se ti va una scena, di solito dico di sì.",
+  "m": 240
  },
  {
   "k": "fg:legami:Cerco un Pietro per Wanda",
   "f": 65124835,
   "t": "Cerco un Pietro per Wanda",
   "d": "Un fratello velocissimo",
-  "x": "Cerco il fratello di Wanda. Deve essere veloce, arrogante e incapace di chiedere scusa.\n\nLa storia è tutta da decidere insieme. Lei gli tiene il posto a tavola, sempre."
+  "x": "Cerco il fratello di Wanda. Deve essere veloce, arrogante e incapace di chiedere scusa.\n\nLa storia è tutta da decidere insieme. Lei gli tiene il posto a tavola, sempre.",
+  "m": 210
  },
  {
   "k": "fg:revisione:Carol Danvers (in scrittura)",
   "f": 65124833,
   "t": "Carol Danvers (in scrittura)",
   "d": "Manca il punto debole",
-  "x": "[firma Akio]\nNome: Carol Danvers\nMaschera: Capitan Marvel\nSquadra: Avengers\nPotere: Da fuori\nGiocato da: Akio\n\n[b]Che cosa è successo[/b]\nPilota, poi astronauta, poi qualcosa di molto più luminoso.\n\n[b]Il punto debole[/b]\nCi sto ancora pensando."
+  "x": "[firma Akio]\nNome: Carol Danvers\nMaschera: Capitan Marvel\nSquadra: Avengers\nPotere: Da fuori\nGiocato da: Akio\n\n[b]Che cosa è successo[/b]\nPilota, poi astronauta, poi qualcosa di molto più luminoso.\n\n[b]Il punto debole[/b]\nCi sto ancora pensando.",
+  "m": 160
  },
  {
   "k": "fg:bacheca:Si alza il sipario: apre Excelsior",
   "f": 65124828,
   "t": "Si alza il sipario: apre Excelsior",
   "d": "Benvenuti in città",
-  "x": "Ciao a tutti. Excelsior è quasi pronto.\n\nÈ un gioco di ruolo Marvel a messaggi, ambientato a New York, oggi. Scegli un personaggio, scrivi la scheda, entri in città.\n\nSe non sai da dove cominciare, leggi «Leggimi per primo» nel Manuale. Ci vogliono due minuti."
+  "x": "Ciao a tutti. Excelsior è quasi pronto.\n\nÈ un gioco di ruolo Marvel a messaggi, ambientato a New York, oggi. Scegli un personaggio, scrivi la scheda, entri in città.\n\nSe non sai da dove cominciare, leggi «Leggimi per primo» nel Manuale. Ci vogliono due minuti.",
+  "m": 95
  },
  {
   "k": "fg:chiacchiere:Che cosa state leggendo?",
   "f": 65124836,
   "t": "Che cosa state leggendo?",
   "d": "Anche senza figure",
-  "x": "[firma Remo]\nIo sto rileggendo le vecchie storie di Tempesta, quelle in cui vive sui tetti.\n\nE voi? Valgono fumetti, romanzi e anche le istruzioni del forno."
+  "x": "[firma Remo]\nIo sto rileggendo le vecchie storie di Tempesta, quelle in cui vive sui tetti.\n\nE voi? Valgono fumetti, romanzi e anche le istruzioni del forno.",
+  "m": 51
  },
  {
   "k": "gio:manhattan/0",
   "f": 65124839,
   "t": "Venti dollari per una foto",
   "d": "Terrazzo del Baxter, sera",
-  "x": "[come Susan Storm]\n[con Susan Storm, Peter Parker]\n\nIl Baxter Building aveva smesso di ronzare da cinque minuti, e a Susan Storm quel silenzio non piaceva per niente. Reed era chiuso in laboratorio da due giorni, Johnny era sparito con la macchina nuova, Ben dormiva. E lei, sul terrazzo del trentacinquesimo piano, guardava una sagoma rossa e blu saltare da un grattacielo all'altro come se la gravità fosse un suggerimento.\n\n«Ci risiamo» mormorò, appoggiando i gomiti alla balaustra. «Un altro ragazzino in calzamaglia.»\n\nLa sagoma atterrò sul cornicione davanti a lei, a meno di dieci metri. Sue non si mosse. Lasciò solo che la luce le scivolasse addosso, e sparì.\n\n[pensa]Reed non dorme, Johnny non risponde, Ben russa. Sono l’unica in questa casa che conta le tazze.[/pensa]"
+  "x": "[come Susan Storm]\n[con Susan Storm, Peter Parker]\n\nIl Baxter Building aveva smesso di ronzare da cinque minuti, e a Susan Storm quel silenzio non piaceva per niente. Reed era chiuso in laboratorio da due giorni, Johnny era sparito con la macchina nuova, Ben dormiva. E lei, sul terrazzo del trentacinquesimo piano, guardava una sagoma rossa e blu saltare da un grattacielo all'altro come se la gravità fosse un suggerimento.\n\n«Ci risiamo» mormorò, appoggiando i gomiti alla balaustra. «Un altro ragazzino in calzamaglia.»\n\nLa sagoma atterrò sul cornicione davanti a lei, a meno di dieci metri. Sue non si mosse. Lasciò solo che la luce le scivolasse addosso, e sparì.\n\n[pensa]Reed non dorme, Johnny non risponde, Ben russa. Sono l’unica in questa casa che conta le tazze.[/pensa]",
+  "m": 4300
  },
  {
   "k": "gio:village/0",
   "f": 65124841,
   "t": "Il ragazzo sul gradino",
   "d": "Bleecker Street, neve",
-  "x": "[come Magnus Django Maximoff]\n[con Wanda Maximoff, Magnus Django Maximoff]\n\nAveva provato la frase allo specchio undici volte. Ciao, mi chiamo Magnus. Ciao, sono nuovo. Ciao, non spaventarti.\n\nBleecker Street era tutta bianca e lui sedeva sul gradino del 177A con le mani nelle maniche e un portale che si stava ancora chiudendo dietro la schiena, sfrigolando. Quando alzò gli occhi lei era lì, con due sacchetti della spesa e la neve sui capelli.\n\n«Ciao» disse. E poi, perché era un idiota: «Hai comprato la paprika dolce. Quella buona. Voglio dire. Si vede dal sacchetto.»\n\n[pensa]È più giovane che nelle foto. Non fare domande. Non chiamarla in quel modo.[/pensa]"
+  "x": "[come Magnus Django Maximoff]\n[con Wanda Maximoff, Magnus Django Maximoff]\n\nAveva provato la frase allo specchio undici volte. Ciao, mi chiamo Magnus. Ciao, sono nuovo. Ciao, non spaventarti.\n\nBleecker Street era tutta bianca e lui sedeva sul gradino del 177A con le mani nelle maniche e un portale che si stava ancora chiudendo dietro la schiena, sfrigolando. Quando alzò gli occhi lei era lì, con due sacchetti della spesa e la neve sui capelli.\n\n«Ciao» disse. E poi, perché era un idiota: «Hai comprato la paprika dolce. Quella buona. Voglio dire. Si vede dal sacchetto.»\n\n[pensa]È più giovane che nelle foto. Non fare domande. Non chiamarla in quel modo.[/pensa]",
+  "m": 3900
  },
  {
   "r": "gio:manhattan/0",
-  "x": "[come Peter Parker]\n\nPeter restò accucciato sul cornicione con una mano a terra e l'altra già sulla macchina fotografica. Un secondo prima c'era una donna. Adesso c'era una balaustra, una tazza di tè e nessuno che la beveva.\n\nIl brivido dietro la nuca arrivò piano, come quando in classe ti fissano. Non era pericolo. Era peggio: era qualcuno che lo giudicava.\n\n«Signora?» provò. «Non sono un ladro. Cioè, lo so che è quello che direbbe un ladro. Mi servono venti dollari e una foto decente della Torcia, e lui non sta mai fermo. Se lei è invisibile può anche solo tossire.»\n\n[tiro Vigilanza +3 contro 14 | dove è finita la donna? | 5-1-6 | La tazza trema appena. È lì, a due passi, e sta trattenendo una risata.]\n\n[pensa]Zia May crede che io sia in biblioteca. Invece sono su un cornicione e sto parlando con una tazza.[/pensa]"
+  "x": "[come Peter Parker]\n\nPeter restò accucciato sul cornicione con una mano a terra e l'altra già sulla macchina fotografica. Un secondo prima c'era una donna. Adesso c'era una balaustra, una tazza di tè e nessuno che la beveva.\n\nIl brivido dietro la nuca arrivò piano, come quando in classe ti fissano. Non era pericolo. Era peggio: era qualcuno che lo giudicava.\n\n«Signora?» provò. «Non sono un ladro. Cioè, lo so che è quello che direbbe un ladro. Mi servono venti dollari e una foto decente della Torcia, e lui non sta mai fermo. Se lei è invisibile può anche solo tossire.»\n\n[tiro Vigilanza +3 contro 14 | dove è finita la donna? | 5-1-6 | La tazza trema appena. È lì, a due passi, e sta trattenendo una risata.]\n\n[pensa]Zia May crede che io sia in biblioteca. Invece sono su un cornicione e sto parlando con una tazza.[/pensa]",
+  "m": 2900
  },
  {
   "r": "gio:village/0",
-  "x": "[come Wanda Maximoff]\n\nIl sacchetto era chiuso.\n\nWanda guardò il ragazzo, poi la neve, che intorno a lui non cadeva dritta. Girava piano, in tondo, come fa la neve quando qualcuno la chiama senza accorgersene. La sua faceva lo stesso.\n\n«Fa freddo» disse, perché era la cosa più semplice che aveva in tasca. «E tu sei seduto davanti alla porta di uno che non ama le visite. Hai mangiato?»\n\n[pensa]La neve gira intorno a lui come gira intorno a me.[/pensa]"
+  "x": "[come Wanda Maximoff]\n\nIl sacchetto era chiuso.\n\nWanda guardò il ragazzo, poi la neve, che intorno a lui non cadeva dritta. Girava piano, in tondo, come fa la neve quando qualcuno la chiama senza accorgersene. La sua faceva lo stesso.\n\n«Fa freddo» disse, perché era la cosa più semplice che aveva in tasca. «E tu sei seduto davanti alla porta di uno che non ama le visite. Hai mangiato?»\n\n[pensa]La neve gira intorno a lui come gira intorno a me.[/pensa]",
+  "m": 2400
  },
  {
   "k": "gio:hells/0",
   "f": 65124840,
   "t": "Il menù di Josie",
   "d": "Josie's Bar, le undici",
-  "x": "[come Felicia Hardy]\n[con Matt Murdock, Felicia Hardy]\n\nJosie's puzzava di birra, candeggina e segreti. Felicia scelse l'unico tavolo da cui si vedevano entrambe le porte e ci appoggiò i guanti, ben in vista, come si fa con le carte.\n\nMatt Murdock era già seduto. Completo grigio, bastone bianco contro il muro, un sorriso di benvenuto che arrivava con mezzo secondo di anticipo.\n\n«Avvocato» disse lei. «Ha detto che era urgente. Di solito a dirlo sono io.»\n\n[pensa]Tavolo d’angolo, due porte, tre modi per uscire. Anche il mio avvocato preferito potrebbe essere una trappola.[/pensa]"
+  "x": "[come Felicia Hardy]\n[con Matt Murdock, Felicia Hardy]\n\nJosie's puzzava di birra, candeggina e segreti. Felicia scelse l'unico tavolo da cui si vedevano entrambe le porte e ci appoggiò i guanti, ben in vista, come si fa con le carte.\n\nMatt Murdock era già seduto. Completo grigio, bastone bianco contro il muro, un sorriso di benvenuto che arrivava con mezzo secondo di anticipo.\n\n«Avvocato» disse lei. «Ha detto che era urgente. Di solito a dirlo sono io.»\n\n[pensa]Tavolo d’angolo, due porte, tre modi per uscire. Anche il mio avvocato preferito potrebbe essere una trappola.[/pensa]",
+  "m": 2300
  },
  {
   "r": "gio:hells/0",
-  "x": "[come Matt Murdock]\n\nMatt aprì il menù, lo scorse dall'alto in basso e lo richiuse. «Prendo l'hamburger» disse alla cameriera. «Senza cipolla. Vedo che oggi costa meno.»\n\nPoi guardò l'orologio sopra il bancone. «Le undici e otto. È puntuale, signorina Hardy. Mi piacciono le persone puntuali.» Le versò dell'acqua senza sfiorare il bordo del bicchiere con le dita.\n\n«Mi serve un oggetto dal terzo piano del Baxter. Una cosa piccola. Nessuno si farà male.»\n\n[pensa]Menù letto. Orologio guardato. Gli umani fanno così, giusto?[/pensa]"
+  "x": "[come Matt Murdock]\n\nMatt aprì il menù, lo scorse dall'alto in basso e lo richiuse. «Prendo l'hamburger» disse alla cameriera. «Senza cipolla. Vedo che oggi costa meno.»\n\nPoi guardò l'orologio sopra il bancone. «Le undici e otto. È puntuale, signorina Hardy. Mi piacciono le persone puntuali.» Le versò dell'acqua senza sfiorare il bordo del bicchiere con le dita.\n\n«Mi serve un oggetto dal terzo piano del Baxter. Una cosa piccola. Nessuno si farà male.»\n\n[pensa]Menù letto. Orologio guardato. Gli umani fanno così, giusto?[/pensa]",
+  "m": 1700
  },
  {
   "r": "gio:manhattan/0",
-  "x": "[come Susan Storm]\n\nVenti dollari. Il Bugle avrebbe venduto quella foto per duemila, e a lui ne dava venti.\n\nSue tossì. Una volta sola, con molta educazione, a mezzo metro dal suo orecchio. Poi lasciò che la luce tornasse al suo posto e riprese la tazza come se non l'avesse mai lasciata.\n\n«Mio fratello non sta fermo da quando aveva quattro anni» disse. «Facciamo così. Tu mi dici chi ti ha insegnato a saltare da un palazzo di trentacinque piani senza guardare giù, e io ti dico a che ora torna a casa.»\n\n[pensa]Avrà diciannove anni. Alla sua età io facevo già da madre a Johnny.[/pensa]"
+  "x": "[come Susan Storm]\n\nVenti dollari. Il Bugle avrebbe venduto quella foto per duemila, e a lui ne dava venti.\n\nSue tossì. Una volta sola, con molta educazione, a mezzo metro dal suo orecchio. Poi lasciò che la luce tornasse al suo posto e riprese la tazza come se non l'avesse mai lasciata.\n\n«Mio fratello non sta fermo da quando aveva quattro anni» disse. «Facciamo così. Tu mi dici chi ti ha insegnato a saltare da un palazzo di trentacinque piani senza guardare giù, e io ti dico a che ora torna a casa.»\n\n[pensa]Avrà diciannove anni. Alla sua età io facevo già da madre a Johnny.[/pensa]",
+  "m": 1500
  },
  {
   "r": "gio:village/0",
-  "x": "[come Magnus Django Maximoff]\n\nNo, non aveva mangiato. Non da un certo numero di anni, a voler essere precisi.\n\n«Sto bene» mentì. Il lampione sopra di loro lampeggiò d'azzurro. Magnus lo guardò malissimo e il lampione smise. «Quello non sono stato io.»\n\n[tiro Ego +6 contro 16 | tenere a bada il fulmine | 3-2-4 | Mezzo isolato resta al buio per tre secondi. Wanda lo ha visto. Lo ha visto benissimo.]\n\n[pensa]Compra sempre la stessa paprika. La comprerà ancora fra vent’anni.[/pensa]"
+  "x": "[come Magnus Django Maximoff]\n\nNo, non aveva mangiato. Non da un certo numero di anni, a voler essere precisi.\n\n«Sto bene» mentì. Il lampione sopra di loro lampeggiò d'azzurro. Magnus lo guardò malissimo e il lampione smise. «Quello non sono stato io.»\n\n[tiro Ego +6 contro 16 | tenere a bada il fulmine | 3-2-4 | Mezzo isolato resta al buio per tre secondi. Wanda lo ha visto. Lo ha visto benissimo.]\n\n[pensa]Compra sempre la stessa paprika. La comprerà ancora fra vent’anni.[/pensa]",
+  "m": 900
  },
  {
   "r": "gio:hells/0",
-  "x": "[come Felicia Hardy]\n\nFelicia sorrise con tutti i denti che aveva. Dentro, si era fermato qualcosa.\n\n«Certo» disse. «Per lei, avvocato, anche due.» Sotto il tavolo, la mano sinistra stava già cercando l'uscita più vicina, la destra il coltello del burro. «Mi rilegge il dolce? Ho dimenticato gli occhiali.»\n\n[tiro Ego +3 contro 13 | mentire a un bugiardo | 4-3-5 | Ci casca. Per ora. Riapre il menù e, con molta gentilezza, legge ad alta voce «torta di mele».]\n\n[pensa]Non è lui. Sorridi. Continua a sorridere.[/pensa]"
+  "x": "[come Felicia Hardy]\n\nFelicia sorrise con tutti i denti che aveva. Dentro, si era fermato qualcosa.\n\n«Certo» disse. «Per lei, avvocato, anche due.» Sotto il tavolo, la mano sinistra stava già cercando l'uscita più vicina, la destra il coltello del burro. «Mi rilegge il dolce? Ho dimenticato gli occhiali.»\n\n[tiro Ego +3 contro 13 | mentire a un bugiardo | 4-3-5 | Ci casca. Per ora. Riapre il menù e, con molta gentilezza, legge ad alta voce «torta di mele».]\n\n[pensa]Non è lui. Sorridi. Continua a sorridere.[/pensa]",
+  "m": 700
  },
  {
   "r": "gio:manhattan/0",
-  "x": "[come Peter Parker]\n\n«Nessuno» rispose lui, troppo in fretta. Poi, visto che lei aspettava: «Uno zio. Non a saltare. A guardare giù prima.»\n\nNon lo aveva mai detto a nessuno, e lo stava dicendo a una sconosciuta che beveva tè a cinque gradi sotto zero. Si grattò la maschera. Da qualche parte sotto di loro, verso Yancy Street, qualcosa fece un rumore sbagliato: vetro, tanto, tutto insieme.\n\n«Ecco» sospirò. «Quello non è suo fratello, vero?»\n\n[pensa]Ho detto «uno zio». Non lo dico mai a nessuno. Perché l’ho detto a lei?[/pensa]"
+  "x": "[come Peter Parker]\n\n«Nessuno» rispose lui, troppo in fretta. Poi, visto che lei aspettava: «Uno zio. Non a saltare. A guardare giù prima.»\n\nNon lo aveva mai detto a nessuno, e lo stava dicendo a una sconosciuta che beveva tè a cinque gradi sotto zero. Si grattò la maschera. Da qualche parte sotto di loro, verso Yancy Street, qualcosa fece un rumore sbagliato: vetro, tanto, tutto insieme.\n\n«Ecco» sospirò. «Quello non è suo fratello, vero?»\n\n[pensa]Ho detto «uno zio». Non lo dico mai a nessuno. Perché l’ho detto a lei?[/pensa]",
+  "m": 600
  },
  {
   "k": "gio:terre/0",
   "f": 65124870,
   "t": "E se la foto fosse venuta mossa?",
   "d": "Conclusa",
-  "x": "[come Peter Parker]\n[con Peter Parker, Felicia Hardy]\n[fine]\n\nIn questa Terra la foto era venuta mossa. Nessuno la comprò, nessuno credette al ragazzo in calzamaglia, e Peter diventò il miglior fotografo di matrimoni di Queens."
+  "x": "[come Peter Parker]\n[con Peter Parker, Felicia Hardy]\n[fine]\n\nIn questa Terra la foto era venuta mossa. Nessuno la comprò, nessuno credette al ragazzo in calzamaglia, e Peter diventò il miglior fotografo di matrimoni di Queens.",
+  "m": 8200
  },
  {
   "k": "gio:perduti/0",
   "f": 65124864,
   "t": "Prima che tu nascessi",
   "d": "Da dove viene Magnus",
-  "x": "[come Magnus Django Maximoff]\n[con Magnus Django Maximoff]\n[cerco]\n\nNel futuro da cui veniva, Bleecker Street era un nome su una mappa. Sua madre gliela raccontava cucinando: la neve, il gradino, un ragazzo seduto lì. Non gli aveva mai detto chi fosse il ragazzo."
+  "x": "[come Magnus Django Maximoff]\n[con Magnus Django Maximoff]\n[cerco]\n\nNel futuro da cui veniva, Bleecker Street era un nome su una mappa. Sua madre gliela raccontava cucinando: la neve, il gradino, un ragazzo seduto lì. Non gli aveva mai detto chi fosse il ragazzo.",
+  "m": 6100
  },
  {
   "k": "gio:westview/0",
   "f": 65124847,
   "t": "Buongiorno, vicina",
   "d": "Chi viene ad abitare di fronte?",
-  "x": "[come Wanda Maximoff]\n[con Wanda Maximoff]\n[cerco]\n\nQualcuno rise. Wanda si voltò: la strada era vuota, i prati verdi, la posta già dentro la cassetta. Era sicura di non aver detto niente di divertente."
+  "x": "[come Wanda Maximoff]\n[con Wanda Maximoff]\n[cerco]\n\nQualcuno rise. Wanda si voltò: la strada era vuota, i prati verdi, la posta già dentro la cassetta. Era sicura di non aver detto niente di divertente.",
+  "m": 5200
  },
  {
   "k": "gio:latveria/0",
   "f": 65124851,
   "t": "Applausi obbligatori",
   "d": "Turismo di pessimo gusto",
-  "x": "[come Johnny Storm]\n[con Johnny Storm]\n[cerco]\n\nIl cartello diceva di applaudire per undici minuti. Johnny, che era in vacanza, applaudì per dodici. Lo arrestarono per sarcasmo."
+  "x": "[come Johnny Storm]\n[con Johnny Storm]\n[cerco]\n\nIl cartello diceva di applaudire per undici minuti. Johnny, che era in vacanza, applaudì per dodici. Lo arrestarono per sarcasmo.",
+  "m": 3300
  },
  {
   "k": "gio:washington/0",
   "f": 65124846,
   "t": "Due senatori identici",
   "d": "Cerco una spia, o due",
-  "x": "[come Susan Storm]\n[con Susan Storm]\n[cerco]\n\nInvisibile, in ultima fila, Sue contò i senatori. Poi li contò di nuovo. Il senatore Kelly stava parlando dal podio. Il senatore Kelly, tre file più avanti, prendeva appunti."
+  "x": "[come Susan Storm]\n[con Susan Storm]\n[cerco]\n\nInvisibile, in ultima fila, Sue contò i senatori. Poi li contò di nuovo. Il senatore Kelly stava parlando dal podio. Il senatore Kelly, tre file più avanti, prendeva appunti.",
+  "m": 2900
  },
  {
   "k": "gio:madripoor/0",
   "f": 65124854,
   "t": "Asta senza regole",
   "d": "Cerco un rilancio",
-  "x": "[come Felicia Hardy]\n[con Felicia Hardy]\n[cerco]\n\nIl banditore non disse che cosa vendeva. Disse solo il prezzo. In sala risero in tre: due guardie e Felicia."
+  "x": "[come Felicia Hardy]\n[con Felicia Hardy]\n[cerco]\n\nIl banditore non disse che cosa vendeva. Disse solo il prezzo. In sala risero in tre: due guardie e Felicia.",
+  "m": 1900
  },
  {
   "k": "gio:brooklyn/0",
   "f": 65124844,
   "t": "Un magazzino vuoto",
   "d": "Red Hook: cerco compagnia",
-  "x": "[come Matt Murdock]\n[con Matt Murdock]\n[cerco]\n\nSei cuori dietro la porta, uno più veloce degli altri. Odore di salsedine, di ruggine e di qualcosa che non veniva da questo pianeta.\n\nMatt appoggiò il bastone al muro. Magazzino vuoto, dicevano le carte."
+  "x": "[come Matt Murdock]\n[con Matt Murdock]\n[cerco]\n\nSei cuori dietro la porta, uno più veloce degli altri. Odore di salsedine, di ruggine e di qualcosa che non veniva da questo pianeta.\n\nMatt appoggiò il bastone al muro. Magazzino vuoto, dicevano le carte.",
+  "m": 1500
  },
  {
   "k": "gio:asgard/0",
   "f": 65124857,
   "t": "Pessimo umore",
   "d": "Cerco un fratello da irritare",
-  "x": "[come Loki]\n[con Loki]\n[cerco]\n\nLoki tornò a casa a piedi, sul ponte, per avere più tempo di preparare la bugia. A metà strada ne aveva pronte quattro, tutte belle. Peccato doverne usare una sola."
+  "x": "[come Loki]\n[con Loki]\n[cerco]\n\nLoki tornò a casa a piedi, sul ponte, per avere più tempo di preparare la bugia. A metà strada ne aveva pronte quattro, tutte belle. Peccato doverne usare una sola.",
+  "m": 1240
  },
  {
   "k": "gio:westchester/0",
   "f": 65124845,
   "t": "Lezioni di guida",
   "d": "Il pulmino della scuola",
-  "x": "[come Jean Grey]\n[con Jean Grey, Ororo Munroe]\n[tocca a Ororo Munroe | 6]\n\n«Le mani sul volante» disse Ororo dal sedile accanto. «Sono sul volante» rispose Jean. «Allora perché il volante non è più attaccato alla macchina?»"
+  "x": "[come Jean Grey]\n[con Jean Grey, Ororo Munroe]\n[tocca a Ororo Munroe | 6]\n\n«Le mani sul volante» disse Ororo dal sedile accanto. «Sono sul volante» rispose Jean. «Allora perché il volante non è più attaccato alla macchina?»",
+  "m": 760
  },
  {
   "k": "gio:specchio/0",
   "f": 65124868,
   "t": "Mezzo secondo in ritardo",
   "d": "Una lezione non richiesta",
-  "x": "[come Loki]\n[con Loki, Wanda Maximoff]\n[tocca a Wanda Maximoff | 5]\n\n«Alza una mano» disse Loki. Wanda alzò la mano. Il riflesso la alzò dopo, con mezzo secondo di ritardo e un sorriso che lei non stava facendo.\n\n«Ecco» disse lui, contento. «Adesso chiediti chi delle due è rimasta indietro.»"
+  "x": "[come Loki]\n[con Loki, Wanda Maximoff]\n[tocca a Wanda Maximoff | 5]\n\n«Alza una mano» disse Loki. Wanda alzò la mano. Il riflesso la alzò dopo, con mezzo secondo di ritardo e un sorriso che lei non stava facendo.\n\n«Ecco» disse lui, contento. «Adesso chiediti chi delle due è rimasta indietro.»",
+  "m": 540
  },
  {
   "k": "gio:harlem/0",
   "f": 65124842,
   "t": "Aspetta, fulmine",
   "d": "Il tetto dell'Apollo",
-  "x": "[come Ororo Munroe]\n[con Ororo Munroe, Johnny Storm]\n[tocca a Johnny Storm | 4]\n\nIl fulmine era già in viaggio quando Ororo alzò una mano. «Aspetta» gli disse. Sotto, nella sala, qualcuno stava finendo un assolo.\n\nIl fulmine aspettò. Il ragazzo in fiamme che le era atterrato accanto, invece, no."
+  "x": "[come Ororo Munroe]\n[con Ororo Munroe, Johnny Storm]\n[tocca a Johnny Storm | 4]\n\nIl fulmine era già in viaggio quando Ororo alzò una mano. «Aspetta» gli disse. Sotto, nella sala, qualcuno stava finendo un assolo.\n\nIl fulmine aspettò. Il ragazzo in fiamme che le era atterrato accanto, invece, no.",
+  "m": 410
  },
  {
   "k": "gio:wakanda/0",
   "f": 65124850,
   "t": "Il treno senza binari",
   "d": "Birnin Zana, l'alba",
-  "x": "[come T'Challa]\n[con T'Challa, Ororo Munroe]\n[tocca a T'Challa | 4]\n\nIl treno partì senza fare rumore. T'Challa guardò l'ospite, non il panorama: da come si guarda Wakanda la prima volta si capisce quasi tutto di una persona. Ororo chiuse gli occhi e ascoltò il vento."
+  "x": "[come T'Challa]\n[con T'Challa, Ororo Munroe]\n[tocca a T'Challa | 4]\n\nIl treno partì senza fare rumore. T'Challa guardò l'ospite, non il panorama: da come si guarda Wakanda la prima volta si capisce quasi tutto di una persona. Ororo chiuse gli occhi e ascoltò il vento.",
+  "m": 330
  },
  {
   "k": "gio:manhattan/1",
   "f": 65124839,
   "t": "Invito con il bordo nero",
   "d": "Il gala del Club Infernale",
-  "x": "[come Emma Frost]\n[con Emma Frost, Jean Grey]\n[tocca a Jean Grey | 3]\n\nIl cartoncino era nero, il bordo nero, l'inchiostro nero. Solo una mente allenata poteva leggerlo, e infatti ne era partito uno solo.\n\nEmma aspettava in cima allo scalone con un calice che non avrebbe bevuto. «Signorina Grey» disse, senza muovere le labbra. «Hai bussato prima di entrarmi in testa. Che cosa antiquata.»"
+  "x": "[come Emma Frost]\n[con Emma Frost, Jean Grey]\n[tocca a Jean Grey | 3]\n\nIl cartoncino era nero, il bordo nero, l'inchiostro nero. Solo una mente allenata poteva leggerlo, e infatti ne era partito uno solo.\n\nEmma aspettava in cima allo scalone con un calice che non avrebbe bevuto. «Signorina Grey» disse, senza muovere le labbra. «Hai bussato prima di entrarmi in testa. Che cosa antiquata.»",
+  "m": 185
  },
  {
   "k": "gio:queens/0",
   "f": 65124843,
   "t": "You Crossed My Path",
   "d": "Tre isolati di tetti",
-  "x": "[come Felicia Hardy]\n[con Peter Parker, Felicia Hardy]\n[tocca a Peter Parker | 5]\n\nTre isolati, sette tetti, un piccione offeso. Felicia si fermò sull'ultimo comignolo e aspettò che lui la raggiungesse, per educazione.\n\n«Sei lento, ragno» disse. Sul palmo aperto teneva un orologio. Il suo."
+  "x": "[come Felicia Hardy]\n[con Peter Parker, Felicia Hardy]\n[tocca a Peter Parker | 5]\n\nTre isolati, sette tetti, un piccione offeso. Felicia si fermò sull'ultimo comignolo e aspettò che lui la raggiungesse, per educazione.\n\n«Sei lento, ragno» disse. Sul palmo aperto teneva un orologio. Il suo.",
+  "m": 97
  },
  {
   "r": "gio:village/0",
-  "x": "[come Wanda Maximoff]\n[tocca a Wanda Maximoff | 2]\n\nLei posò i sacchetti nella neve e non disse niente per un po'.\n\n«Mio fratello» cominciò, «da piccolo rompeva i lampioni e diceva: non sono stato io. Con la stessa faccia.» Gli porse la paprika. «Vieni. Cuciniamo. Poi mi spieghi perché ti somiglio.»\n\n[pensa]Se gli sposto i capelli dalla fronte, poi come glielo spiego?[/pensa]"
+  "x": "[come Wanda Maximoff]\n[tocca a Wanda Maximoff | 2]\n\nLei posò i sacchetti nella neve e non disse niente per un po'.\n\n«Mio fratello» cominciò, «da piccolo rompeva i lampioni e diceva: non sono stato io. Con la stessa faccia.» Gli porse la paprika. «Vieni. Cuciniamo. Poi mi spieghi perché ti somiglio.»\n\n[pensa]Se gli sposto i capelli dalla fronte, poi come glielo spiego?[/pensa]",
+  "m": 64
  },
  {
   "r": "gio:hells/0",
-  "x": "[come La città]\n[tocca a Felicia Hardy | 5]\n\nLa cameriera si ferma con il blocchetto a mezz'aria. Conosce Matt Murdock da sei anni. Non ha mai ordinato la carne di venerdì.\n\nLa porta sul retro si apre di un dito. Fuori, qualcuno respira."
+  "x": "[come La città]\n[tocca a Felicia Hardy | 5]\n\nLa cameriera si ferma con il blocchetto a mezz'aria. Conosce Matt Murdock da sei anni. Non ha mai ordinato la carne di venerdì.\n\nLa porta sul retro si apre di un dito. Fuori, qualcuno respira.",
+  "m": 38
  },
  {
   "r": "gio:manhattan/0",
-  "x": "[come La città]\n[tocca a Susan Storm | 6]\n\nUna scia arancione passa tra la Quarantaduesima e la Quarantatreesima, troppo bassa. Dietro, a mezz'aria, sta crescendo una porta che nessuno ha costruito. Dentro si vede un altro cielo.\n\nAvete il tempo di una mossa ciascuno prima che cada la prima finestra."
+  "x": "[come La città]\n[tocca a Susan Storm | 6]\n\nUna scia arancione passa tra la Quarantaduesima e la Quarantatreesima, troppo bassa. Dietro, a mezz'aria, sta crescendo una porta che nessuno ha costruito. Dentro si vede un altro cielo.\n\nAvete il tempo di una mossa ciascuno prima che cada la prima finestra.",
+  "m": 12
  },
  {
   "r": "muro",
-  "x": "[firma Remo]\noggi il barista mi ha chiamato «eroe». avevo solo portato fuori il cane"
+  "x": "[firma Remo]\noggi il barista mi ha chiamato «eroe». avevo solo portato fuori il cane",
+  "m": 9000
  },
  {
   "r": "muro",
-  "x": "[firma Mirai]\nfinita la scheda. alla terza riscrittura, ma finita"
+  "x": "[firma Mirai]\nfinita la scheda. alla terza riscrittura, ma finita",
+  "m": 9000
  },
  {
   "r": "teorie",
-  "x": "[firma Mirai]\nL’orologio che non ha perso il secondo è quello del ladro."
+  "x": "[firma Mirai]\nL’orologio che non ha perso il secondo è quello del ladro.",
+  "m": 9000
  },
  {
   "r": "teorie",
-  "x": "[firma Remo]\nLa tazza l’ha lavata qualcuno che viveva lì. Tra vent’anni."
+  "x": "[firma Remo]\nLa tazza l’ha lavata qualcuno che viveva lì. Tra vent’anni.",
+  "m": 9000
  },
  {
   "r": "teorie",
-  "x": "[firma Akio]\nÈ stato Loki. È sempre stato Loki."
+  "x": "[firma Akio]\nÈ stato Loki. È sempre stato Loki.",
+  "m": 9000
  },
  {
   "r": "mosso",
-  "x": "[come Peter Parker]\na testa in giù, per fortuna"
+  "x": "[come Peter Parker]\na testa in giù, per fortuna",
+  "m": 9000
  },
  {
   "r": "mosso",
-  "x": "[come Wanda Maximoff]\nstava apparecchiando"
+  "x": "[come Wanda Maximoff]\nstava apparecchiando",
+  "m": 9000
  },
  {
   "r": "mosso",
-  "x": "[come Loki]\ndice di no"
+  "x": "[come Loki]\ndice di no",
+  "m": 9000
  },
  {
   "r": "tetto",
-  "x": "[come Peter Parker]\nqualcuno ha visto una scia arancione su Yancy Street?"
+  "x": "[come Peter Parker]\nqualcuno ha visto una scia arancione su Yancy Street?",
+  "m": 34
  },
  {
   "r": "tetto",
-  "x": "[come Johnny Storm]\nno comment"
+  "x": "[come Johnny Storm]\nno comment",
+  "m": 33
  },
  {
   "r": "tetto",
-  "x": "[come Susan Storm]\nJohnny."
+  "x": "[come Susan Storm]\nJohnny.",
+  "m": 32
  },
  {
   "r": "tetto",
-  "x": "[come Johnny Storm]\nla vetrina era già rotta"
+  "x": "[come Johnny Storm]\nla vetrina era già rotta",
+  "m": 30
  },
  {
   "r": "tetto",
-  "x": "[come Felicia Hardy]\nconfermo. l’ho rotta io martedì"
+  "x": "[come Felicia Hardy]\nconfermo. l’ho rotta io martedì",
+  "m": 12
  },
  {
   "r": "tetto",
-  "x": "[come Matt Murdock]\nVi sento fino a qui. Tutti."
+  "x": "[come Matt Murdock]\nVi sento fino a qui. Tutti.",
+  "m": 4
  }
 ]

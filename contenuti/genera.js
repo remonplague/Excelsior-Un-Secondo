@@ -6,7 +6,8 @@ const D = window.D, F = {}, O = {}, S = {}, L = [];
 let n = 65124839; D.G.forEach(g => g.secs.forEach(s => F[s.k] = n++)); F.macchine = n;
 D.ORI.forEach(o => O[o.k] = o.n); D.SQ.forEach(s => S[s[0]] = s[1]);
 const nome = k => (D.CH.filter(c => c.k === k)[0] || { n: k }).n;
-const nuovo = (k, f, t, d, x) => L.push({ k, f: F[f], t, d, x: x.trim() }), risp = (r, x) => L.push({ r, x: x.trim() });
+/* m = quanti minuti fa, nel prototipo: serve solo alle prove */
+const nuovo = (k, f, t, d, x, m) => L.push({ k, f: F[f], t, d, x: x.trim(), m: m || 9000 }), risp = (r, x, m) => L.push({ r, x: x.trim(), m: m || 9000 });
 /* ---- le discussioni di servizio ---- */
 const G = D.GIO, EV = [["2027-01-09", "Pizza sul tetto", "Si chiacchiera tutti insieme, dalle nove di sera. Maschere facoltative.", "#s-tetto"], ["2027-01-17", "Atto primo", "Il primo evento dello staff: chi ha rubato il secondo? Si gioca in gruppo.", "#lavagna"], ["2027-01-24", "Basket", "X-Men contro tutti gli altri, al campetto. Niente poteri. Nessuno ci crede.", ""], ["2027-01-31", "Contest", "Ultimo giorno per la prima pagina più bella.", "#fg/giochi"], ["2027-02-14", "Il ballo", "Il Club Infernale invita. Si entra in nero.", ""]];
 const riga = a => a.filter((x, i) => x || i < a.length - 1).join(" | ").replace(/ \| $/, "");
@@ -81,7 +82,7 @@ ${c.we}
 ${c.lg.map(l => [nome(l[0]), l[1], l[2]].join(" | ")).join("\n")}`));
 /* ---- il manuale ---- */
 const bb = h => h.replace(/<div class="prv">.*?<\/div><\/div>/, "\n\n[prova]\n\n").replace(/<p style="margin-top:20px[^>]*>(.*?)<\/p>/, "\n\n[i]$1[/i]\n\n").replace(/<h3>(.*?)<\/h3>/g, "\n\n[b]$1[/b]\n").replace(/<ul>/g, "\n").replace(/<\/ul>/g, "\n\n").replace(/<li>(.*?)<\/li>/g, "- $1\n").replace(/<b>/g, "[b]").replace(/<\/b>/g, "[/b]").replace(/<p>/g, "").replace(/<\/p>/g, "\n\n").replace(/\n{3,}/g, "\n\n").trim();
-D.MAN.forEach((m, i) => { const x = `[capitolo ${m.k} | ${m.t}]\n\n${bb(m.b)}`; i ? risp("manuale", x) : nuovo("manuale", "manuale", "Leggimi per primo", "Ogni messaggio è un capitolo", x); });
+D.MAN.forEach((m, i) => { const x = `[capitolo ${m.k} | ${m.t}]\n\n${bb(m.b)}`; i ? risp("manuale", x, 5000) : nuovo("manuale", "manuale", "Leggimi per primo", "Ogni messaggio è un capitolo", x); });
 /* ---- fuori gioco: dal più vecchio al più nuovo ---- */
 const T = {
   "Richieste di affiliazione": ["Banner, scambi, buon vicinato", "Hai un forum e vuoi fare lo scambio? Rispondi qui con il nome, il link e un banner 88x31.\n\nControlliamo una volta a settimana. Non serve mettersi il costume."],
@@ -99,18 +100,18 @@ const T = {
   "Che cosa state leggendo?": ["Anche senza figure", "Io sto rileggendo le vecchie storie di Tempesta, quelle in cui vive sui tetti.\n\nE voi? Valgono fumetti, romanzi e anche le istruzioni del forno."]
 };
 const fg = []; Object.keys(D.FG).forEach(k => { if (k !== "manuale" && k !== "concluse") D.FG[k].th.forEach(t => fg.push([t[2], k, t[0], t[1]])); });
-fg.sort((a, b) => b[0] - a[0]).forEach(t => nuovo("fg:" + t[1] + ":" + t[2], t[1], t[2], T[t[2]][0], (t[3] === "Skylark" ? "" : `[firma ${t[3]}]\n`) + T[t[2]][1]));
+fg.sort((a, b) => b[0] - a[0]).forEach(t => nuovo("fg:" + t[1] + ":" + t[2], t[1], t[2], T[t[2]][0], (t[3] === "Skylark" ? "" : `[firma ${t[3]}]\n`) + T[t[2]][1], t[0]));
 /* ---- le giocate: prima i messaggi vecchi, poi gli ultimi, in ordine ---- */
 const TUR = {}, ord = []; const post = (p, x, primo, ultimo, t) => {
   let s = `[come ${p.w === "staff" ? "La città" : nome(p.w)}]\n`; if (primo) s += `[con ${t[1].map(nome).join(", ")}]\n`; if (ultimo && t[3] === 2) s += "[cerco]\n"; if (ultimo && t[3] === 1) s += `[tocca a ${nome(t[5])} | ${t[6]}]\n`; if (ultimo && !t[3]) s += "[fine]\n";
   s += "\n" + p.x.join("\n\n"); if (p.roll) s += `\n\n[tiro ${p.roll.what.replace(/^(\S+?):/, "$1 +" + p.roll.mod + " contro " + p.roll.tn + " |")} | ${p.roll.d.join("-")} | ${p.roll.note}]`; if (p.p) s += `\n\n[pensa]${p.p}[/pensa]`; return s; };
-Object.keys(D.TH).forEach(k => D.TH[k].forEach((t, i) => { const P = D.PX[k + "/" + i]; P.forEach((p, j) => ord.push({ q: (j === P.length - 1 ? 0 : 1e6) + (j === P.length - 1 ? t[2] : p.m), f: () => j ? risp("gio:" + k + "/" + i, post(p, 0, 0, j === P.length - 1, t)) : nuovo("gio:" + k + "/" + i, k, t[0], t[7], post(p, 0, 1, j === P.length - 1, t)) })); }));
+Object.keys(D.TH).forEach(k => D.TH[k].forEach((t, i) => { const P = D.PX[k + "/" + i]; P.forEach((p, j) => ord.push({ q: (j === P.length - 1 ? 0 : 1e6) + (j === P.length - 1 ? t[2] : p.m), f: () => j ? risp("gio:" + k + "/" + i, post(p, 0, 0, j === P.length - 1, t), j === P.length - 1 ? t[2] : p.m) : nuovo("gio:" + k + "/" + i, k, t[0], t[7], post(p, 0, 1, j === P.length - 1, t), j === P.length - 1 ? t[2] : p.m) })); }));
 /* il primo messaggio di ogni scena deve esistere prima delle risposte */
 ord.sort((a, b) => b.q - a.q).forEach(o => o.f());
 /* ---- la chat, il muro, le teorie: per ultimi, così sono freschi ---- */
 D.BIG.forEach(b => risp("muro", `[firma ${b[0]}]\n${b[1]}`));
 [["Mirai", "L’orologio che non ha perso il secondo è quello del ladro."], ["Remo", "La tazza l’ha lavata qualcuno che viveva lì. Tra vent’anni."], ["Akio", "È stato Loki. È sempre stato Loki."]].forEach(b => risp("teorie", `[firma ${b[0]}]\n${b[1]}`));
 D.MOV.forEach(m => risp("mosso", `[come ${nome(m[0])}]\n${m[1]}`));
-D.CHAT.forEach(c => risp("tetto", `[come ${nome(c[0])}]\n${c[1]}`));
+D.CHAT.forEach(c => risp("tetto", `[come ${nome(c[0])}]\n${c[1]}`, c[2]));
 fs.writeFileSync(__dirname + "/da-pubblicare.json", JSON.stringify(L, null, 1)); fs.writeFileSync(__dirname + "/sezioni.json", JSON.stringify(F));
 console.log(L.length, "messaggi"); L.forEach((x, i) => console.log(i, x.k || "→ " + x.r, x.t || "", x.x.length));

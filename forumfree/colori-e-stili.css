@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=JetBrains+Mono:wght@600&family=Libre+Franklin:wght@400;600;700&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&display=swap');
+/* Excelsior, un secondo. La grafica vera arriva dal riquadro HTML "in cima" (progetto Excelsior-Un-Secondo su GitHub).
+   Questo foglio vale in due casi: nelle pagine di errore, dove ForumFree non carica i riquadri HTML, e se quei file non arrivano. */
+html.exc body{background:transparent}
+html:not(.exc),html.exc-nudo{background:#050505;scrollbar-color:#3a3836 #050505}
+:is(html:not(.exc),html.exc-nudo) body{margin:0;padding:0;background:#050505 radial-gradient(50vw 46vh at 96% 0,rgba(224,32,46,.16),transparent 70%) no-repeat;color:#f5f2ee;font:400 16px/1.6 Literata,Georgia,serif;text-align:start}
+:is(html:not(.exc),html.exc-nudo) *{box-sizing:border-box}
+:is(html:not(.exc),html.exc-nudo) a{color:#ff6a62;text-decoration:none}
+:is(html:not(.exc),html.exc-nudo) a:hover{color:#fff}
+:is(html:not(.exc),html.exc-nudo) :is(input,textarea,select){padding:9px 13px;border:1px solid rgba(255,240,230,.3);background:#0c0c0b;color:#f5f2ee;font:400 15px/1.4 'Libre Franklin',Arial,sans-serif}
+:is(html:not(.exc),html.exc-nudo) :is(input[type=submit],input[type=button],button){background:#e0202e;border-color:#e0202e;color:#fff;font-weight:700;cursor:pointer}
+:is(html:not(.exc),html.exc-nudo) .skin_tbl{width:100%;margin:0 0 18px;border:1px solid rgba(255,240,230,.14);background:#0c0c0b}
+:is(html:not(.exc),html.exc-nudo) :is(.mainbg,.mback,.title,.big_list > li){background:#0c0c0b;color:#f5f2ee;border-color:rgba(255,240,230,.14)}
+:is(html:not(.exc),html.exc-nudo) .mtitle{margin:0;padding:12px 18px;color:#fff;font:800 24px/1 'Big Shoulders Display','Arial Narrow',sans-serif;text-transform:uppercase;text-align:left}
+:is(html:not(.exc),html.exc-nudo) .mback{border-bottom:2px solid #e0202e}
+:is(html:not(.exc),html.exc-nudo) .container{max-width:1080px;margin:0 auto;padding:84px 16px 40px}
+:is(html:not(.exc),html.exc-nudo) img{max-width:100%}
+/* ---------- la barra in cima, uguale a quella del sito ---------- */
+:is(html:not(.exc),html.exc-nudo) .menuwrap{position:fixed!important;left:0;right:0;top:0;z-index:60;display:flex!important;align-items:center;gap:10px;height:clamp(50px,6.3vh,60px)!important;margin:0!important;padding:0 1.3rem!important;background:linear-gradient(180deg,rgba(4,4,4,.96),rgba(4,4,4,.78))!important;border:0!important;border-bottom:2px solid #e0202e!important;box-shadow:none!important;color:#f5f2ee;overflow:hidden}
+:is(html:not(.exc),html.exc-nudo) .menuwrap::before{content:'Excelsior';flex:1;padding-left:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M18 2L33 10 30 29 18 34 5 28 2 11z' fill='%23e0202e'/%3E%3Cpath d='M18 2l2 13L33 10M20 15l10 14M20 15l-3 9 1 10M17 24L5 28M20 15L2 11' fill='none' stroke='%23fff' stroke-opacity='.85' stroke-width='1.1'/%3E%3C/svg%3E") 0 50%/30px no-repeat;font:800 30px/44px 'Big Shoulders Display','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:0;color:#f5f2ee}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul{display:flex!important;gap:6px;float:none!important;margin:0!important;padding:0!important;background:none!important;border:0!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.right,:is(html:not(.exc),html.exc-nudo) .menuwrap li ul,:is(html:not(.exc),html.exc-nudo) .menuwrap li.submenu{display:none!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li{display:none!important;float:none!important;margin:0!important;padding:0!important;border:0!important;background:none!important;list-style:none}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li:has(> a[href*="act=Profile"],> a[href*="act=Msg"],> a[href="#notifications"],> a[href*="act=Login"],> a[href*="act=Reg"]){display:block!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a{position:relative;display:block!important;width:40px;height:40px;padding:0!important;border:0!important;background:50%/20px no-repeat!important;font-size:0!important;color:transparent!important;text-indent:-99px;overflow:hidden}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a:hover{background-color:rgba(224,32,46,.28)!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a img{display:none!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a:is([href*="act=Profile"],[href*="act=Login"]){background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5f2ee' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 21c0-5 4-7 8-7s8 2 8 7'/%3E%3C/svg%3E")!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a[href*="act=Reg"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5f2ee' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-5L16 4l4 4L9 19zM14 6l4 4'/%3E%3C/svg%3E")!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a[href*="act=Msg"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5f2ee' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6h18v12H3zM3 7l9 7 9-7'/%3E%3C/svg%3E")!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a[href="#notifications"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f5f2ee' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4'/%3E%3C/svg%3E")!important}
+/* ---------- pagina di errore: una schermata esatta, il tempo è fermo anche qui ---------- */
+html:not(.exc):has(body.error){overflow-y:scroll}
+html:not(.exc) body.error{height:100vh;height:100svh;overflow:hidden;background:#050505 linear-gradient(90deg,rgba(5,5,5,.35),rgba(5,5,5,.55) 50%,rgba(5,5,5,.94)),#050505}
+html:not(.exc) body.error::before{content:'';position:fixed;inset:0;z-index:0;background:linear-gradient(0deg,#050505 4%,transparent 46%),linear-gradient(90deg,rgba(5,5,5,.1),rgba(5,5,5,.2) 44%,rgba(5,5,5,.9) 74%),url("https://images.unsplash.com/photo-1746457421535-60ef4cb6d8d4?w=2200&q=78&auto=format&fit=crop") 50% 60%/cover;filter:saturate(.9) brightness(.8)}
+html:not(.exc) body.error .container{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;width:auto;max-width:none;margin:0;padding:clamp(60px,9vh,90px) clamp(20px,7vw,140px) clamp(70px,11vh,110px);background:none!important;border:0!important;box-shadow:none!important}
+html:not(.exc) body.error .msg{order:1;width:min(560px,100%);margin:0;padding:0;text-align:left;background:none;border:0}
+html:not(.exc) body.error .msg::before{content:'Un errore';display:block;margin:0 0 .06em;font:900 clamp(64px,min(11vw,23vh),220px)/.82 'Big Shoulders Display','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:-.01em;color:#f5f2ee;text-shadow:.03em .025em 0 #c3121f}
+html:not(.exc) body.error .msg::after{content:'18:42:07. Questa pagina è rimasta ferma';display:block;margin-top:18px;font:600 14px/1.3 'JetBrains Mono',monospace;color:#ff6a62}
+html:not(.exc) body.error .msg .skin_tbl{margin:0;border:0;background:none}
+html:not(.exc) body.error .msg .mback{display:none}
+html:not(.exc) body.error .msg :is(.mainbg,ul,li){margin:0;padding:0;background:none!important;border:0!important;list-style:none}
+html:not(.exc) body.error .msg li > br,html:not(.exc) body.error .msg li > div:not(.alert){display:none!important}
+html:not(.exc) body.error .msg .alert{margin:22px 0 0;padding:0;border:0;background:none;color:transparent;font-size:0;line-height:0;text-align:left}
+html:not(.exc) body.error .msg .alert :is(br,a){font-size:0}
+html:not(.exc) body.error .msg .alert b{display:block;color:#f5f2ee;font:400 clamp(17px,1.35vw,24px)/1.45 Literata,Georgia,serif}
+html:not(.exc) body.error .container > .header{order:2;width:min(560px,100%);margin:28px 0 0;padding:0;background:none!important;border:0;text-align:left}
+html:not(.exc) body.error .container > .header a{display:inline-flex;align-items:center;width:auto;height:50px;padding:0 26px;background:#e0202e;color:#fff;font:700 15px/1 'Libre Franklin',Arial,sans-serif;transform:skewX(-8deg);transition:background .2s}
+html:not(.exc) body.error .container > .header a:hover{background:#ff3a46}
+html:not(.exc) body.error .container > .header a span{display:none}
+html:not(.exc) body.error .container > .header a::after{content:'Torna dove il tempo passa';transform:skewX(8deg)}
+html:not(.exc) body.error .container > :not(.msg):not(.header){display:none!important}
+html:not(.exc) body.error .footer{position:fixed;left:0;right:0;bottom:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 30px;margin:0;padding:14px clamp(20px,7vw,140px);border-top:1px solid rgba(255,240,230,.14);background:rgba(5,5,5,.82);color:#918c86;font:400 13px/1.45 'Libre Franklin',Arial,sans-serif;text-align:left}
+html:not(.exc) body.error .footer::before{content:'Excelsior. L’universo Marvel, riscritto da noi: un forum di appassionati, senza scopo di lucro. Grafica e codici di Skylark, con l’aiuto di Claude.';flex:1 1 420px;color:#b9b4ae}
+html:not(.exc) body.error .footer a{color:#918c86}
+@media (max-width:760px){html:not(.exc) body.error .container{justify-content:flex-end;align-items:stretch;padding:70px 20px 130px} html:not(.exc) body.error::before{background:linear-gradient(0deg,#050505 34%,rgba(5,5,5,.1)),url("https://images.unsplash.com/photo-1746457421535-60ef4cb6d8d4?w=1200&q=74&auto=format&fit=crop") 34% 60%/cover}}
