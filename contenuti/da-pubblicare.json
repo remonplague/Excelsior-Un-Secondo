@@ -616,5 +616,145 @@
   "r": "fg:chiacchiere:Che cosa state leggendo?",
   "x": "[firma Mirai]\nApriamo un club del libro sul tetto? Porto io la pizza.",
   "m": 51
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Johnny Storm]\n\nJohnny era già in piedi prima ancora di aver deciso qualcosa.\n\nSoffiò sulle schegge più vicine, piano, come si fa con le candeline. Il vetro diventò arancione, poi morbido, poi una specie di caramella appesa in aria.\n\n«Nessuno tocchi niente» disse. «Scotta. Parlo per esperienza.»",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Ororo Munroe]\n\n«Peter, la pizza.» Ororo alzò due dita. Un filo di vento prese la margherita per il bordo e la mise al sicuro, sopra il frigorifero delle bibite.\n\nPoi guardò la strada. «Quello senza cuore si è mosso. In questo secondo. Come noi.»\n\n[pensa]Allora non siamo gli unici. Non mi piace per niente.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Felicia Hardy]\n\nDal retro arrivò un rumore di pentole, poi la voce di Felicia, molto tranquilla.\n\n«La porta di servizio è chiusa dall’esterno. Con un lucchetto nuovo. Dodici dollari, ferramenta sulla Terza.» Una pausa. «Era chiusa.»",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Matt Murdock]\n\nMatt inclinò la testa.\n\n«Il vetro canta» disse. «Ogni pezzo ha una nota. Uno è stonato, in alto a sinistra. Quello non è vetro.»\n\nPrese il bastone per la punta, lo fece girare una volta sola e lo lanciò.\n\n[tiro Agilità contro 14 | colpire la scheggia stonata]\n\n[pensa]Sessanta centimetri sopra la spalla di Loki. Se sbaglio, chiedo scusa.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come La città]\n\nIl bastone colpisce la scheggia stonata. Non si rompe: suona, come una campana lontana.\n\nIl secondo finisce. La vetrina cade tutta insieme, con un rumore normalissimo. Sul marciapiede non c’è più nessuno. Per terra, dove stava l’uomo senza cuore, c’è un orologio da tasca che segna le diciotto e quarantadue.",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Loki]\n\n«Mi hai quasi pettinato» osservò Loki, e si tolse il bastone dai capelli senza nessuna fretta.\n\nUscì per primo, camminando sui vetri come su un tappeto. Guardò l’orologio. Non lo toccò. Per Loki, non toccare una cosa è una notizia.\n\n[pensa]Lo conosco. Lo conosco benissimo. Dovrei averlo io.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Peter Parker]\n\n«Ok. Domanda.» Peter era appeso al lampione, a testa in giù, con il cartone della pizza sotto il braccio. «Lui non lo vuole toccare. Lui. Quindi noi, che siamo più intelligenti, non lo tocchiamo. Giusto?»\n\nGuardò Johnny.\n\n«Johnny. Giusto?»",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Johnny Storm]\n\n«Giustissimo» disse Johnny, con l’orologio già in mano.\n\n[pensa]È freddo. Non c’è mai niente di freddo, per me.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Ororo Munroe]\n\nIl fulmine cadde a mezzo metro dal suo piede. Uno solo, sottile, educato.\n\n«Era un avvertimento» disse Ororo. «Il prossimo è una lezione. Posalo.»",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Felicia Hardy]\n\nFelicia glielo sfilò dalle dita passando, come si prende una caramella.\n\n«Oro, fine Ottocento, rimontato di recente da qualcuno con le mani grandi» disse, controluce. Lo aprì. «Dentro c’è scritto un nome.»\n\nLo richiuse subito. Per la prima volta in tutta la sera, non sorrideva.\n\n[pensa]È il mio.[/pensa]",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Matt Murdock]\n\n«Il tuo cuore ha appena saltato un colpo» disse Matt, piano, solo per lei.\n\nPoi, più forte, per tutti: «Direi che la cena è finita. Chi viene in un posto con una porta che si chiude?»",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come Peter Parker]\n\n«Io ho ancora la pizza» disse Peter dal lampione. Poi guardò dentro il cartone. «Cioè. Avevo la pizza.»\n\nMancavano sei fette su otto. Loki si stava pulendo le dita.\n\n«Da Matt» decise Peter. «E qualcuno paghi Gino, per favore. Undici dollari ce li metto io.»",
+  "m": 6
+ },
+ {
+  "r": "gio:gruppo",
+  "x": "[come La città]\n[tocca a Felicia Hardy | 7]\n\nGino esce dalla cucina con il conto. Trecentoquaranta dollari, vetrina compresa. Guarda i vetri, guarda voi, guarda il fulmine che fuma ancora sul marciapiede.\n\n«La mancia» dice «non è inclusa.»\n\nFine della prima parte. Da qui si va a Hell’s Kitchen, chi vuole e con chi vuole.",
+  "m": 6
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "Approvato. Però il primo libro lo scelgo io, e non valgono quelli con più di quattrocento pagine.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Akio]\nAllora niente saghe cosmiche. Peccato, avevo già preparato lo schema con i fili colorati.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Remo]\nPropongo «Lezioni di meteorologia per principianti». Indovinate per chi.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Mirai]\nMa esiste davvero?",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Remo]\nNo. Ma dovrebbe.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Akio]\nIo intanto ho comprato un numero a due dollari in un mercatino. Mancava l’ultima pagina. Non saprò mai come finisce.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Mirai]\nCome finisce lo scriviamo noi. È praticamente lo scopo di questo forum.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "Questa la metto in homepage.\n\nCioè, non subito. Prima la stampo e la appendo sopra la scrivania.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Akio]\nDomanda seria: voi leggete in ordine, o saltate di qua e di là?",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Mirai]\nDi qua e di là. L’ordine è per chi ha tempo.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Remo]\nIn ordine. Con un foglio. E una matita. Non giudicatemi.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "Nessuno ti giudica, Remo. Ti stiamo solo guardando in silenzio.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Akio]\nIo lo giudico un po’.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Remo]\nMe lo segno. Con la matita.",
+  "m": 51
+ },
+ {
+  "r": "fg:chiacchiere:Che cosa state leggendo?",
+  "x": "[firma Mirai]\nOk, decido io: giovedì, sul tetto, ognuno porta una storia corta e una fetta di pizza. Chi arriva tardi legge ad alta voce.",
+  "m": 51
  }
 ]
