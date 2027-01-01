@@ -40,9 +40,9 @@ window.EXCVIVO = (function () {
   function pool(l, n, fn) { var i = 0, out = []; function via() { if (i >= l.length) return Promise.resolve(); var k = i++; return Promise.resolve().then(function () { return fn(l[k], k); }).then(function (r) { out[k] = r; }, function () { out[k] = null; }).then(via); } var w = []; for (var j = 0; j < Math.min(n, l.length); j++) w.push(via()); return Promise.all(w).then(function () { return out; }); }
   /* ForumFree accorcia i link lunghi: si riprende sempre l'indirizzo vero */
   function plain(h) { return unent(String(h || "").replace(/<a\s[^>]*?href="([^"]+)"[^>]*>\s*(?:https?:\/\/|www\.)[^<]*<\/a>/gi, "$1").replace(/<img\s[^>]*?alt="([^"]{1,12})"[^>]*>/gi, "$1").replace(/<span class="?edit"?>[\s\S]*?<\/span>/gi, "").replace(/<br\s*\/?>/gi, "\n").replace(/<(\/?)(b|i|u)>/gi, "[$1$2]").replace(/<[^>]+>/g, "")).replace(/\r/g, ""); }
-  function lista(f, tutte) {
+  function lista(f, tutte, mx) {
     function una(j) { return arr(j.threads).map(function (t) { var i = t.info || {}, a = i.start || {}, b = i.last || {}; return { id: +t.id, t: unent(t.title), d: unent(t.desc || ""), am: +a.id || 0, au: unent(a.name || ""), lm: +b.id || 0, lu: unent(b.name || ""), q: b.date, r: +((i.stats || {}).replies || 0), v: +((i.stats || {}).views || 0), ch: /clos|chius/i.test(i.status || ""), pin: +i.pinned || 0, un: +i.unread || 0 }; }); }
-    return api("f=" + f).then(function (j) { var l = una(j), p = +((j.info || {}).pages || 1); if (!tutte || p < 2 || !l.length) return l; var st = []; for (var k = 1; k < Math.min(p, 12); k++) st.push(k * l.length); return pool(st, 4, function (s) { return api("f=" + f + "&st=" + s).then(una); }).then(function (r) { r.forEach(function (x) { if (x) l = l.concat(x); }); return l; }); });
+    return api("f=" + f).then(function (j) { var l = una(j), p = +((j.info || {}).pages || 1); if (!tutte || p < 2 || !l.length) return l; mx = mx || 12; if (p > mx) l.altre = mx * l.length; var st = []; for (var k = 1; k < Math.min(p, mx); k++) st.push(k * l.length); return pool(st, 4, function (s) { return api("f=" + f + "&st=" + s).then(una); }).then(function (r) { var al = l.altre; r.forEach(function (x) { if (x) l = l.concat(x); }); if (al) l.altre = al; return l; }); });
   }
   function messaggi(t) {
     function una(j) { return arr(j.messages).map(function (m) { var u = m.user || {}, x = m.info || {}; return { id: +m.id, mid: +u.id || 0, nick: unent(u.nickname || ""), ava: /avatar_nn|default/.test(u.avatar || "") ? "" : u.avatar || "", q: x.date || x.time || "", x: plain(m.content) }; }); }
@@ -96,7 +96,7 @@ window.EXCVIVO = (function () {
   }
   function aggiorna(B, forza) {
     var K = Object.keys(F).filter(function (k) { return B[k] && (forza || B[k] !== S.b[k]); }), C = [];
-    return pool(K, 7, function (k) { return lista(F[k], GIOCO[k] || k === "approvate").then(function (l) { S.sec[k] = l; var ok = 1; l.forEach(function (t) { if (serve(k, t)) C.push([k, t]); }); return ok; }); }).then(function (ok) {
+    return pool(K, 7, function (k) { return lista(F[k], 1, GIOCO[k] || k === "approvate" ? 12 : 5).then(function (l) { S.sec[k] = l; (S.piu = S.piu || {})[k] = l.altre || 0; var ok = 1; l.forEach(function (t) { if (serve(k, t)) C.push([k, t]); }); return ok; }); }).then(function (ok) {
       return pool(C.filter(function (c) { var h = S.top[c[1].id]; return forza || !h || h.s !== c[1].q + "/" + c[1].r; }), 8, function (c) { return messaggi(c[1].id).then(function (R) { S.top[c[1].id] = sunto(c[0], c[1], R); }); }).then(function (r) { K.forEach(function (k, i) { if (ok[i]) S.b[k] = B[k]; }); return K.length; });
     }).then(function (n) { Object.keys(S.sec).forEach(function (k) { if (!B[k]) delete S.sec[k]; }); if (n || forza) { var vivi = {}; Object.keys(S.sec).forEach(function (k) { S.sec[k].forEach(function (t) { vivi[t.id] = 1; }); }); Object.keys(S.top).forEach(function (t) { if (!vivi[t]) delete S.top[t]; }); if (forza) S.tt = Date.now(); salva(); } return K; });
   }
@@ -127,7 +127,7 @@ window.EXCVIVO = (function () {
         var r = [t.t, w, min(t.q), st, h.n || t.r + 1, fin ? "" : tu, via ? 7 : Math.max(0, Math.ceil(gi - (Date.now() - da) / GIORNO)), t.d || "Senza una nota", t.id, h.ex, t.un]; if (fin) { var a = trova(h.come1); FIN.push([t.t, a ? a.by : autore(t), min(t.q), t.id, t.r, t.un, k]); } return r;
       }).filter(Boolean).sort(function (a, b) { return a[2] - b[2]; });
     });
-    Object.keys(D.FG).forEach(function (k) { D.FG[k].th = k === "approvate" ? [] : soloVisibili(k).map(function (t) { return [t.t, autore(t), min(t.q), t.id, t.r, t.un, k]; }); if (k === "concluse") D.FG[k].th = D.FG[k].th.concat(FIN); D.FG[k].th.sort(function (a, b) { return a[2] - b[2]; }); });
+    Object.keys(D.FG).forEach(function (k) { D.FG[k].piu = S.piu && S.piu[k] || 0; D.FG[k].th = k === "approvate" ? [] : soloVisibili(k).map(function (t) { return [t.t, autore(t), min(t.q), t.id, t.r, t.un, k]; }); if (k === "concluse") D.FG[k].th = D.FG[k].th.concat(FIN); D.FG[k].th.sort(function (a, b) { return a[2] - b[2]; }); });
     /* il giornale: l'ultimo numero scritto */
     var g = serv0("giornale").filter(function (m) { return /^\s*titolo\s*:/im.test(m.x); }).pop(); if (g) { var f = campi(g.x.split(/\[b\]/i)[0]), B = blocchi(g.x); D.GIO = { t: esc(f.titolo), s: esc(f.occhiello), a: righe(bl(B, "Articolo")).map(esc), b: righe(bl(B, "Brevi")).map(function (l) { var q = barre(l); return [esc(q[0]), esc(q[1] || ""), ind(q[2])]; }).slice(0, 3) }; D.NOTI = righe(bl(B, "Ultim'ora")).map(barre).filter(function (q) { return q[1]; }); V.ev = {}; righe(bl(B, "Calendario")).map(barre).forEach(function (q) { var m = q[0].match(/^(\d{4})-(\d\d?)-(\d\d?)$/); if (m) V.ev[+m[1] + "-" + (+m[2] - 1) + "-" + +m[3]] = [q[1], q[2] || "", q[3] ? ind(q[3]) : ""]; }); }
     /* i canon liberi e gli annunci */
