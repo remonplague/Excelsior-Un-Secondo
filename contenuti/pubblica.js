@@ -1,4 +1,4 @@
-/* si esegue nella console del forum, da amministratore: pubblica contenuti/da-pubblicare.json, un messaggio ogni mezzo minuto, e riprende da dove era rimasto */
+/* si esegue nella console del forum, da amministratore: pubblica contenuti/da-pubblicare.json, un messaggio ogni 40 secondi, e riprende da dove era rimasto */
 (function () {
   if (window.POSTA && !window.POSTA.fine) return; var d = document, S = window.POSTA = { log: [], via: 0 }, K = "exc_posta", st = JSON.parse(localStorage.getItem(K) || '{"i":0,"ids":{}}');
   var CP = { 8364: 128, 8218: 130, 402: 131, 8222: 132, 8230: 133, 8224: 134, 8225: 135, 710: 136, 8240: 137, 352: 138, 8249: 139, 338: 140, 381: 142, 8216: 145, 8217: 146, 8220: 147, 8221: 148, 8226: 149, 8211: 150, 8212: 151, 732: 152, 8482: 153, 353: 154, 8250: 155, 339: 156, 382: 158, 376: 159 };
@@ -11,7 +11,7 @@
   fetch("https://raw.githubusercontent.com/remonplague/Excelsior-Un-Secondo/main/contenuti/da-pubblicare.json?" + Date.now()).then(function (r) { return r.json(); }).then(async function (L) {
     S.tot = L.length; while (st.i < L.length && !S.ferma) { var x = L[st.i], r, f = x.f; try {
       if (x.r) { var q = L.filter(function (y) { return y.k === x.r; })[0]; r = await manda("/?act=Post&CODE=02&f=" + q.f + "&t=" + st.ids[x.r], { Post: x.x }); } else r = await manda("/?act=Post&CODE=00&f=" + f, { TopicTitle: x.t, TopicDesc: x.d || "", Post: x.x });
-      var bad = txt(r.doc.querySelector(".errors, .error")), id = (String(r.url).match(/[?&]t=(\d+)/) || (r.doc.querySelector(".topic[id]") || { id: "" }).id.match(/(\d{5,})/) || (r.doc.body.className.match(/\bt(\d{5,})/)) || [])[1]; if (bad) throw new Error(bad.slice(0, 160)); if (!x.r && !id) throw new Error("niente numero: " + txt(r.doc.body).slice(0, 160)); if (!x.r) st.ids[x.k] = +id; st.i++; localStorage.setItem(K, JSON.stringify(st)); S.log.push(st.i + " ok"); await dopo(31500);
-    } catch (e) { S.log.push(st.i + " " + e.message); S.err = (S.err || 0) + 1; if (S.err > 12) break; await dopo(/second|flood|attend|permesso/i.test(e.message) ? 20000 : 9000); } } S.fine = 1;
+      var bad = txt(r.doc.querySelector(".errors, .error")), id = (String(r.url).match(/[?&]t=(\d+)/) || (r.doc.querySelector(".topic[id]") || { id: "" }).id.match(/(\d{5,})/) || (r.doc.body.className.match(/\bt(\d{5,})/)) || [])[1]; if (bad) throw new Error(bad.slice(0, 160)); if (!x.r && !id) throw new Error("niente numero: " + txt(r.doc.body).slice(0, 160)); if (!x.r) st.ids[x.k] = +id; st.i++; localStorage.setItem(K, JSON.stringify(st)); S.log.push(st.i + " ok"); await dopo(40500);
+    } catch (e) { S.log.push(st.i + " " + e.message); S.err = (S.err || 0) + 1; if (S.err > 12) break; await dopo(/second|flood|attend|permesso/i.test(e.message) ? 41000 : 12000); } } S.fine = 1;
   }).catch(function (e) { S.log.push("ERR " + e.message); S.fine = 1; });
 })();
