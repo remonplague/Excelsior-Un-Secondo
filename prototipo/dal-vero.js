@@ -6,7 +6,7 @@ window.DALVERO = async function (HS, w, h, sha, day) {
   var K = { "manhattan/0": "Venti dollari per una foto", "manhattan/1": "Invito con il bordo nero", "hells/0": "Il menù di Josie", "village/0": "Il ragazzo sul gradino", "harlem/0": "Aspetta, fulmine", "queens/0": "You Crossed My Path", "wakanda/0": "Il treno senza binari" };
   function riq(u) { var f = document.createElement("iframe"); f.style.cssText = "position:fixed;left:0;top:0;width:" + w + "px;height:" + h + "px;border:0;z-index:99998;opacity:.01;pointer-events:none"; f.src = u; document.body.appendChild(f); return f; }
   var P = await fetch(B + "un-secondo.html").then(function (r) { return r.text(); }), b = riq(URL.createObjectURL(new Blob([P], { type: "text/html" }))), a = riq("/?prova=" + Date.now()); R.chiudi = function () { a.remove(); b.remove(); };
-  for (var i = 0; i < 60 && !(a.contentDocument && a.contentDocument.documentElement.classList.contains("exc-ok") && b.contentWindow.APP); i++) await W(400); await W(1800);
+  for (var i = 0; i < 60 && !(a.contentDocument && a.contentDocument.documentElement && a.contentDocument.documentElement.classList.contains("exc-ok") && b.contentWindow.APP); i++) await W(400); await W(1800);
   var A = a.contentWindow, Q = b.contentWindow; if (day) { [A, Q].forEach(function (x) { if (x.APP.day() !== (day === 1)) x.document.documentElement.classList.toggle("day"); }); await W(500); }
   function num(t) { return t.replace(/\d+/g, "#").replace(/(adesso|ieri|# (min|ore|ora|giorni) fa)/g, "@"); }
   function conf(X, Y) {
