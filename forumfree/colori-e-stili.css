@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=JetBrains+Mono:wght@600&family=Libre+Franklin:wght@400;600;700&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&display=swap');
 /* Excelsior, un secondo. La grafica vera arriva dal riquadro HTML "in cima" (progetto Excelsior-Un-Secondo su GitHub).
    Questo foglio vale in due casi: nelle pagine di errore, dove ForumFree non carica i riquadri HTML, e se quei file non arrivano. */
-html.exc body{background:transparent}
 html:not(.exc),html.exc-nudo{background:#050505;scrollbar-color:#3a3836 #050505}
 :is(html:not(.exc),html.exc-nudo) body{margin:0;padding:0;background:#050505 radial-gradient(50vw 46vh at 96% 0,rgba(224,32,46,.16),transparent 70%) no-repeat;color:#f5f2ee;font:400 16px/1.6 Literata,Georgia,serif;text-align:start}
 :is(html:not(.exc),html.exc-nudo) *{box-sizing:border-box}

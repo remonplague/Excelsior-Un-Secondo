@@ -150,6 +150,10 @@ window.EXCVIVO = (function () {
   var ABI = ["Mischia", "Agilità", "Resistenza", "Vigilanza", "Ego", "Logica"];
   function lancio(z, come, id) { var c = trova(come), i = ABI.map(fold).indexOf(fold(z.ab)), mod = z.mod != null ? z.mod : c && i > -1 ? c.st[i] : 0; return { what: z.ab + (z.what ? ": " + z.what : ""), ab: z.ab, mod: mod, tn: z.tn, d: z.d || dadi(id), note: z.note }; }
 
+  /* la ricerca a fondo */
+  function tutte() { var l = []; Object.keys(S.sec).forEach(function (k) { if (k === "macchine" && !ME.staff) return; S.sec[k].forEach(function (t) { if (!SERV[t.id] || t.id === T.manuale) l.push([k, t]); }); }); return l.sort(function (a, b) { return data(b[1].q) - data(a[1].q); }).slice(0, 300); }
+  function fondo(G, f) { var via = 0; return pool(G, 5, function (g) { if (via) return; return messaggi(g[1].id).then(function (R) { if (f(g, R.l.map(function (m) { var c = comandi(m); return { id: m.id, testo: c.testo, w: c.come ? chi(c.come) : c.firma || m.nick }; })) === false) via = 1; }); }); }
+
   /* ---------- le novità mentre guardi ---------- */
   function novita(f) { var fermo = 0; setInterval(function () { if (d.hidden || fermo) return; fermo = 1; pagina("/").then(function (g) { var B = tavola(g.doc); if (!B) return; S.on = B.$on; var prima = {}; Object.keys(S.top).forEach(function (t) { prima[t] = S.top[t].s; }); return aggiorna(B).then(function (K) { if (!K.length) return; componi(); var N = []; K.forEach(function (k) { if (GIOCO[k] || D.FG[k]) (S.sec[k] || []).forEach(function (t) { if (t.lm !== ME.mid && !SERV[t.id] && S.top[t.id] && prima[t.id] !== S.top[t.id].s) N.push([k, t, S.top[t.id]]); }); }); f(N, K); }); }).catch(function () { }).then(function () { fermo = 0; }); }, 75e3); }
 
@@ -160,6 +164,6 @@ window.EXCVIVO = (function () {
   }
   function vuoto() { D.CH = []; D.TH = {}; D.PX = { $: 1 }; Object.keys(GIOCO).forEach(function (k) { D.TH[k] = []; }); Object.keys(D.FG).forEach(function (k) { D.FG[k].th = []; }); D.CHAT = []; D.BIG = []; D.TEO = []; D.MOV = []; D.ON = []; D.END.st[0][0] = 0; D.END.st[1][0] = 0; }
 
-  var V = { ME: ME, F: F, BYF: BYF, T: T, CID: CID, SITO: SITO, MSG: MSG, BC: BC, AVA: AVA, UT: UT, SERV: SERV, disc: {}, ev: null, pren: {}, via: {}, mosso: {}, STAFF: STAFF, carica: carica, componi: componi, aggiorna: aggiorna, tavola: tavola, pagina: pagina, discussione: discussione, rispondi: rispondi, nuova: nuova, modifica: modifica, messaggi: messaggi, comandi: comandi, lancio: lancio, trova: trova, chi: chi, conta: conta, novita: novita, qs: qs, txt: txt, fold: fold, esc: esc, min: min, data: data, num: num, ls: ls, riga: riga, serv: serv, MIO: MIO, S: S, GIOCO: GIOCO, DOVE: DOVE };
+  var V = { ME: ME, F: F, BYF: BYF, T: T, CID: CID, SITO: SITO, MSG: MSG, BC: BC, AVA: AVA, UT: UT, SERV: SERV, disc: {}, ev: null, pren: {}, via: {}, mosso: {}, STAFF: STAFF, carica: carica, componi: componi, aggiorna: aggiorna, tavola: tavola, pagina: pagina, discussione: discussione, rispondi: rispondi, nuova: nuova, modifica: modifica, messaggi: messaggi, comandi: comandi, lancio: lancio, trova: trova, chi: chi, conta: conta, novita: novita, tutte: tutte, fondo: fondo, qs: qs, txt: txt, fold: fold, esc: esc, min: min, data: data, num: num, ls: ls, riga: riga, serv: serv, MIO: MIO, S: S, GIOCO: GIOCO, DOVE: DOVE };
   return V;
 });
