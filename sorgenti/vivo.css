@@ -44,6 +44,6 @@ html.exc #tb .ffm{margin-left:.2rem}html.exc .ffm i,html.exc .ffi{display:block;
 html.exc .gnv{display:flex;align-items:center;justify-content:center;gap:.7rem;padding-top:.6rem;border-top:1px solid var(--line)}html.exc .gnv em{font:600 .92rem/1 var(--ft);font-style:normal;min-width:4.600rem;text-align:center;color:var(--mut)}html.exc .gnv .ib{width:2.400rem;height:2.400rem;flex:none}
 html.exc #pf:has(select){flex-wrap:nowrap;align-items:center;gap:.9rem;flex:none}html.exc #pf select.inp{height:2.400rem;padding:0 .8rem;font:500 .92rem var(--fu);color:var(--ink);width:14rem}html.exc #pf .gnv{padding:0;border:0;gap:.4rem}
 html.exc .orr:has(+.rag){margin-bottom:.4rem}
-@media(min-width:821px) and (max-height:740px){html.exc .cer .ce p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}html.exc .ov:has(.rag) .rag{max-width:min(100%,92vh)}}
+@media(min-width:821px) and (max-height:740px){html.exc .cer .ce p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}html.exc .orr+.rag{max-width:min(100%,92vh)}}
 html.exc svg.fx{pointer-events:none}
 @media(max-width:820px){html.exc #pf select.inp{width:10.500rem}html.exc #pf:has(select){width:100%;justify-content:space-between}html.exc #pf .gnv em{min-width:3.800rem}}
