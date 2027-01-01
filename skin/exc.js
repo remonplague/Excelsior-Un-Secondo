@@ -82,8 +82,10 @@ window.EXCVIVO = (function () {
   var STAFF = {}; (CFG.S || []).forEach(function (m) { STAFF[m] = 1; }); if (ME.staff) STAFF[ME.mid] = 1;
 
   /* ---------- gli attrezzi dello staff: si passa dal modulo di moderazione del forum ---------- */
-  function sposta(t, f) { return pagina("/?t=" + t).then(function (g) { var m = $("form[name=modform]", g.doc); if (!m) throw new Error("Il forum non ti lascia spostare questa discussione."); return modulo(m, { CODE: "02" }); }).then(function (g) { var m = $("select[name=move_id]", g.doc); if (!m) throw new Error("Il forum non ha aperto il modulo per spostare."); return modulo(m.form, { move_id: f, leave: "n" }); }).then(function () { S.b = {}; salva(); }); }
-  function chiudi(t) { return pagina("/?t=" + t).then(function (g) { var m = $("form[name=modform]", g.doc); if (!m) throw new Error("Il forum non ti lascia chiudere questa discussione."); return modulo(m, { CODE: "00" }); }).then(function () { S.b = {}; salva(); }); }
+  /* solo le sezioni toccate si rileggono */
+  function scorda(t, f) { Object.keys(S.sec).forEach(function (k) { if (S.sec[k].some(function (x) { return x.id === +t; })) delete S.b[k]; }); if (f && BYF[+f]) delete S.b[BYF[+f]]; delete S.top[t]; S.tb = 0; salva(); }
+  function sposta(t, f) { return pagina("/?t=" + t).then(function (g) { var m = $("form[name=modform]", g.doc); if (!m) throw new Error("Il forum non ti lascia spostare questa discussione."); return modulo(m, { CODE: "02" }); }).then(function (g) { var m = $("select[name=move_id]", g.doc); if (!m) throw new Error("Il forum non ha aperto il modulo per spostare."); return modulo(m.form, { move_id: f, leave: "n" }); }).then(function () { scorda(t, f); }); }
+  function chiudi(t) { return pagina("/?t=" + t).then(function (g) { var m = $("form[name=modform]", g.doc); if (!m) throw new Error("Il forum non ti lascia chiudere questa discussione."); return modulo(m, { CODE: "00" }); }).then(function () { scorda(t); }); }
 
   /* ---------- leggere ---------- */
   function api(q) { return fetch("/api.php?" + q + "&cookie=1", { credentials: "same-origin" }).then(function (r) { return r.json(); }); }
@@ -144,10 +146,16 @@ window.EXCVIVO = (function () {
     if (k === "approvate" || k === "revisione") { o.l = R.l.slice(0, 1); var c0 = L[0]; o.fir = c0 && (c0.firma || (STAFF[c0.mid] && campi(c0.testo.split(/\[b\]/i)[0])["giocato da"])) || ""; return o; }
     o.ord = []; L.forEach(function (c, i) { if (c.con) c.con.forEach(function (n) { if (o.ord.indexOf(n) < 0) o.ord.push(n); }); if (c.come && !/^(la citt|lo staff)/i.test(c.come)) { if (o.ord.indexOf(c.come) < 0) o.ord.push(c.come); o.ult = c.come; o.ui = i; } if (c.tocca) { o.toc = [c.tocca[0], c.tocca[1], c.q]; o.ti = i; } if (c.cerco) o.ce = i + 1; if (c.fine) o.fi = 1; }); var z = L[L.length - 1]; o.ex = z && z.x[0] || ""; o.n = L.length; o.fir = L[0] && L[0].firma || ""; o.come1 = L[0] && L[0].come || ""; o.uq = z && z.q; return o;
   }
+  function manca(t) { var h = S.top[t.id]; return !h || h.s !== t.q + "/" + t.r; }
+  function resto() { var l = []; Object.keys(GIOCO).forEach(function (k) { (S.sec[k] || []).forEach(function (t) { if (manca(t)) l.push([k, t]); }); }); return l.sort(function (a, b) { return data(b[1].q) - data(a[1].q); }); }
+  /* dieci scene alla volta, finch\u00e9 ce n'\u00e8 */
+  function recupera(f) { var l = resto().slice(0, 10), via = 0; if (!l.length) return; if (d.hidden) { setTimeout(function () { recupera(f); }, 8000); return; } pool(l, 3, function (c) { return messaggi(c[1].id).then(function (R) { S.top[c[1].id] = sunto(c[0], c[1], R); via++; }); }).then(function () { if (!via) return; salva(); componi(); f([], []); setTimeout(function () { recupera(f); }, 2500); }); }
   function aggiorna(B, forza) {
     var K = Object.keys(F).filter(function (k) { return B[k] && (forza || B[k] !== S.b[k]); }), C = [];
     return pool(K, 7, function (k) { return lista(F[k], 1, GIOCO[k] || k === "approvate" ? 12 : 5).then(function (l) { S.sec[k] = l; (S.piu = S.piu || {})[k] = l.altre || 0; var ok = 1; l.forEach(function (t) { if (serve(k, t)) C.push([k, t]); }); return ok; }); }).then(function (ok) {
-      return pool(C.filter(function (c) { var h = S.top[c[1].id]; return forza || !h || h.s !== c[1].q + "/" + c[1].r; }), 8, function (c) { return messaggi(c[1].id).then(function (R) { S.top[c[1].id] = sunto(c[0], c[1], R); }); }).then(function (r) { K.forEach(function (k, i) { if (ok[i]) S.b[k] = B[k]; }); return K.length; });
+      /* subito le schede, le discussioni di servizio e le 40 scene pi\u00f9 fresche; le altre arrivano dopo, con calma */
+      var X = C.filter(function (c) { return forza && !GIOCO[c[0]] || manca(c[1]); }), G = X.filter(function (c) { return GIOCO[c[0]]; }).sort(function (a, b) { return data(b[1].q) - data(a[1].q); }).slice(0, 40); function prima(c) { return c[0] === "approvate" || c[0] === "revisione" || c[0] === "manuale" || SERV[c[1].id]; } var altri = X.filter(function (c) { return !GIOCO[c[0]] && !prima(c); }).sort(function (a, b) { return data(b[1].q) - data(a[1].q); }).slice(0, 24); X = X.filter(function (c) { return !GIOCO[c[0]] && prima(c); }).concat(altri, G);
+      return pool(X, 8, function (c) { return messaggi(c[1].id).then(function (R) { S.top[c[1].id] = sunto(c[0], c[1], R); }); }).then(function (r) { K.forEach(function (k, i) { if (ok[i]) S.b[k] = B[k]; }); return K.length; });
     }).then(function (n) { Object.keys(S.sec).forEach(function (k) { if (!B[k]) delete S.sec[k]; }); if (n || forza) { var vivi = {}; Object.keys(S.sec).forEach(function (k) { S.sec[k].forEach(function (t) { vivi[t.id] = 1; }); }); Object.keys(S.top).forEach(function (t) { if (!vivi[t]) delete S.top[t]; }); if (forza) S.tt = Date.now(); salva(); } return K; });
   }
 
@@ -173,7 +181,7 @@ window.EXCVIVO = (function () {
     D.TH = {}; D.PX = D.PX && D.PX.$ ? D.PX : { $: 1 }; var FIN = [];
     Object.keys(GIOCO).forEach(function (k) {
       D.TH[k] = (sec[k] || []).map(function (t) {
-        var h = S.top[t.id]; if (!h || !h.ord) return null; var w = h.ord.map(chi), fin = h.fi || t.ch, toc = h.toc && !(h.ui > h.ti) ? h.toc : null, u = chi(h.ult || h.ord[0]), i = w.indexOf(u), tu = toc ? chi(toc[0]) : w.length > 1 ? w[(i + 1) % w.length] : w[0] || "staff", st = fin ? 0 : w.length < 2 || (h.ce && !toc && h.ce - 1 >= (h.ui || 0)) ? 2 : 1, da = data(toc ? toc[2] : t.q) || new Date(), gi = toc ? toc[1] : 7, c = trova(tu) || D.CH.filter(function (q) { return q.k === tu; })[0], via = c && VIA[c.mid] && !STAFF[c.mid];
+        var h = S.top[t.id]; if (!h || !h.ord) h = { ord: ["La citt\u00e0"], n: t.r + 1, uq: t.q, vuoto: 1 }; var w = h.ord.map(chi), fin = h.fi || t.ch, toc = h.toc && !(h.ui > h.ti) ? h.toc : null, u = chi(h.ult || h.ord[0]), i = w.indexOf(u), tu = toc ? chi(toc[0]) : w.length > 1 ? w[(i + 1) % w.length] : w[0] || "staff", st = fin ? 0 : h.vuoto ? 1 : w.length < 2 || (h.ce && !toc && h.ce - 1 >= (h.ui || 0)) ? 2 : 1, da = data(toc ? toc[2] : t.q) || new Date(), gi = toc ? toc[1] : 7, c = trova(tu) || D.CH.filter(function (q) { return q.k === tu; })[0], via = c && VIA[c.mid] && !STAFF[c.mid];
         var r = [t.t, w, min(t.q), st, h.n || t.r + 1, fin ? "" : tu, via ? 7 : Math.max(0, Math.ceil(gi - (Date.now() - da) / GIORNO)), t.d || "Senza una nota", t.id, h.ex, t.un]; if (fin) { var a = trova(h.come1); FIN.push([t.t, a ? a.by : autore(t), min(t.q), t.id, t.r, t.un, k]); } return r;
       }).filter(Boolean).sort(function (a, b) { return a[2] - b[2]; });
     });
@@ -215,6 +223,7 @@ window.EXCVIVO = (function () {
   function novita(f) {
     var fermo = 0, giro = 0, K0 = Object.keys(F); function dove() { var h = location.hash.split("/"); return /^#(luogo|giocata|fg|disc)$/.test(h[0]) ? h[1] : ""; }
     function leggi(Bp) { if (d.hidden || fermo) return; fermo = 1; var prima = {}; Object.keys(S.top).forEach(function (t) { prima[t] = S.top[t].s; }); return Bp().then(function (B) { if (!B) return; return aggiorna(B).then(function (K) { if (!K.length) return; componi(); var N = []; K.forEach(function (k) { if (GIOCO[k] || D.FG[k]) (S.sec[k] || []).forEach(function (t) { if (t.lm !== ME.mid && !SERV[t.id] && S.top[t.id] && prima[t.id] !== S.top[t.id].s) N.push([k, t, S.top[t.id]]); }); }); f(N, K); }); }).catch(function () { }).then(function () { fermo = 0; }); }
+    setTimeout(function () { recupera(f); }, 3500);
     setInterval(function () { leggi(function () { var q = dove(), l = q ? [q] : []; for (var z = 0; z < K0.length && l.length < 3; z++) { var k = K0[giro++ % K0.length]; if (S.b[k] && l.indexOf(k) < 0) l.push(k); } return Promise.resolve(copia(l)); }); }, 75e3);
     W.addEventListener("hashchange", function () { if (Date.now() - (S.tb || 0) > 3e5) { S.tb = Date.now(); leggi(function () { return pagina("/").then(function (g) { var B = tavola(g.doc); if (B) S.on = B.$on; return B; }); }); } });
   }
