@@ -40,3 +40,4 @@ html.exc #FFA-box .FFA-element:hover .FFA-title a{color:var(--ink)!important}htm
 @media(max-width:820px){html.exc #fff{padding:1rem 1rem 1.300rem}html.exc #FFA-box .FFA-row-elements{flex-flow:column;gap:.8rem}html.exc .footer_links br{display:inline}html.exc .footer_links br+a{margin-left:0}}
 html.exc-chiuso .footer{padding:.9rem clamp(20px,7vw,140px) 1.100rem;background:#050505}
 html.exc .v-fg .li a.ro{font-family:"Libre Franklin","Helvetica Neue",Arial,sans-serif}
+html.exc #tb .ffm{margin-left:.2rem}html.exc .ffm i,html.exc .ffi{display:block;width:18px;height:18px;background:url("https://skin.forumfree.net/social/ff-icon.png") center/16px no-repeat;filter:grayscale(1) brightness(1.5);opacity:.85;transition:filter .2s}html.exc .ffm:hover i,html.exc button:hover>.ffi{filter:none;opacity:1}html.exc.day .ffm i,html.exc.day .ffi{filter:grayscale(1) brightness(.7)}

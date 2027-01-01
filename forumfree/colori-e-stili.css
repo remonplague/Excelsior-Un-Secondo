@@ -22,8 +22,7 @@ html:not(.exc),html.exc-nudo{background:#050505;scrollbar-color:#3a3836 #050505}
 :is(html:not(.exc),html.exc-nudo) .menuwrap::before{content:'Excelsior';flex:1;padding-left:42px;font:800 30px/44px 'Big Shoulders Display','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:0;color:#f5f2ee}
 :is(html:not(.exc),html.exc-nudo) .menuwrap::after{content:'';position:absolute;left:1.3rem;top:50%;width:30px;height:32px;margin-top:-17px;background:linear-gradient(100deg,transparent 48%,rgba(255,255,255,.8) 49%,rgba(255,255,255,.8) 52%,transparent 53%),linear-gradient(35deg,transparent 46%,rgba(255,255,255,.7) 47%,rgba(255,255,255,.7) 50%,transparent 51%),#e0202e;clip-path:polygon(50% 0,100% 25%,88% 84%,50% 100%,8% 82%,0 28%)}
 :is(html:not(.exc),html.exc-nudo) .menuwrap > ul{display:flex!important;gap:6px;float:none!important;margin:0!important;padding:0!important;background:none!important;border:0!important}
-:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.right{width:0;height:0;overflow:hidden;opacity:0}
-:is(html:not(.exc),html.exc-nudo) .menuwrap ul ul{visibility:hidden!important;height:0!important}
+:is(html:not(.exc),html.exc-nudo) .menuwrap ul ul{position:absolute;visibility:hidden!important;height:0!important}
 :is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li{display:none!important;float:none!important;margin:0!important;padding:0!important;border:0!important;background:none!important;list-style:none}
 :is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li:nth-child(1),:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li:nth-child(2),:is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li:nth-child(4){display:block!important}
 :is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a{position:relative;display:block!important;width:40px;height:40px;padding:0!important;border:0!important;background:none!important;font-size:0!important;color:transparent!important;overflow:hidden}
@@ -34,11 +33,15 @@ html:not(.exc),html.exc-nudo{background:#050505;scrollbar-color:#3a3836 #050505}
 :is(html:not(.exc),html.exc-nudo) body.guest .menuwrap > ul.left > li:nth-child(2) > a::before{clip-path:path('m4 20l1 -5l10 -10l4 4l-10 10z m12 -17l2 -2l4 4l-2 2z')}
 :is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a:hover{background-color:rgba(224,32,46,.28)!important}
 :is(html:not(.exc),html.exc-nudo) .menuwrap > ul.left > li > a img{display:none!important}
+/* il menu di ForumFree, quello di destra, resta al suo posto: qui prende solo il carattere della barra */
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul + ul > li{display:flex;align-items:center;float:none;margin:0;padding:0;border:0;background:none}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul + ul > li > a{display:flex;align-items:center;height:40px;padding:0 10px;border:0;background:none;color:#f5f2ee;font:600 14px/1 'Libre Franklin',Arial,sans-serif;white-space:nowrap}
+:is(html:not(.exc),html.exc-nudo) .menuwrap > ul + ul > li > a:hover{color:#ff6a62}
 /* ---------- pagina di errore: una schermata esatta, il tempo è fermo anche qui ---------- */
 html:not(.exc):has(body.error){overflow-y:scroll}
-html:not(.exc) body.error{display:flex;flex-direction:column;justify-content:flex-end;height:100vh;height:100svh;overflow:hidden;background:#050505 linear-gradient(90deg,rgba(5,5,5,.35),rgba(5,5,5,.55) 50%,rgba(5,5,5,.94)),#050505}
+html:not(.exc) body.error{display:block;background:#050505 linear-gradient(90deg,rgba(5,5,5,.35),rgba(5,5,5,.55) 50%,rgba(5,5,5,.94)),#050505}
 html:not(.exc) body.error::before{content:'';position:fixed;inset:0;z-index:0;background:linear-gradient(0deg,#050505 4%,transparent 46%),linear-gradient(90deg,rgba(5,5,5,.1),rgba(5,5,5,.2) 44%,rgba(5,5,5,.9) 74%),url("https://images.unsplash.com/photo-1746457421535-60ef4cb6d8d4?w=2200&q=78&auto=format&fit=crop") 50% 60%/cover;filter:saturate(.9) brightness(.8)}
-html:not(.exc) body.error > .container{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;width:auto;max-width:none;margin:0;padding:clamp(60px,9vh,90px) clamp(20px,7vw,140px) clamp(180px,24vh,220px);background:none!important;border:0!important;box-shadow:none!important}
+html:not(.exc) body.error > .container{position:relative;z-index:2;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;width:auto;max-width:none;margin:0;padding:clamp(60px,9vh,90px) clamp(20px,7vw,140px) clamp(70px,11vh,110px);background:none!important;border:0!important;box-shadow:none!important}
 html:not(.exc) body.error .msg{order:1;width:min(560px,100%);margin:0;padding:0;text-align:left;background:none;border:0}
 html:not(.exc) body.error .msg::before{content:'Un errore';display:block;margin:0 0 .06em;font:800 clamp(64px,min(11vw,23vh),220px)/.82 'Big Shoulders Display','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:-.01em;color:#f5f2ee;text-shadow:.03em .025em 0 #c3121f}
 html:not(.exc) body.error .msg::after{content:'18:42:07. Questa pagina è rimasta ferma';display:block;margin-top:18px;font:600 14px/1.3 'JetBrains Mono',monospace;color:#ff6a62}
@@ -56,26 +59,13 @@ html:not(.exc) body.error > .container > .header a span{display:none}
 html:not(.exc) body.error > .container > .header a::after{content:'Torna dove il tempo passa';transform:skewX(8deg)}
 html:not(.exc) body.error > .container > :not(.msg):not(.header){display:none!important}
 html:not(.exc) body.error .msg .forminput{display:none}
-/* il fondo di ForumFree: riquadro e riga «Powered by ForumFree» restano visibili, con le tinte del sito */
-html:not(.exc) body.error .footer{margin:0;padding:0 clamp(20px,7vw,140px) 58px;font:400 12.5px/1.45 'Libre Franklin',Arial,sans-serif;text-align:left;color:#918c86}
+/* il fondo di ForumFree (riquadro e riga «Powered by ForumFree») resta visibile, subito sotto la schermata. Il riquadro qui ha il suo aspetto originale: in questo foglio ForumFree non lascia cambiarlo */
+html:not(.exc) body.error .footer{margin:0;padding:26px clamp(20px,7vw,140px) 30px;background:#050505;font:400 12.5px/1.45 'Libre Franklin',Arial,sans-serif;text-align:left;color:#918c86}
 html:not(.exc) body.error .footer .container{width:auto;max-width:none;margin:0;padding:0}
-html:not(.exc) body.error #FFA-box .FFA-head{margin:0 0 8px}
-html:not(.exc) body.error #FFA-box .FFA-head span{font:600 13px/1.3 'Libre Franklin',Arial,sans-serif;text-transform:none;color:#a69a93}
-html:not(.exc) body.error #FFA-box .FFA-row-elements{display:flex;flex-flow:row;gap:22px}
-html:not(.exc) body.error #FFA-box .FFA-element{flex:1 1 0;min-width:0;display:flex;align-items:center;gap:12px;margin:0;padding:0;background:none;border-radius:0;box-shadow:none}
-html:not(.exc) body.error #FFA-box .FFA-image img{display:block;width:60px;height:40px;border-radius:3px;object-position:center;filter:grayscale(1) sepia(.75) hue-rotate(-38deg) saturate(1.9) brightness(.8)}
-html:not(.exc) body.error #FFA-box .FFA-element:hover img{filter:none}
-html:not(.exc) body.error #FFA-box .FFA-text{min-width:0;flex:1}
-html:not(.exc) body.error #FFA-box .FFA-title a{margin:0;padding:0;font:400 15px/1.35 Literata,Georgia,serif;color:#c9beb7!important;text-align:left;white-space:nowrap;text-overflow:ellipsis}
-html:not(.exc) body.error #FFA-box .FFA-title a img{display:inline-block;width:15px;height:15px}
-html:not(.exc) body.error #FFA-box .FFA-desc{margin:0;padding:0;line-height:1.4;white-space:nowrap;text-overflow:ellipsis}
-html:not(.exc) body.error #FFA-box .FFA-desc a{color:#918c86!important}
-html:not(.exc) body.error #FFA-box .FFA-desc a span{display:inline;margin:0 7px 0 0;font-style:normal}
-html:not(.exc) body.error #FFA-box .FFA-desc br{display:none}
 html:not(.exc) body.error .footer_links{margin:10px 0 0}
 html:not(.exc) body.error .footer_links br{display:none}
 html:not(.exc) body.error .footer_links br + a{margin-left:12px}
 html:not(.exc) body.error > div{position:relative;z-index:3}
-html:not(.exc) body.error::after{content:'Excelsior. L’universo Marvel, riscritto da noi: un forum di appassionati, senza scopo di lucro. Grafica e codici di Skylark, con l’aiuto di Claude.';position:fixed;left:0;right:0;bottom:0;z-index:1;padding:14px clamp(20px,7vw,140px);border-top:1px solid rgba(255,240,230,.14);background:rgba(5,5,5,.9);color:#b9b4ae;font:400 13px/1.45 'Libre Franklin',Arial,sans-serif;text-align:left}
+html:not(.exc) body.error > .container::after{content:'Excelsior. L’universo Marvel, riscritto da noi: un forum di appassionati, senza scopo di lucro. Grafica e codici di Skylark, con l’aiuto di Claude.';position:absolute;left:0;right:0;bottom:0;z-index:1;padding:14px clamp(20px,7vw,140px);border-top:1px solid rgba(255,240,230,.14);background:rgba(5,5,5,.9);color:#b9b4ae;font:400 13px/1.45 'Libre Franklin',Arial,sans-serif;text-align:left}
 html:not(.exc) body.error .footer_links a{color:#a69a93!important}
-@media (max-width:760px){html:not(.exc) body.error > .container{justify-content:flex-end;align-items:stretch;padding:70px 20px 330px} html:not(.exc) body.error .footer{padding:0 20px 84px} html:not(.exc) body.error #FFA-box .FFA-row-elements{flex-flow:column;gap:8px} html:not(.exc) body.error #FFA-box .FFA-image img{width:44px;height:30px} html:not(.exc) body.error::before{background:linear-gradient(0deg,#050505 34%,rgba(5,5,5,.1)),url("https://images.unsplash.com/photo-1746457421535-60ef4cb6d8d4?w=1200&q=74&auto=format&fit=crop") 34% 60%/cover}}
+@media (max-width:760px){html:not(.exc) body.error > .container{justify-content:flex-end;align-items:stretch;padding:70px 20px 130px} html:not(.exc) body.error .footer{padding:22px 20px 26px} html:not(.exc) body.error::before{background:linear-gradient(0deg,#050505 34%,rgba(5,5,5,.1)),url("https://images.unsplash.com/photo-1746457421535-60ef4cb6d8d4?w=1200&q=74&auto=format&fit=crop") 34% 60%/cover}}
