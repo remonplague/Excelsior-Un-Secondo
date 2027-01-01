@@ -1,0 +1,65 @@
+/* Excelsior, versione leggera per telefono (ForumFree Mobile). Qui si cambiano solo colori e caratteri: pubblicità, menu e fondo di ForumFree restano al loro posto */
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Literata:wght@400&display=swap');
+body {font: 15px/150% Literata, Georgia, serif; color: #d9d3cc; background-color: #050505}
+a {color: #ff6a62; text-decoration: none} a:hover {color: #fff}
+.last-post a *, .web * {color: #f5f2ee !important}
+.footer {color: #918c86} .footer a {font-weight: bold; color: #b9b4ae}
+/* menu laterale */
+.sidebar {background-color: #0c0c0b} .sidebar a {color: #d9d3cc} .sidebar li {line-height: normal; color: #b9b4ae}
+.side_title {background-color: #151413; color: #ff6a62; border-bottom: 1px solid #2b2826}
+.submenu > li, .login > li, #ff_links, .search {border-bottom: 1px solid #2b2826} #ff_links, .search {border-top: 0}
+.menu > li {color: #b9b4ae} .menu .nickname {font-weight: bold; font-size: 18px; color: #fff}
+.sidebar em {font-weight: bold; color: #fff; background-color: #e0202e}
+.login input {color: #f5f2ee; background-color: #151413; border: 1px solid #3a3633}
+.login input[type=submit] {background: #e0202e; color: #fff; font-weight: bold} .login input[type=submit]:hover {background: #ff3a46}
+.search {background-color: #151413} .search input {color: #f5f2ee}
+/* barra e testata */
+.menuwrap_bg {background-color: #050505; border-bottom: 2px solid #e0202e} .menuwrap em {background-color: #e0202e; color: #fff}
+#nav-title span {color: #f5f2ee; font: 800 22px/1.2 'Big Shoulders Display', 'Arial Narrow', sans-serif; text-transform: uppercase}
+.header {background: #050505; background: linear-gradient(to bottom, #1a0507 0%, #050505 100%); border-bottom: 2px solid #e0202e}
+.logo {padding-top: 8px; background-position: center center; background-repeat: no-repeat; background-size: contain}
+/* sezioni e discussioni */
+.list-group > *, .stats_bottom li, .u_info dl {background-color: #0c0c0b; border-bottom: 1px solid #2b2826; padding: 11px 12px} .stats_list > li:last-child {border-bottom: 0}
+.title {text-align: left; font: 800 21px/1.1 'Big Shoulders Display', 'Arial Narrow', sans-serif; text-transform: uppercase; border-bottom: 2px solid #e0202e; color: #f5f2ee; padding: 15px 12px 9px; background: #050505}
+.web a {font-size: 18px; font-weight: bold} .forum .web a {font-size: 17px}
+.desc, .desc * {color: #b9b4ae !important} .last-post {color: #918c86}
+.board .last-post a, .board .last-post a * {font-size: 14px !important; font-weight: normal; color: #ff8b80 !important} .forum .last-post {margin-top: 7px}
+.topics, .replies, .views {font: 500 12px/1.5 'Libre Franklin', Arial, sans-serif; color: #918c86} span.timeago {color: #918c86 !important} .topic .timeago {color: #918c86}
+.no-time {font-style: italic; color: #918c86} .popupago {text-align: center; background-color: #1b1a19; color: #fff; border-radius: 5px} .sub-link {font-size: 13px; color: #b9b4ae}
+.on {border-left: 5px solid #e0202e} .annuncio {background-color: #1c1210; border-top: 1px solid #3a1f1c; border-bottom-color: #3a1f1c} .importante {background-color: #15110e; border-top: 1px solid #33291f; border-bottom-color: #33291f}
+li.selected {background-color: #8e121c !important; border-bottom-color: #e0202e !important} .selected *, .selected .web *, .selected .desc, .selected .desc *, .selected .last-post * {color: #fff !important}
+#mp-option label, #mp-delete {background-color: #151413; color: #ff8b80; font-weight: bold; font-size: 14px} #mp-option label {border-right: 1px solid #2b2826}
+/* messaggi */
+.post {border: 1px solid #2b2826; background-color: #0c0c0b} .details a, .cancelled {font: 800 21px/1.1 'Big Shoulders Display', 'Arial Narrow', sans-serif; text-transform: uppercase; color: #f5f2ee} .cancelled {padding-left: 5px; color: #918c86}
+.topic .group {color: #918c86; font-size: 13px} .color {color: #ece6df; text-align: left; font-size: 16px; line-height: 160%} .color a {font-weight: bold; text-decoration: underline} .edit {font-size: 11px; font-style: italic; color: #918c86}
+.topic .option, .article .option {background-color: #151413; border-top: 1px solid #2b2826} .topic .like {color: #b9b4ae}
+.tags, .ffmsign {font-size: smaller; font-style: italic} .tags {margin-bottom: 0} .tags a, .ffmsign a {text-decoration: none; font-weight: normal}
+.alert {background-color: #2a0d10; color: #ffb3ad; border-color: #5b1a20} .info {background-color: #171615; color: #ece6df; border-color: #3a3633} .success {background-color: #10190f; color: #b7d8ae; border-color: #2c4327}
+.alert a, .info a, .success a {color: #ff8b80; text-decoration: none; font-weight: bold}
+.attachment {text-align: center; position: relative} .attachment > a {display: inline-block; padding: 7px}
+.topic .pop ul {background-color: #151413; border: 1px solid #3a3633; box-shadow: 0 0 12px #000} .topic .pop li, .pop #t_like {border-color: #2b2826} .topic .pop li:last-child {border: 0} .topic .pop a {font-size: 14px; color: #f5f2ee}
+.online {background-color: #6fc400} .offline {background-color: #e74c3c} .anonimo {background-color: #8b8680}
+.poll-bar {background-color: #1f1d1b; border-radius: 2px; color: #f5f2ee} .poll-bar div {background-color: #8e121c; border-radius: 2px; color: #fff} .poll-max .poll-bar div {background-color: #e0202e}
+.pages, .pages .nolink:hover {border: 1px solid #2b2826; background-color: #0c0c0b !important} .pages li a {color: #f5f2ee; font-size: 17px; box-shadow: 1px 0 0 #2b2826, inset 1px 0 0 #2b2826} .pages li > a:first-child {box-shadow: -1px 0 0 #2b2826} .pages li a:hover {background-color: #1f1d1b}
+.quote_top, .quote, .code_top, .code {margin: 10pt 0 0; border-left: 3px solid #e0202e} .quote_top, .code_top {font-size: 12px; color: #ff8b80; padding-left: 7px} .code {font-family: 'Courier New', monospace}
+.quote_top a {padding: 0 10px; background: transparent url('//img.forumfree.net/index_file/q.png') center no-repeat; text-decoration: none} .quote, .code {padding: 5px 0 5px 10px; margin-top: 0; font-size: 14px; line-height: 145%; color: #b9b4ae} .quote {text-align: left}
+/* profilo */
+header.profile {padding: 15px 0; color: #fff} .profile .avatar {border-radius: 6px; border-width: 2px; margin-bottom: 20px; background-color: #151413}
+.u_nick {font: 800 32px/1.1 'Big Shoulders Display', 'Arial Narrow', sans-serif; text-transform: uppercase; color: #f5f2ee} .u_group {font-size: 15px} .u_stats > table td {border-left: 1px solid #2b2826}
+.profile .title, li.u_info, li.u_signature, li.u_friends {margin: 0 7px; border: 1px solid #2b2826} .profile .title {margin-top: 7px; padding: 8px 10px; border-bottom: 0} .u_info dl {padding: 6px 9px} .u_info dl:last-child {border-bottom: 0}
+.friend_avatar {border: 1px solid #3a3633; border-radius: 4px} .friend_avatar img {border-radius: 4px} .friend_nickname {background: #151413; color: #fff; font-size: 11px; line-height: 15px; text-align: center; border-radius: 0 0 3px 3px}
+/* numeri */
+.stats {text-align: center; color: #918c86} .groups_list {padding: 10px 5px} .user_online a:before, .groups_list a:before {color: #918c86} .stats_list {text-align: left}
+/* avviso in cima */
+.exc-m {padding: 14px 12px; border-bottom: 1px solid #2b2826; background-color: #0c0c0b; color: #d9d3cc} .exc-m b {display: block; font: 800 24px/1.05 'Big Shoulders Display', 'Arial Narrow', sans-serif; text-transform: uppercase; color: #f5f2ee} .exc-m a {display: inline-block; margin-top: 9px; padding: 10px 16px; background-color: #e0202e; color: #fff; font: 500 15px/1.2 'Libre Franklin', Arial, sans-serif}
+/* gruppi, caselle e pulsanti */
+.male {color: #7fb6e0} .female {color: #e08aa4} .amministratore {color: #ff6a62; font-weight: bold} .box_amministratore .details {background-color: #1a0e0e} .box_amministratore .details > a {color: #ff8b80}
+.moderatore {color: #e0a43a; font-weight: bold} .box_moderatore .details {background-color: #1a150c} .box_moderatore .details > a {color: #e9b75c}
+.gruppo1 {color: #c9a6d3; font-weight: bold} .gruppo2 {color: #86b8cc; font-weight: bold} .gruppo3 {color: #d3a35a; font-weight: bold} .box_gruppo1 .details, .box_gruppo2 .details, .box_gruppo3 .details {background-color: #151413}
+.codebuttons, .forminput, .textinput, #allegati input {font-size: 1em; margin: 3px; padding: 8px 10px; background-color: #151413; color: #f5f2ee; border: 1px solid #3a3633; border-radius: 3px}
+#allegati input::-webkit-file-upload-button {font-size: 1em; margin: 3px; padding: 5px 8px; background-color: #1f1d1b; color: #f5f2ee; border: 1px solid #3a3633; border-radius: 3px}
+.codebuttons:hover, #send-button:hover {background: #e0202e; border-color: #e0202e; color: #fff} .textinput {margin: 10px 0; font-size: 16px} .textinput:focus {outline: none; border-color: #ff6a62; box-shadow: 0 0 0 2px rgba(224,32,46,.4)}
+#mod_options {color: #f5f2ee; background-color: #151413; border: 1px solid #3a3633; padding: 3px} #send-button {background: #e0202e; font-size: 15px; color: #fff; font-weight: bold}
+.buttons a {padding: 9px 0; background-color: #1f1d1b; color: #f5f2ee; font-weight: bold; font-size: 14px} .buttons a:hover {background-color: #8e121c; color: #fff} a.new-topic, a.reply {background-color: #e0202e; color: #fff} a.new-topic:hover, a.reply:hover {background-color: #ff3a46}
